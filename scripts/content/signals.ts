@@ -36,8 +36,15 @@ export function computeMentions(d: RawData, idx: EntityIndex): void {
   // names keyed by first word for a fast scan
   const byFirst = new Map<string, string[][]>();
   const nameToEntities = new Map<string, Entity[]>();
+  // an NPC named like a pet, mayor or item (the Rift NPC "Jerry" vs the Jerry pet and mayor) doesn't
+  // collect that thing's mentions
+  const notNpc = new Set([...idx.all.values()].filter((e) => e.kind !== "npc").map((e) => e.norm));
   for (const e of idx.all.values()) {
     if (!e.norm || e.norm.length < 3) continue;
+    if (e.kind === "npc" && notNpc.has(e.norm)) continue;
+    // a Rift copy (NPC:JERRY_RIFT) shares its name with the famous original; mentions of "Jerry" are
+    // about the original, so the copy gets none (its wiki-link count comes from its own "(Rift)" page)
+    if (e.id.endsWith("_RIFT")) continue;
     const words = e.norm.split(" ");
     if (words.length > 8) continue;
     if (!nameToEntities.has(e.norm)) {
@@ -98,7 +105,11 @@ export function resolveDropId(raw: string, idx: EntityIndex): string | null {
 export function weightOf(e: Entity): number {
   const c = COLD_START;
   const rarity = e.rarity ? (c.rarityWeight[e.rarity] ?? 1) : 1;
-  const fame = 1 + c.mentionFactor * Math.log2(1 + e.signals.mentions);
+  const fame =
+    1 +
+    c.mentionFactor * Math.log2(1 + e.signals.mentions) +
+    c.wikiFactor * Math.log2(1 + (e.signals.wiki ?? 0)) +
+    c.auctionFactor * Math.log2(1 + (e.signals.auctions ?? 0));
   const prog = 1 + c.earlyGameBonus * (1 - e.signals.progression);
   const end = e.signals.endgame ? c.endgameBonus : 1;
   const kind = e.signals.kindKey ? (c.kindWeight[e.signals.kindKey] ?? 1) : 1;

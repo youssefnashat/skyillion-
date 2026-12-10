@@ -1,11 +1,12 @@
 import type { Metadata, Viewport } from "next";
-import { Jersey_10, Rubik } from "next/font/google";
+import { Pixelify_Sans, VT323 } from "next/font/google";
+import "./mc-gui.css";
 import "./globals.css";
 
-// Pixel display face for titles and the prompt, a rounded sans for everything you read at small sizes.
+// Pixelify Sans for titles and buttons; VT323 for in-game text (chat, scoreboard, tooltips, action bar).
 // Both are Google Fonts under the SIL Open Font License.
-const display = Jersey_10({ variable: "--font-display", subsets: ["latin"], weight: "400" });
-const body = Rubik({ variable: "--font-body", subsets: ["latin"], weight: ["400", "500", "700"] });
+const display = Pixelify_Sans({ variable: "--font-display", subsets: ["latin"], weight: ["400", "600", "700"] });
+const game = VT323({ variable: "--font-game", subsets: ["latin"], weight: "400" });
 
 export const metadata: Metadata = {
   title: "Skyillion",
@@ -16,16 +17,13 @@ export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
   viewportFit: "cover",
-  themeColor: "#7ec8f2",
+  themeColor: "#8CC4F2",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en" className={`${display.variable} ${body.variable}`}>
-      <body>
-        {children}
-        <footer className="footer">Skyillion is a fan project. Not affiliated with Hypixel, Mojang or Microsoft.</footer>
-      </body>
+    <html lang="en" className={`${display.variable} ${game.variable}`}>
+      <body>{children}</body>
     </html>
   );
 }

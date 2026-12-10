@@ -7,5 +7,5 @@ export const POST = jsonRoute(async (body) => {
   if (!isPlayerId(body.playerId)) throw new GameError("Missing player id.");
   const promptId = Number(body.promptId);
   if (!Number.isInteger(promptId) || promptId <= 0) throw new GameError("Bad prompt id.");
-  return reveal(body.playerId, promptId, body.mode === "practice" ? "practice" : "daily");
+  return reveal(body.playerId, promptId, body.mode === "practice" ? "practice" : body.mode === "test" ? "test" : "daily");
 });

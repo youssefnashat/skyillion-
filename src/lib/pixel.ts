@@ -8,7 +8,7 @@ type Palette = { base: string[]; ore?: string[]; oreChance?: number; gem?: boole
 const STONE = ["#7d7d7d", "#6e6e6e", "#8a8a8a", "#747474"];
 const DEEPSLATE = ["#4d4d55", "#43434a", "#58585f", "#3c3c42"];
 
-/** Block palettes, keyed by DIG_LAYERS[].block (plus a few used for the surface). */
+/** Block palettes, keyed by BlockKey in src/config/expeditions.ts (plus log and leaves). */
 export const BLOCKS: Record<string, Palette> = {
   dirt: { base: ["#866043", "#79553a", "#96704f", "#6c4b33"] },
   grass: { base: ["#866043", "#79553a", "#96704f", "#6c4b33"] },
@@ -28,6 +28,12 @@ export const BLOCKS: Record<string, Palette> = {
   topaz: { base: ["#5a2a1a", "#4a1f12", "#6b3620", "#3d180d"], ore: ["#f2d23b", "#c9a018", "#fff1a0"], oreChance: 0.5, gem: true },
   glacite: { base: ["#a9cfe6", "#94c0dc", "#c4e2f3", "#86b3d1"], ore: ["#e9f7ff", "#6fa3c7"], oreChance: 0.4 },
   umber: { base: ["#6e4a2f", "#5e3e27", "#80583a", "#53361f"], ore: ["#a9cfe6", "#e9f7ff"], oreChance: 0.25 },
+  gravel: { base: ["#837a74", "#6f6661", "#958c86", "#5e5652"], ore: ["#2a2a2a", "#3d3d3d"], oreChance: 0.4 },
+  granite: { base: ["#9a6a56", "#8a5c4f", "#a8786a", "#7a4e42"] },
+  mossy: { base: STONE, ore: ["#4f8a2b", "#3f7a22", "#6cb23d"], oreChance: 0.6 },
+  blackstone: { base: ["#2c2730", "#231f27", "#37313c", "#1c181f"] },
+  magma: { base: ["#5a2a1a", "#4a1f12", "#6b3620"], ore: ["#ff7a1a", "#ffb04a", "#c43a00"], oreChance: 0.6 },
+  packed_ice: { base: ["#8fb8dc", "#7eaad1", "#a1c6e6", "#7099c2"] },
   log: { base: ["#6b5131", "#5a4428", "#7a5e3a", "#4c3920"] },
   leaves: { base: ["#3f8f2a", "#337a22", "#4ca234", "#2a6a1c"] },
 };

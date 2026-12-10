@@ -2,6 +2,7 @@
  * Turns the raw files in /data into "entities": every possible answer
  * (items, armor sets, pets, mobs, NPCs, mayors, mayor perks, runes, cosmetics).
  */
+import type { McIconSpec } from "../../src/lib/types";
 import fs from "node:fs";
 import path from "node:path";
 import { normalize } from "../../src/lib/normalize";
@@ -16,11 +17,8 @@ export type EntityKind =
   | "mayor_perk"
   | "rune";
 
-export interface Icon {
-  itemid: string | null;
-  damage: number;
-  skull_texture: string | null;
-}
+/** Filled from data/icons.json in build-content (npm run icons). */
+export type Icon = McIconSpec;
 
 export interface Entity {
   id: string;
@@ -38,7 +36,15 @@ export interface Entity {
   /** Short lines for the in-game style tooltip. */
   tooltip: string[];
   /** Cold-start signals (see COLD_START in src/config/game.ts). */
-  signals: { mentions: number; progression: number; endgame: boolean; kindKey: string | null };
+  signals: {
+    mentions: number;
+    progression: number;
+    endgame: boolean;
+    kindKey: string | null;
+    /** From data/popularity.json (npm run popularity): wiki articles linking here, live auction listings. */
+    wiki?: number;
+    auctions?: number;
+  };
 }
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
@@ -59,6 +65,8 @@ export interface RawData {
   seaCreatures: Raw[];
   mayors: Raw[];
   cosmetics: Raw;
+  /** Mob name → SkyBlock mob types, from the wiki (npm run mobtypes). Optional. */
+  mobTypesWiki: Record<string, string[]>;
 }
 
 export function readData(dir: string): RawData {
@@ -78,6 +86,7 @@ export function readData(dir: string): RawData {
     seaCreatures: j("sea_creatures.json"),
     mayors: j("mayors.json"),
     cosmetics: j("cosmetics.json"),
+    mobTypesWiki: fs.existsSync(path.join(dir, "mob_types_wiki.json")) ? j("mob_types_wiki.json").mobs : {},
   };
 }
 
@@ -193,7 +202,7 @@ export function buildEntities(d: RawData): EntityIndex {
       dungeon: !!it.dungeon,
       fireSale: f?.fireSale ?? false,
       legacy: f?.legacy ?? false,
-      icon: it.icon ?? null,
+      icon: null,
       wiki: it.wiki ?? null,
       tooltip: loreLines(it.lore),
       signals: { progression: p, endgame },
@@ -220,7 +229,7 @@ export function buildEntities(d: RawData): EntityIndex {
       dungeon: !!s.dungeon,
       fireSale: false,
       legacy: false,
-      icon: firstPiece?.icon ?? null,
+      icon: null,
       wiki: firstPiece?.wiki ?? null,
       tooltip: s.set_bonus ? [`${s.set_bonus.kind}: ${s.set_bonus.name}`, s.set_bonus.description].filter(Boolean) : [],
       signals: { progression: p, endgame },
@@ -242,7 +251,7 @@ export function buildEntities(d: RawData): EntityIndex {
       dungeon: false,
       fireSale: false,
       legacy: false,
-      icon: pt.icon ?? null,
+      icon: null,
       wiki: null,
       tooltip: (pt.perks_at_max_rarity ?? []).slice(0, 3).map((x: Raw) => x.name),
     });
@@ -283,16 +292,50 @@ export function buildEntities(d: RawData): EntityIndex {
     const id = idx.mobByName.get(normalize(sc.name));
     if (id) all.get(id)!.rarity = sc.rarity;
   }
+  // mob types from the wiki: a mob can have several (Undead Skeleton is Undead and Skeletal) and the
+  // export sometimes lists only one, so take the union. Mobs only the wiki lists are added.
+  const typesOf = (s: string | null) => (s ?? "").split(",").map((t) => t.trim()).filter((t) => t && t !== "None!" && !t.includes("("));
+  for (const [wikiName, types] of Object.entries(d.mobTypesWiki)) {
+    const base = mobBase(wikiName);
+    const key = normalize(base);
+    if (!key) continue;
+    const id = idx.mobByName.get(key);
+    if (id) {
+      const e = all.get(id)!;
+      e.type = [...new Set([...typesOf(e.type), ...types])].join(", ");
+      continue;
+    }
+    const e = add({
+      id: `MOB:${slug(base)}`,
+      kind: "mob",
+      name: base,
+      rarity: null,
+      category: "mob",
+      type: types.join(", "),
+      dungeon: false,
+      fireSale: false,
+      legacy: false,
+      icon: null,
+      wiki: null,
+      tooltip: [`Mob types: ${types.join(", ")}`],
+      signals: { kindKey: "mob" },
+    });
+    idx.mobByName.set(key, e.id);
+  }
 
   // --- NPCs (names can repeat across islands: one answer per name)
+  // The Rift has its own copies of some NPCs (Jerry, Kat, Taylor…; the wiki has "Jerry (Rift)" pages).
+  // Those stay separate answers with the same name, so the Hub Jerry's fame doesn't rank the Rift one.
+  const outsideRift = new Set(d.npcs.filter((n) => n.island_id !== "rift").map((n) => normalize(mobBase(String(n.name)))));
   const npcByName = new Map<string, string>();
   for (const n of d.npcs) {
     // "Alabaster (Rift NPC)" → "Alabaster"; "Madame Eleanor Q. Goldsworth IX" → one "Madame Eleanor Q. Goldsworth"
     const name = mobBase(String(n.name));
-    const key = normalize(name);
+    const riftCopy = n.island_id === "rift" && outsideRift.has(normalize(name));
+    const key = normalize(name) + (riftCopy ? "|rift" : "");
     let id = npcByName.get(key);
     if (!id) {
-      id = `NPC:${slug(name)}`;
+      id = `NPC:${slug(name)}${riftCopy ? "_RIFT" : ""}`;
       add({
         id,
         kind: "npc",
@@ -303,7 +346,7 @@ export function buildEntities(d: RawData): EntityIndex {
         dungeon: false,
         fireSale: false,
         legacy: false,
-        icon: n.icon ?? null,
+        icon: null,
         wiki: n.wiki ?? null,
         tooltip: [n.island ? `Found in: ${n.island}` : ""].filter(Boolean),
       });

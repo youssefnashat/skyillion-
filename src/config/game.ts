@@ -48,6 +48,8 @@ export const ITEM_RARITY_COLORS: Record<string, string> = {
  * 1. Each answer gets a weight from data signals:
  *      weight = rarityWeight × fame × progression × endgame × kindWeight
  *      fame        = 1 + mentionFactor × log2(1 + mentions)   (times its name is referenced elsewhere in the data)
+ *                      + wikiFactor × log2(1 + wikiLinks)     (wiki articles linking to it, from data/popularity.json)
+ *                      + auctionFactor × log2(1 + listings)   (live auction-house listings, from data/popularity.json)
  *      progression = 1 + earlyGameBonus × (1 − p)             (p = 0..1 from requirements; early items are owned by more players)
  *      endgame     = endgameBonus for famous late-game gear (F6/F7/Master Mode, slayer 5+, Kuudra Burning+), else 1
  * 2. Answers are ranked by weight. The answer at rank quantile q (0 = most likely) gets
@@ -59,6 +61,8 @@ export const COLD_START = {
   seedPicksPerAnswer: 2,
   skew: 5,
   mentionFactor: 0.6,
+  wikiFactor: 0.25, // wiki link counts are noisy (navigation boxes inflate some pages), so they count for less
+  auctionFactor: 0.5,
   earlyGameBonus: 0.4,
   endgameBonus: 1.5,
   rarityWeight: {
@@ -91,6 +95,17 @@ export const MATCHING = {
     { maxLen: 8, edits: 1 },
     { maxLen: Infinity, edits: 2 },
   ],
+  /** More generous budget against the current prompt's own answers (autocorrect toward a valid answer). */
+  answerEdits: [
+    { maxLen: 3, edits: 0 },
+    { maxLen: 5, edits: 1 },
+    { maxLen: 9, edits: 2 },
+    { maxLen: Infinity, edits: 3 },
+  ],
+  /** Shortest input that can be matched as part or start of a longer name. */
+  minPartialLength: 4,
+  /** The start of a name counts if it covers at least this share of it ("terminat" is 80% of "terminator"). */
+  minPrefixCover: 0.5,
 };
 
 /** Anti-abuse. */
@@ -100,35 +115,10 @@ export const ABUSE = {
   /** Max guesses per player ID per minute, and per IP per minute. Wrong guesses count too. */
   perPlayerPerMinute: 60,
   perIpPerMinute: 180,
+  /** Max live "Matches: …" lookups per player per minute (sent as they type, after a short pause). */
+  previewsPerMinute: 240,
 };
 
-/**
- * The dig: SkyBlock's mining islands, top to bottom. Purely visual (never affects questions).
- * `depth` = blocks dug needed to reach the layer. Max score per dig is promptsPerDig × 100 = 500 blocks.
- * `island` groups sub-layers so the banner says "You broke into the Deep Caverns!" once.
- */
-export const DIG_LAYERS = [
-  { id: "hub", island: "Hub", name: "Hub", depth: 0, sky: "#7EC8F2", block: "grass" },
-  { id: "gold_mine", island: "Gold Mine", name: "Gold Mine", depth: 25, sky: "#6B5A2E", block: "gold_ore" },
-  { id: "dc_gunpowder", island: "Deep Caverns", name: "Gunpowder Mines", depth: 60, sky: "#3D3D3D", block: "stone" },
-  { id: "dc_lapis", island: "Deep Caverns", name: "Lapis Quarry", depth: 85, sky: "#1E3270", block: "lapis_ore" },
-  { id: "dc_pigmen", island: "Deep Caverns", name: "Pigmen's Den", depth: 110, sky: "#5A1A1A", block: "redstone_ore" },
-  { id: "dc_slime", island: "Deep Caverns", name: "Slime Hill", depth: 135, sky: "#1F4D2A", block: "emerald_ore" },
-  { id: "dc_diamond", island: "Deep Caverns", name: "Diamond Reserve", depth: 160, sky: "#1B4D52", block: "diamond_ore" },
-  { id: "dc_obsidian", island: "Deep Caverns", name: "Obsidian Sanctuary", depth: 185, sky: "#1A1026", block: "obsidian" },
-  { id: "dm_upper", island: "Dwarven Mines", name: "Upper Mines", depth: 210, sky: "#3B4048", block: "mithril" },
-  { id: "dm_mist", island: "Dwarven Mines", name: "The Mist", depth: 260, sky: "#5C6670", block: "mithril" },
-  { id: "ch_jungle", island: "Crystal Hollows", name: "Jungle", depth: 290, sky: "#1C3B1A", block: "amethyst" },
-  { id: "ch_mithril", island: "Crystal Hollows", name: "Mithril Deposits", depth: 310, sky: "#2A4A4A", block: "jade" },
-  { id: "ch_goblin", island: "Crystal Hollows", name: "Goblin Holdout", depth: 330, sky: "#4A3A1A", block: "amber" },
-  { id: "ch_precursor", island: "Crystal Hollows", name: "Precursor Remnants", depth: 350, sky: "#2A2F4A", block: "sapphire" },
-  { id: "ch_nucleus", island: "Crystal Hollows", name: "Crystal Nucleus", depth: 370, sky: "#3A1F4A", block: "crystal" },
-  { id: "ch_magma", island: "Crystal Hollows", name: "Magma Fields", depth: 395, sky: "#4A1A0A", block: "topaz" },
-  { id: "gt_icewall", island: "Glacite Tunnels", name: "Great Ice Wall", depth: 420, sky: "#5A7A99", block: "glacite" },
-  { id: "gt_tunnels", island: "Glacite Tunnels", name: "Glacite Tunnels", depth: 435, sky: "#3F6A8A", block: "glacite" },
-  { id: "gt_lake", island: "Glacite Tunnels", name: "Great Glacite Lake", depth: 455, sky: "#2A4F70", block: "glacite" },
-  { id: "gm_mineshafts", island: "Glacite Mineshafts", name: "Glacite Mineshafts", depth: 475, sky: "#1A2F45", block: "umber" },
-] as const;
+// The dig route (islands, floors, tools) lives in src/config/expeditions.ts.
 
 export type TierId = (typeof TIERS)[number]["id"];
-export type DigLayer = (typeof DIG_LAYERS)[number];

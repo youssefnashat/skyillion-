@@ -94,7 +94,7 @@ async function main() {
   await inBatches(newRows, 500, async (b: any[]) => {
     const { data, error } = await db
       .from("prompts")
-      .insert(b.map((p) => ({ gen_key: p.key, family: p.family, text: p.text, generated_text: p.text, status: "pending", source: "generated" })))
+      .insert(b.map((p) => ({ gen_key: p.key, family: p.family, text: p.text, generated_text: p.text, hint: p.hint ?? null, status: "pending", source: "generated" })))
       .select("id,gen_key,text_edited");
     check(error, "prompts insert");
     for (const r of data ?? []) byKey.set(r.gen_key, r);
@@ -103,7 +103,7 @@ async function main() {
   for (const p of content.prompts) {
     const row = byKey.get(p.key);
     if (newRows.includes(p)) continue;
-    const patch: any = { family: p.family, generated_text: p.text, stale: false, updated_at: new Date().toISOString() };
+    const patch: any = { family: p.family, generated_text: p.text, hint: p.hint ?? null, stale: false, updated_at: new Date().toISOString() };
     if (!row.text_edited) patch.text = p.text;
     check((await db.from("prompts").update(patch).eq("id", row.id)).error, "prompts update");
     updated++;

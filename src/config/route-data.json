@@ -1,0 +1,53 @@
+{
+ "tools": {
+  "Rookie Pickaxe": {
+   "rarity": "COMMON",
+   "miningSpeed": 150,
+   "icon": {
+    "tex": "/mc/sb/ROOKIE_PICKAXE.png"
+   }
+  },
+  "Lapis Pickaxe": {
+   "rarity": "UNCOMMON",
+   "miningSpeed": 200,
+   "icon": {
+    "tex": "/mc/sb/LAPIS_PICKAXE.png"
+   }
+  },
+  "Mithril Pickaxe": {
+   "rarity": "UNCOMMON",
+   "miningSpeed": 300,
+   "icon": {
+    "tex": "/mc/sb/MITHRIL_PICKAXE.png"
+   }
+  },
+  "Mithril Drill SX-R226": {
+   "rarity": "RARE",
+   "miningSpeed": 450,
+   "icon": {
+    "tex": "/mc/sb/MITHRIL_DRILL_1.png"
+   }
+  },
+  "Titanium Drill DR-X355": {
+   "rarity": "EPIC",
+   "miningSpeed": 700,
+   "icon": {
+    "tex": "/mc/sb/TITANIUM_DRILL_1.png"
+   }
+  },
+  "Titanium Drill DR-X655": {
+   "rarity": "LEGENDARY",
+   "miningSpeed": 1600,
+   "icon": {
+    "tex": "/mc/sb/TITANIUM_DRILL_4.png"
+   }
+  },
+  "Divan's Drill": {
+   "rarity": "MYTHIC",
+   "miningSpeed": 1800,
+   "icon": {
+    "tex": "/mc/sb/DIVAN_DRILL.png"
+   }
+  }
+ }
+}

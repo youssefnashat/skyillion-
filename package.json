@@ -7,10 +7,14 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "content": "tsx scripts/build-content.ts",
+    "content": "tsx scripts/build-content.ts && tsx scripts/build-route.ts",
     "load": "npm run content && tsx scripts/load-db.ts",
     "test": "tsx --test tests/*.test.ts",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "popularity": "tsx scripts/fetch-popularity.ts",
+    "mobtypes": "tsx scripts/fetch-mob-types.ts",
+    "gui": "tsx scripts/build-gui.ts",
+    "icons": "tsx scripts/fetch-icons.ts && tsx scripts/fetch-tool-art.ts"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.120.0",

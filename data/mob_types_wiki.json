@@ -1,0 +1,2402 @@
+{
+ "fetchedAt": "2026-12-10T01:22:20.428Z",
+ "source": "https://hypixelskyblock.minecraft.wiki/w/Mob_Types (CC BY-NC-SA 3.0)",
+ "mobs": {
+  "Apex Dragon": [
+   "Airborne",
+   "Arcane",
+   "Ender"
+  ],
+  "Bat (Catacombs)": [
+   "Airborne",
+   "Animal"
+  ],
+  "Bat (Headless Horseman)": [
+   "Airborne",
+   "Animal",
+   "Spooky"
+  ],
+  "Bat (Private Island)": [
+   "Airborne",
+   "Animal"
+  ],
+  "Bat Piñata": [
+   "Airborne",
+   "Shielded",
+   "Spooky"
+  ],
+  "Beeheemoth": [
+   "Airborne",
+   "Critter"
+  ],
+  "Bloodbat": [
+   "Airborne",
+   "Critter"
+  ],
+  "Blue Jay": [
+   "Airborne",
+   "Critter",
+   "Timid"
+  ],
+  "Bluebird": [
+   "Airborne",
+   "Critter"
+  ],
+  "Butterfly": [
+   "Airborne",
+   "Arcane",
+   "Subterranean"
+  ],
+  "Cinderbat": [
+   "Airborne",
+   "Animal",
+   "Infernal"
+  ],
+  "Dive Ghast": [
+   "Airborne",
+   "Cubic"
+  ],
+  "Dreadwing": [
+   "Airborne",
+   "Critter",
+   "Woodland"
+  ],
+  "Driftling": [
+   "Airborne",
+   "Critter",
+   "Subterranean"
+  ],
+  "Dropship": [
+   "Airborne",
+   "Arcane",
+   "Cubic"
+  ],
+  "Ender Dragon": [
+   "Airborne",
+   "Arcane",
+   "Ender"
+  ],
+  "Fire Bat": [
+   "Airborne",
+   "Animal",
+   "Infernal"
+  ],
+  "Flame Dragon": [
+   "Airborne",
+   "Arcane",
+   "Ender"
+  ],
+  "Flitter": [
+   "Airborne",
+   "Critter",
+   "Subterranean"
+  ],
+  "Gemzie": [
+   "Airborne",
+   "Arcane",
+   "Critter"
+  ],
+  "Ghast": [
+   "Airborne",
+   "Cubic"
+  ],
+  "Ghast (Minion Mob)": [
+   "Airborne",
+   "Cubic"
+  ],
+  "Ghast (Stranded)": [
+   "Airborne",
+   "Cubic"
+  ],
+  "Hivethief": [
+   "Airborne",
+   "Critter",
+   "Cubic"
+  ],
+  "Honeybug": [
+   "Airborne",
+   "Critter"
+  ],
+  "Honeybuzz": [
+   "Airborne",
+   "Critter"
+  ],
+  "Ice Dragon": [
+   "Airborne",
+   "Arcane",
+   "Ender"
+  ],
+  "Invisibug": [
+   "Airborne",
+   "Critter"
+  ],
+  "Macaw": [
+   "Airborne",
+   "Critter",
+   "Elusive"
+  ],
+  "Mega Bat": [
+   "Airborne",
+   "Shielded",
+   "Spooky"
+  ],
+  "Murkbat": [
+   "Airborne",
+   "Critter"
+  ],
+  "Parakeet": [
+   "Airborne",
+   "Critter"
+  ],
+  "Phanflare": [
+   "Airborne",
+   "Critter",
+   "Woodland"
+  ],
+  "Phanpyre": [
+   "Airborne",
+   "Critter",
+   "Woodland"
+  ],
+  "Pollendart": [
+   "Airborne",
+   "Critter"
+  ],
+  "Powder Ghast": [
+   "Airborne",
+   "Cubic",
+   "Shielded"
+  ],
+  "Power Dragon": [
+   "Airborne",
+   "Arcane",
+   "Ender"
+  ],
+  "Primordial Bat": [
+   "Airborne",
+   "Animal"
+  ],
+  "Puck": [
+   "Airborne",
+   "Critter",
+   "Woodland"
+  ],
+  "Silkbreeze": [
+   "Airborne",
+   "Aquatic",
+   "Elusive"
+  ],
+  "Solsnatcher": [
+   "Airborne",
+   "Critter"
+  ],
+  "Soul Dragon": [
+   "Airborne",
+   "Arcane",
+   "Ender"
+  ],
+  "Sprawl": [
+   "Airborne",
+   "Aquatic"
+  ],
+  "Torrid": [
+   "Airborne",
+   "Aquatic"
+  ],
+  "Witch's Bat": [
+   "Airborne",
+   "Shielded",
+   "Spooky"
+  ],
+  "Agarimoo": [
+   "Animal",
+   "Aquatic"
+  ],
+  "Alligator": [
+   "Animal",
+   "Aquatic",
+   "Elusive"
+  ],
+  "Ant": [
+   "Animal",
+   "Pest"
+  ],
+  "Atoll Croaker": [
+   "Animal",
+   "Aquatic"
+  ],
+  "Bambuleaf": [
+   "Animal",
+   "Critter",
+   "Woodland"
+  ],
+  "Barbarian": [
+   "Animal",
+   "Humanoid"
+  ],
+  "Barbarian Duke X": [
+   "Animal",
+   "Humanoid"
+  ],
+  "Belle": [
+   "Animal"
+  ],
+  "Billygoat": [
+   "Animal",
+   "Critter",
+   "Frozen"
+  ],
+  "Blessed Cretan Bull": [
+   "Animal",
+   "Mythological"
+  ],
+  "Blessed Siamese Lynxes": [
+   "Animal",
+   "Mythological"
+  ],
+  "Blue Ringed Octopus": [
+   "Animal",
+   "Aquatic",
+   "Elusive"
+  ],
+  "Blue Shark": [
+   "Animal",
+   "Aquatic"
+  ],
+  "Brineling": [
+   "Animal",
+   "Aquatic"
+  ],
+  "Carrot King": [
+   "Animal",
+   "Aquatic"
+  ],
+  "Catfish": [
+   "Animal",
+   "Aquatic"
+  ],
+  "Chicken": [
+   "Animal"
+  ],
+  "Chicken (Private Island)": [
+   "Animal"
+  ],
+  "Chickzilla": [
+   "Animal",
+   "Arcane"
+  ],
+  "Cow": [
+   "Animal"
+  ],
+  "Cow (Private Island)": [
+   "Animal"
+  ],
+  "Drybark": [
+   "Animal",
+   "Critter",
+   "Woodland"
+  ],
+  "Empyrean Cretan Bull": [
+   "Animal",
+   "Mythological"
+  ],
+  "Empyrean Harpy": [
+   "Animal",
+   "Humanoid",
+   "Mythological"
+  ],
+  "Empyrean Minotaur": [
+   "Animal",
+   "Humanoid",
+   "Mythological"
+  ],
+  "Empyrean Siamese Lynxes": [
+   "Animal",
+   "Mythological"
+  ],
+  "Exalted Cretan Bull": [
+   "Animal",
+   "Mythological"
+  ],
+  "Exalted Harpy": [
+   "Animal",
+   "Humanoid",
+   "Mythological"
+  ],
+  "Exalted Minotaur": [
+   "Animal",
+   "Humanoid",
+   "Mythological"
+  ],
+  "Exalted Siamese Lynxes": [
+   "Animal",
+   "Mythological"
+  ],
+  "Fiery Scuttler": [
+   "Animal",
+   "Elusive",
+   "Magmatic"
+  ],
+  "Fire Eel": [
+   "Animal",
+   "Magmatic"
+  ],
+  "Firefox": [
+   "Animal",
+   "Critter",
+   "Woodland"
+  ],
+  "Fluffling": [
+   "Animal",
+   "Critter",
+   "Woodland"
+  ],
+  "Fried Chicken": [
+   "Animal",
+   "Magmatic"
+  ],
+  "Frog Man": [
+   "Animal",
+   "Aquatic",
+   "Humanoid"
+  ],
+  "Frog Prince": [
+   "Animal",
+   "Aquatic",
+   "Elusive"
+  ],
+  "Glacite Mutt": [
+   "Animal",
+   "Glacial"
+  ],
+  "Goliath Barbarian": [
+   "Animal",
+   "Humanoid"
+  ],
+  "GorF": [
+   "Animal",
+   "Aquatic",
+   "Arcane"
+  ],
+  "Great White Shark": [
+   "Animal",
+   "Aquatic",
+   "Elusive"
+  ],
+  "Grizzly Bear": [
+   "Animal",
+   "Elusive",
+   "Woodland"
+  ],
+  "Groundhog": [
+   "Animal",
+   "Critter",
+   "Woodland"
+  ],
+  "Headless Horseman": [
+   "Animal",
+   "Skeletal",
+   "Spooky"
+  ],
+  "Howling Spirit": [
+   "Animal",
+   "Arcane"
+  ],
+  "Inkling": [
+   "Animal",
+   "Aquatic"
+  ],
+  "Kada Knight": [
+   "Animal",
+   "Undead"
+  ],
+  "Lonewolf": [
+   "Animal"
+  ],
+  "Manta Ray": [
+   "Animal",
+   "Aquatic"
+  ],
+  "Manticore": [
+   "Animal",
+   "Elusive",
+   "Mythological"
+  ],
+  "Mochibear": [
+   "Animal",
+   "Critter",
+   "Woodland"
+  ],
+  "Moogma": [
+   "Animal",
+   "Magmatic"
+  ],
+  "Mossybit": [
+   "Animal",
+   "Critter",
+   "Woodland"
+  ],
+  "Mushroom Bull": [
+   "Animal"
+  ],
+  "Mushroom Cow": [
+   "Animal"
+  ],
+  "Nessie": [
+   "Animal",
+   "Aquatic",
+   "Elusive"
+  ],
+  "Nurse Shark": [
+   "Animal",
+   "Aquatic"
+  ],
+  "Oasis Rabbit": [
+   "Animal",
+   "Aquatic"
+  ],
+  "Oasis Sheep": [
+   "Animal",
+   "Aquatic"
+  ],
+  "Old Wolf": [
+   "Animal"
+  ],
+  "Old Wolf (Stranded)": [
+   "Animal"
+  ],
+  "Pack Enforcer": [
+   "Animal"
+  ],
+  "Pack Spirit": [
+   "Animal",
+   "Arcane"
+  ],
+  "Pangolin": [
+   "Animal",
+   "Critter",
+   "Timid"
+  ],
+  "Pig": [
+   "Animal"
+  ],
+  "Pig (Private Island)": [
+   "Animal"
+  ],
+  "Plhlegblast": [
+   "Animal",
+   "Elusive",
+   "Magmatic"
+  ],
+  "Polaris": [
+   "Animal",
+   "Critter",
+   "Frozen"
+  ],
+  "Poochtergeist": [
+   "Animal",
+   "Arcane"
+  ],
+  "Puddle Jumper": [
+   "Animal",
+   "Aquatic",
+   "Elusive"
+  ],
+  "Queen Ant": [
+   "Animal",
+   "Elusive",
+   "Pest"
+  ],
+  "Rabbit": [
+   "Animal"
+  ],
+  "Rabbit (Private Island)": [
+   "Animal"
+  ],
+  "Rat (Hub)": [
+   "Animal"
+  ],
+  "Restless Spirit": [
+   "Animal",
+   "Arcane"
+  ],
+  "Rider of the Deep": [
+   "Animal",
+   "Aquatic",
+   "Undead"
+  ],
+  "Sea Leech": [
+   "Animal",
+   "Aquatic"
+  ],
+  "Seashine": [
+   "Animal",
+   "Aquatic",
+   "Elusive"
+  ],
+  "Sheep": [
+   "Animal"
+  ],
+  "Sheep (Private Island)": [
+   "Animal"
+  ],
+  "Shellwise": [
+   "Animal",
+   "Aquatic",
+   "Critter"
+  ],
+  "Shiny Pig": [
+   "Animal"
+  ],
+  "Shyworm": [
+   "Animal",
+   "Critter",
+   "Timid"
+  ],
+  "Siamese Lynxes": [
+   "Animal",
+   "Mythological"
+  ],
+  "Skeleton Horse": [
+   "Animal",
+   "Skeletal"
+  ],
+  "Snapping Turtle": [
+   "Animal",
+   "Aquatic"
+  ],
+  "Snoozle": [
+   "Animal",
+   "Critter"
+  ],
+  "Soul of the Alpha": [
+   "Animal",
+   "Arcane"
+  ],
+  "Spike": [
+   "Animal",
+   "Aquatic",
+   "Critter"
+  ],
+  "Spirit Bat": [
+   "Animal",
+   "Arcane"
+  ],
+  "Spirit Bear": [
+   "Animal"
+  ],
+  "Spirit Bear (Watcher)": [
+   "Animal",
+   "Arcane"
+  ],
+  "Spirit Bull": [
+   "Animal",
+   "Arcane"
+  ],
+  "Spirit Chicken": [
+   "Animal",
+   "Arcane"
+  ],
+  "Spirit Rabbit": [
+   "Animal",
+   "Arcane"
+  ],
+  "Spirit Sheep": [
+   "Animal",
+   "Arcane"
+  ],
+  "Spirit Wolf": [
+   "Animal",
+   "Arcane"
+  ],
+  "Squid": [
+   "Animal",
+   "Aquatic"
+  ],
+  "Stalwart Cretan Bull": [
+   "Animal",
+   "Mythological"
+  ],
+  "Stalwart Harpy": [
+   "Animal",
+   "Humanoid",
+   "Mythological"
+  ],
+  "Stalwart Siamese Lynxes": [
+   "Animal",
+   "Mythological"
+  ],
+  "Sven Alpha": [
+   "Animal"
+  ],
+  "Sven Follower": [
+   "Animal"
+  ],
+  "Sven Packmaster": [
+   "Animal",
+   "Arcane"
+  ],
+  "Tadgang": [
+   "Animal",
+   "Aquatic"
+  ],
+  "Taurus": [
+   "Animal",
+   "Humanoid",
+   "Magmatic"
+  ],
+  "Tiger Shark": [
+   "Animal",
+   "Aquatic"
+  ],
+  "Titanoboa": [
+   "Animal",
+   "Aquatic",
+   "Elusive"
+  ],
+  "Troodon": [
+   "Animal",
+   "Critter"
+  ],
+  "Venerable Cretan Bull": [
+   "Animal",
+   "Mythological"
+  ],
+  "Venerable Harpy": [
+   "Animal",
+   "Humanoid",
+   "Mythological"
+  ],
+  "Venerable Minotaur": [
+   "Animal",
+   "Humanoid",
+   "Mythological"
+  ],
+  "Venerable Siamese Lynxes": [
+   "Animal",
+   "Mythological"
+  ],
+  "Volcanic Snail": [
+   "Animal",
+   "Magmatic"
+  ],
+  "Werewolf": [
+   "Animal",
+   "Aquatic",
+   "Spooky"
+  ],
+  "Wetwing": [
+   "Animal",
+   "Aquatic",
+   "Undead"
+  ],
+  "Wild Spirit": [
+   "Animal",
+   "Arcane"
+  ],
+  "Wolf": [
+   "Animal"
+  ],
+  "Wolf (Stranded)": [
+   "Animal"
+  ],
+  "Wumpa": [
+   "Animal",
+   "Critter",
+   "Frozen"
+  ],
+  "Abyssal Miner": [
+   "Aquatic",
+   "Elusive",
+   "Subterranean"
+  ],
+  "Azure": [
+   "Aquatic",
+   "Woodland"
+  ],
+  "Banshee": [
+   "Aquatic",
+   "Humanoid"
+  ],
+  "Bayou Sludge": [
+   "Aquatic",
+   "Cubic"
+  ],
+  "Blessed Stranded Nymph": [
+   "Aquatic",
+   "Humanoid",
+   "Mythological"
+  ],
+  "Bloated Mithril Grubber": [
+   "Aquatic",
+   "Arthropod"
+  ],
+  "Bogged": [
+   "Aquatic",
+   "Skeletal"
+  ],
+  "Cavernfish": [
+   "Aquatic",
+   "Critter",
+   "Subterranean"
+  ],
+  "Chaos Guardian": [
+   "Aquatic",
+   "Arcane"
+  ],
+  "Cod": [
+   "Aquatic",
+   "Woodland"
+  ],
+  "Coralot": [
+   "Aquatic",
+   "Critter",
+   "Timid"
+  ],
+  "Drowned Captain": [
+   "Aquatic",
+   "Undead"
+  ],
+  "Dumpster Diver": [
+   "Aquatic",
+   "Humanoid"
+  ],
+  "Ember": [
+   "Aquatic",
+   "Critter"
+  ],
+  "Empyrean Stranded Nymph": [
+   "Aquatic",
+   "Humanoid",
+   "Mythological"
+  ],
+  "Ent": [
+   "Aquatic",
+   "Woodland"
+  ],
+  "Exalted Stranded Nymph": [
+   "Aquatic",
+   "Humanoid",
+   "Mythological"
+  ],
+  "Flipflopper": [
+   "Aquatic",
+   "Critter",
+   "Elusive"
+  ],
+  "Frosty": [
+   "Aquatic",
+   "Construct",
+   "Frozen"
+  ],
+  "Frozen Steve": [
+   "Aquatic",
+   "Frozen",
+   "Humanoid"
+  ],
+  "Giant Isopod": [
+   "Aquatic",
+   "Arthropod",
+   "Elusive"
+  ],
+  "Gimmiegold": [
+   "Aquatic",
+   "Critter"
+  ],
+  "Grim Reaper": [
+   "Aquatic",
+   "Elusive",
+   "Spooky"
+  ],
+  "Haggard": [
+   "Aquatic",
+   "Skeletal"
+  ],
+  "Healthy Guardian": [
+   "Aquatic",
+   "Arcane"
+  ],
+  "Hub Guardian": [
+   "Aquatic",
+   "Elusive",
+   "Shielded"
+  ],
+  "Hydrospear": [
+   "Aquatic",
+   "Undead",
+   "Woodland"
+  ],
+  "Joydive": [
+   "Aquatic",
+   "Critter",
+   "Timid"
+  ],
+  "Jumpin' Jack": [
+   "Aquatic",
+   "Spooky"
+  ],
+  "Large Mithril Grubber": [
+   "Aquatic",
+   "Arthropod"
+  ],
+  "Laser Guardian": [
+   "Aquatic",
+   "Arcane"
+  ],
+  "Lotum": [
+   "Aquatic",
+   "Critter"
+  ],
+  "Lotus Guardian": [
+   "Aquatic",
+   "Construct"
+  ],
+  "Lotusfish": [
+   "Aquatic",
+   "Critter"
+  ],
+  "Lumisquid": [
+   "Aquatic",
+   "Critter",
+   "Woodland"
+  ],
+  "Mantis Shrimp": [
+   "Aquatic",
+   "Critter"
+  ],
+  "Medium Mithril Grubber": [
+   "Aquatic",
+   "Arthropod"
+  ],
+  "Mithril Grubber": [
+   "Aquatic",
+   "Arthropod"
+  ],
+  "Nightmare": [
+   "Aquatic",
+   "Spooky",
+   "Undead"
+  ],
+  "Nozzlenose": [
+   "Aquatic",
+   "Critter",
+   "Timid"
+  ],
+  "Nutcracker": [
+   "Aquatic",
+   "Frozen",
+   "Humanoid"
+  ],
+  "Outpost Protector": [
+   "Aquatic",
+   "Construct"
+  ],
+  "Phantom Fisher": [
+   "Aquatic",
+   "Elusive",
+   "Spooky"
+  ],
+  "Poisoned Water Worm": [
+   "Aquatic",
+   "Arthropod",
+   "Subterranean"
+  ],
+  "Reinforced Guardian": [
+   "Aquatic",
+   "Arcane"
+  ],
+  "Rogue Guardian": [
+   "Aquatic",
+   "Arcane"
+  ],
+  "Salmon": [
+   "Aquatic",
+   "Woodland"
+  ],
+  "Scarecrow": [
+   "Aquatic",
+   "Spooky"
+  ],
+  "Sea Archer": [
+   "Aquatic",
+   "Skeletal"
+  ],
+  "Sea Walker": [
+   "Aquatic",
+   "Undead"
+  ],
+  "Sea Witch": [
+   "Aquatic",
+   "Arcane",
+   "Humanoid"
+  ],
+  "Seacurse": [
+   "Aquatic",
+   "Undead",
+   "Woodland"
+  ],
+  "Sepialot": [
+   "Aquatic",
+   "Critter",
+   "Timid"
+  ],
+  "Shuddersquid": [
+   "Aquatic",
+   "Critter",
+   "Frozen"
+  ],
+  "Solar": [
+   "Aquatic",
+   "Critter"
+  ],
+  "Stalwart Stranded Nymph": [
+   "Aquatic",
+   "Humanoid",
+   "Mythological"
+  ],
+  "Strongarm": [
+   "Aquatic",
+   "Construct",
+   "Critter"
+  ],
+  "Tepid": [
+   "Aquatic",
+   "Critter"
+  ],
+  "Tewtil": [
+   "Aquatic",
+   "Critter"
+  ],
+  "The Loch Emperor": [
+   "Aquatic",
+   "Elusive",
+   "Skeletal"
+  ],
+  "The Professor": [
+   "Aquatic",
+   "Arcane",
+   "Humanoid"
+  ],
+  "Tidetot": [
+   "Aquatic",
+   "Undead",
+   "Woodland"
+  ],
+  "Timil": [
+   "Aquatic",
+   "Critter",
+   "Timid"
+  ],
+  "Trash Gobbler": [
+   "Aquatic",
+   "Arthropod"
+  ],
+  "Venerable Stranded Nymph": [
+   "Aquatic",
+   "Humanoid",
+   "Mythological"
+  ],
+  "Verdant": [
+   "Aquatic",
+   "Woodland"
+  ],
+  "Watchful Eye": [
+   "Aquatic"
+  ],
+  "Water Hydra": [
+   "Aquatic",
+   "Elusive",
+   "Shielded"
+  ],
+  "Water Snake": [
+   "Aquatic",
+   "Critter"
+  ],
+  "Water Worm": [
+   "Aquatic",
+   "Subterranean"
+  ],
+  "Wiki Tiki": [
+   "Aquatic",
+   "Construct",
+   "Elusive"
+  ],
+  "Yeti": [
+   "Aquatic",
+   "Elusive",
+   "Frozen"
+  ],
+  "Arachne": [
+   "Arcane",
+   "Arthropod"
+  ],
+  "Ashfang": [
+   "Arcane",
+   "Infernal"
+  ],
+  "Automaton": [
+   "Arcane",
+   "Construct",
+   "Subterranean"
+  ],
+  "Bladesoul": [
+   "Arcane",
+   "Skeletal",
+   "Wither"
+  ],
+  "Bonzo": [
+   "Arcane",
+   "Humanoid",
+   "Undead"
+  ],
+  "Bonzo (Watcher)": [
+   "Arcane",
+   "Humanoid"
+  ],
+  "Chaosmite": [
+   "Arcane",
+   "Arthropod",
+   "Ender"
+  ],
+  "Charged Creeper": [
+   "Arcane",
+   "Cubic"
+  ],
+  "Doomspiral": [
+   "Arcane",
+   "Critter",
+   "Humanoid"
+  ],
+  "Duplico": [
+   "Arcane",
+   "Critter",
+   "Timid"
+  ],
+  "Exe": [
+   "Arcane"
+  ],
+  "Fels": [
+   "Arcane"
+  ],
+  "Fire Mage": [
+   "Arcane",
+   "Humanoid",
+   "Infernal"
+  ],
+  "Fireproof Witch": [
+   "Arcane",
+   "Humanoid",
+   "Magmatic"
+  ],
+  "Gazer": [
+   "Arcane",
+   "Critter"
+  ],
+  "Ghost": [
+   "Arcane",
+   "Subterranean"
+  ],
+  "Goldor": [
+   "Arcane",
+   "Wither"
+  ],
+  "Golem": [
+   "Arcane",
+   "Construct"
+  ],
+  "Hideonwall": [
+   "Arcane",
+   "Critter",
+   "Timid"
+  ],
+  "Hideyho": [
+   "Arcane",
+   "Critter",
+   "Humanoid"
+  ],
+  "Krondor Necromancer": [
+   "Arcane",
+   "Humanoid",
+   "Infernal"
+  ],
+  "Krondor Necromancer Summon": [
+   "Arcane",
+   "Undead"
+  ],
+  "Livid": [
+   "Arcane",
+   "Humanoid"
+  ],
+  "Livid (Watcher)": [
+   "Arcane",
+   "Humanoid"
+  ],
+  "Lost Adventurer (Holy)": [
+   "Arcane",
+   "Humanoid"
+  ],
+  "Lost Adventurer (Superior)": [
+   "Arcane",
+   "Humanoid"
+  ],
+  "Lost Adventurer (Unstable)": [
+   "Arcane",
+   "Humanoid"
+  ],
+  "Lost Adventurer (Young)": [
+   "Arcane",
+   "Humanoid"
+  ],
+  "Mage Outlaw": [
+   "Arcane",
+   "Humanoid"
+  ],
+  "Maxor": [
+   "Arcane",
+   "Wither"
+  ],
+  "Mimic": [
+   "Arcane",
+   "Construct"
+  ],
+  "Necron": [
+   "Arcane",
+   "Wither"
+  ],
+  "Redstone Warrior": [
+   "Arcane",
+   "Humanoid"
+  ],
+  "Sadan": [
+   "Arcane",
+   "Humanoid"
+  ],
+  "Scarf": [
+   "Arcane",
+   "Humanoid"
+  ],
+  "Scarf (Watcher)": [
+   "Arcane",
+   "Humanoid"
+  ],
+  "Shadow Assassin": [
+   "Arcane",
+   "Humanoid"
+  ],
+  "Star Sentry": [
+   "Arcane",
+   "Construct",
+   "Shielded"
+  ],
+  "Storm": [
+   "Arcane",
+   "Wither"
+  ],
+  "Summoned Skull": [
+   "Arcane"
+  ],
+  "Terracotta": [
+   "Arcane",
+   "Construct"
+  ],
+  "The Watcher": [
+   "Arcane"
+  ],
+  "The Wither King": [
+   "Arcane",
+   "Wither"
+  ],
+  "Thorn": [
+   "Arcane",
+   "Cubic"
+  ],
+  "Thunder": [
+   "Arcane",
+   "Elusive",
+   "Magmatic"
+  ],
+  "Undead Archer": [
+   "Arcane",
+   "Undead"
+  ],
+  "Undead Mage": [
+   "Arcane",
+   "Undead"
+  ],
+  "Undead Priest": [
+   "Arcane",
+   "Undead"
+  ],
+  "Undead Warrior": [
+   "Arcane",
+   "Undead"
+  ],
+  "Wai": [
+   "Arcane"
+  ],
+  "Witch": [
+   "Arcane",
+   "Humanoid"
+  ],
+  "Witch (Stranded)": [
+   "Arcane",
+   "Humanoid"
+  ],
+  "Wither Guard (Bladesoul)": [
+   "Arcane",
+   "Skeletal"
+  ],
+  "Wither Spectre": [
+   "Arcane",
+   "Wither"
+  ],
+  "Withermancer": [
+   "Arcane",
+   "Skeletal",
+   "Wither"
+  ],
+  "Zee": [
+   "Arcane"
+  ],
+  "Arachne's Brood": [
+   "Arthropod"
+  ],
+  "Arachne's Keeper": [
+   "Arthropod"
+  ],
+  "Areita": [
+   "Arthropod",
+   "Critter"
+  ],
+  "Broodmother": [
+   "Arthropod"
+  ],
+  "Cave Spider": [
+   "Arthropod"
+  ],
+  "Cave Spider (Broodmother)": [
+   "Arthropod"
+  ],
+  "Cavitak": [
+   "Arthropod"
+  ],
+  "Cellar Spider": [
+   "Arthropod",
+   "Subterranean"
+  ],
+  "Conjoined Brood": [
+   "Arthropod"
+  ],
+  "Dasher Spider": [
+   "Arthropod"
+  ],
+  "Dasher Spider (Stranded)": [
+   "Arthropod"
+  ],
+  "Deathmite": [
+   "Arthropod"
+  ],
+  "Endermite": [
+   "Arthropod",
+   "Ender"
+  ],
+  "Flaming Spider": [
+   "Arthropod",
+   "Infernal"
+  ],
+  "Flaming Worm": [
+   "Arthropod",
+   "Magmatic"
+  ],
+  "Honeymite": [
+   "Arthropod",
+   "Woodland"
+  ],
+  "Lava Leech": [
+   "Arthropod",
+   "Magmatic"
+  ],
+  "Litterbug": [
+   "Arthropod",
+   "Critter"
+  ],
+  "Lonely Spider": [
+   "Arthropod"
+  ],
+  "Mutant Tarantula": [
+   "Arthropod"
+  ],
+  "Nest Endermite": [
+   "Arthropod",
+   "Ender"
+  ],
+  "Parasite (Silverfish)": [
+   "Arthropod"
+  ],
+  "Primordial Hatchling": [
+   "Arthropod"
+  ],
+  "Primordial Jockey": [
+   "Arthropod"
+  ],
+  "Primordial Minion": [
+   "Arthropod"
+  ],
+  "Primordial Viscount": [
+   "Arthropod"
+  ],
+  "Silverfish (Jockey Skeleton)": [
+   "Arthropod"
+  ],
+  "Silverfish (Splitter Spider)": [
+   "Arthropod"
+  ],
+  "Silverfish (Stranded)": [
+   "Arthropod"
+  ],
+  "Silvo": [
+   "Arthropod"
+  ],
+  "Spider": [
+   "Arthropod"
+  ],
+  "Spider (Stranded)": [
+   "Arthropod"
+  ],
+  "Spider Jockey": [
+   "Arthropod",
+   "Skeletal"
+  ],
+  "Splitter Spider": [
+   "Arthropod"
+  ],
+  "Splitter Spider (Stranded)": [
+   "Arthropod"
+  ],
+  "Stag Beetle": [
+   "Arthropod",
+   "Critter"
+  ],
+  "Tarantula Beast": [
+   "Arthropod"
+  ],
+  "Tarantula Broodfather": [
+   "Arthropod"
+  ],
+  "Tarantula Spider": [
+   "Arthropod"
+  ],
+  "Tarantula Vermin": [
+   "Arthropod"
+  ],
+  "Thyst": [
+   "Arthropod",
+   "Subterranean"
+  ],
+  "Vittomite": [
+   "Arthropod",
+   "Ender"
+  ],
+  "Voracious Spider": [
+   "Arthropod"
+  ],
+  "Voracious Spider (Stranded)": [
+   "Arthropod"
+  ],
+  "Weaver Spider": [
+   "Arthropod"
+  ],
+  "Woodlouse": [
+   "Arthropod",
+   "Critter"
+  ],
+  "Bigfoot (Watcher)": [
+   "Construct",
+   "Undead"
+  ],
+  "Blazing Golem": [
+   "Construct",
+   "Wither"
+  ],
+  "Cheeky Tiki": [
+   "Construct",
+   "Woodland"
+  ],
+  "Empyrean Gaia Construct": [
+   "Construct",
+   "Mythological"
+  ],
+  "End Stone Protector": [
+   "Construct",
+   "Ender"
+  ],
+  "Exalted Gaia Construct": [
+   "Construct",
+   "Mythological"
+  ],
+  "Iron Golem": [
+   "Construct"
+  ],
+  "Jolly Pink Giant (Watcher)": [
+   "Construct",
+   "Undead"
+  ],
+  "L.A.S.R. (Watcher)": [
+   "Construct",
+   "Undead"
+  ],
+  "Lord Jawbus": [
+   "Construct",
+   "Elusive",
+   "Magmatic"
+  ],
+  "Shrieky Tiki": [
+   "Construct",
+   "Woodland"
+  ],
+  "Skeletor": [
+   "Construct",
+   "Skeletal",
+   "Undead"
+  ],
+  "Skeletor Prime": [
+   "Construct",
+   "Skeletal"
+  ],
+  "Sneaky Tiki": [
+   "Construct",
+   "Woodland"
+  ],
+  "Stalwart Gaia Construct": [
+   "Construct",
+   "Mythological"
+  ],
+  "Superprotectron": [
+   "Construct",
+   "Shielded"
+  ],
+  "The Diamond Giant (Watcher)": [
+   "Construct",
+   "Undead"
+  ],
+  "Venerable Gaia Construct": [
+   "Construct",
+   "Mythological"
+  ],
+  "Wither Sentry": [
+   "Construct",
+   "Wither"
+  ],
+  "Birries": [
+   "Critter"
+  ],
+  "Bunbun": [
+   "Critter"
+  ],
+  "Chuckwalla": [
+   "Critter",
+   "Subterranean",
+   "Timid"
+  ],
+  "Dustybit": [
+   "Critter",
+   "Subterranean"
+  ],
+  "Foxtrot": [
+   "Critter",
+   "Woodland"
+  ],
+  "Goldolot": [
+   "Critter",
+   "Elusive",
+   "Timid"
+  ],
+  "Hideonfloor": [
+   "Critter",
+   "Timid",
+   "Woodland"
+  ],
+  "Hideonleaf": [
+   "Critter",
+   "Woodland"
+  ],
+  "Hideonsun": [
+   "Critter",
+   "Cubic"
+  ],
+  "Honeyhog": [
+   "Critter",
+   "Woodland"
+  ],
+  "Mountain Goat": [
+   "Critter"
+  ],
+  "Rockmite": [
+   "Critter",
+   "Elusive",
+   "Timid"
+  ],
+  "Scrappy": [
+   "Critter",
+   "Subterranean",
+   "Timid"
+  ],
+  "Treefrog": [
+   "Critter",
+   "Woodland"
+  ],
+  "Woodchucker": [
+   "Critter",
+   "Woodland"
+  ],
+  "Baby Magma Slug": [
+   "Cubic",
+   "Magmatic"
+  ],
+  "Bal": [
+   "Cubic",
+   "Infernal",
+   "Shielded"
+  ],
+  "Creeper": [
+   "Cubic"
+  ],
+  "Creeper (Creeperlobber)": [
+   "Cubic"
+  ],
+  "Creeper (Stranded)": [
+   "Cubic"
+  ],
+  "Emerald Slime": [
+   "Cubic"
+  ],
+  "Hellwisp": [
+   "Cubic",
+   "Infernal",
+   "Subterranean"
+  ],
+  "Inferno Magma Cube": [
+   "Cubic",
+   "Infernal"
+  ],
+  "Kuudra": [
+   "Cubic",
+   "Infernal"
+  ],
+  "Kuudra Slasher": [
+   "Cubic",
+   "Infernal"
+  ],
+  "Magma Boss": [
+   "Cubic",
+   "Infernal"
+  ],
+  "Magma Cube": [
+   "Cubic",
+   "Infernal"
+  ],
+  "Magma Cube (Minion Mob)": [
+   "Cubic",
+   "Infernal"
+  ],
+  "Magma Cube (Stranded)": [
+   "Cubic",
+   "Infernal"
+  ],
+  "Magma Cube Rider": [
+   "Cubic",
+   "Infernal",
+   "Undead"
+  ],
+  "Magma Follower": [
+   "Cubic",
+   "Infernal"
+  ],
+  "Magma Glare": [
+   "Cubic",
+   "Infernal"
+  ],
+  "Magma Pillar": [
+   "Cubic",
+   "Magmatic"
+  ],
+  "Magma Slug": [
+   "Cubic",
+   "Magmatic"
+  ],
+  "Omegagma": [
+   "Cubic",
+   "Infernal"
+  ],
+  "Pack Magma Cube": [
+   "Cubic",
+   "Infernal"
+  ],
+  "Pyroclastic Worm": [
+   "Cubic",
+   "Magmatic"
+  ],
+  "Rain Slime": [
+   "Cubic"
+  ],
+  "Slime (Minion Mob)": [
+   "Cubic"
+  ],
+  "Slime (Private Island)": [
+   "Cubic"
+  ],
+  "Slimey Slime": [
+   "Cubic"
+  ],
+  "Sludge": [
+   "Cubic",
+   "Subterranean"
+  ],
+  "Sneaky Creeper": [
+   "Cubic"
+  ],
+  "Toxic Rain Slime": [
+   "Cubic"
+  ],
+  "Unstable Magma": [
+   "Cubic",
+   "Infernal"
+  ],
+  "Yog": [
+   "Cubic",
+   "Infernal",
+   "Subterranean"
+  ],
+  "Enderman": [
+   "Ender"
+  ],
+  "Enderman (Private Island)": [
+   "Ender"
+  ],
+  "Enderman (Stranded)": [
+   "Ender"
+  ],
+  "Obsidian Defender": [
+   "Ender",
+   "Wither"
+  ],
+  "Seer": [
+   "Ender"
+  ],
+  "Special Zealot": [
+   "Elusive",
+   "Ender"
+  ],
+  "Voidcrazed Maniac": [
+   "Ender"
+  ],
+  "Voidgloom Seraph": [
+   "Ender"
+  ],
+  "Voidling": [
+   "Ender"
+  ],
+  "Voidling Devotee": [
+   "Ender"
+  ],
+  "Voidling Extremist": [
+   "Ender"
+  ],
+  "Voidling Fanatic": [
+   "Ender"
+  ],
+  "Voidling Radical": [
+   "Ender"
+  ],
+  "Zealot": [
+   "Ender"
+  ],
+  "Zealot (Stranded)": [
+   "Ender"
+  ],
+  "Zealot Bruiser": [
+   "Ender"
+  ],
+  "Frozen Adventurer": [
+   "Frozen",
+   "Humanoid"
+  ],
+  "Grinch": [
+   "Frozen",
+   "Shielded",
+   "Timid"
+  ],
+  "Reindrake": [
+   "Elusive",
+   "Frozen",
+   "Shielded"
+  ],
+  "Glacite Bowman": [
+   "Glacial",
+   "Humanoid"
+  ],
+  "Glacite Caver": [
+   "Glacial",
+   "Humanoid"
+  ],
+  "Glacite Mage": [
+   "Glacial",
+   "Humanoid"
+  ],
+  "Glacite Walker": [
+   "Glacial",
+   "Humanoid"
+  ],
+  "Littlefoot": [
+   "Elusive",
+   "Glacial",
+   "Humanoid"
+  ],
+  "Angry Archaeologist": [
+   "Humanoid",
+   "Subterranean"
+  ],
+  "Blessed Minos Hunter": [
+   "Humanoid",
+   "Mythological"
+  ],
+  "Blue Jerry": [
+   "Humanoid",
+   "Shielded",
+   "Timid"
+  ],
+  "Boss Corleone": [
+   "Humanoid",
+   "Subterranean"
+  ],
+  "Creeperlobber": [
+   "Humanoid",
+   "Subterranean"
+  ],
+  "Empyrean Minos Champion": [
+   "Humanoid",
+   "Mythological"
+  ],
+  "Empyrean Minos Hunter": [
+   "Humanoid",
+   "Mythological"
+  ],
+  "Empyrean Minos Inquisitor": [
+   "Elusive",
+   "Humanoid",
+   "Mythological"
+  ],
+  "Empyrean Sphinx": [
+   "Elusive",
+   "Humanoid",
+   "Mythological"
+  ],
+  "Exalted Minos Champion": [
+   "Humanoid",
+   "Mythological"
+  ],
+  "Exalted Minos Hunter": [
+   "Humanoid",
+   "Mythological"
+  ],
+  "Exalted Minos Inquisitor": [
+   "Elusive",
+   "Humanoid",
+   "Mythological"
+  ],
+  "Exalted Sphinx": [
+   "Elusive",
+   "Humanoid",
+   "Mythological"
+  ],
+  "Executive Sebastian": [
+   "Humanoid"
+  ],
+  "Executive Viper": [
+   "Humanoid"
+  ],
+  "Executive Wendy": [
+   "Humanoid"
+  ],
+  "Fireslinger": [
+   "Humanoid",
+   "Subterranean"
+  ],
+  "Goblin": [
+   "Humanoid",
+   "Subterranean"
+  ],
+  "Goblin Flamethrower": [
+   "Humanoid",
+   "Subterranean"
+  ],
+  "Green Jerry": [
+   "Humanoid",
+   "Shielded",
+   "Timid"
+  ],
+  "Grunt": [
+   "Humanoid"
+  ],
+  "Kalhuiki Elder": [
+   "Humanoid"
+  ],
+  "Kalhuiki Tribe Member": [
+   "Humanoid"
+  ],
+  "Kalhuiki Youngling": [
+   "Humanoid"
+  ],
+  "Key Guardian": [
+   "Elusive",
+   "Humanoid"
+  ],
+  "King Midas": [
+   "Humanoid"
+  ],
+  "King Minos": [
+   "Elusive",
+   "Humanoid",
+   "Mythological"
+  ],
+  "Knifethrower": [
+   "Humanoid",
+   "Subterranean"
+  ],
+  "Matcho": [
+   "Humanoid",
+   "Infernal"
+  ],
+  "Minos Hunter": [
+   "Humanoid",
+   "Mythological"
+  ],
+  "Murderlover": [
+   "Humanoid",
+   "Subterranean"
+  ],
+  "Pitfighter": [
+   "Humanoid",
+   "Subterranean"
+  ],
+  "Purple Jerry": [
+   "Humanoid",
+   "Shielded",
+   "Timid"
+  ],
+  "Scion": [
+   "Humanoid"
+  ],
+  "Stalwart Minos Hunter": [
+   "Humanoid",
+   "Mythological"
+  ],
+  "Treasure Hoarder": [
+   "Humanoid",
+   "Subterranean"
+  ],
+  "Venerable Minos Champion": [
+   "Humanoid",
+   "Mythological"
+  ],
+  "Venerable Minos Hunter": [
+   "Humanoid",
+   "Mythological"
+  ],
+  "Weakling": [
+   "Humanoid",
+   "Subterranean"
+  ],
+  "Ashfang Acolyte": [
+   "Infernal"
+  ],
+  "Ashfang Follower": [
+   "Infernal"
+  ],
+  "Ashfang Underling": [
+   "Infernal"
+  ],
+  "Bald Blaze": [
+   "Infernal"
+  ],
+  "Bezal": [
+   "Infernal"
+  ],
+  "Blaze": [
+   "Infernal"
+  ],
+  "Blaze (Elle's Quest)": [
+   "Infernal"
+  ],
+  "Blaze (Higher or Lower)": [
+   "Infernal"
+  ],
+  "Blaze (Minion Mob)": [
+   "Infernal"
+  ],
+  "Blaze (Stranded)": [
+   "Infernal"
+  ],
+  "Blight": [
+   "Infernal",
+   "Undead"
+  ],
+  "Burningsoul Demon": [
+   "Infernal"
+  ],
+  "Explosive Imp": [
+   "Infernal",
+   "Undead"
+  ],
+  "Flare": [
+   "Infernal"
+  ],
+  "Flare Demon": [
+   "Infernal"
+  ],
+  "Infernal (Mob)": [
+   "Infernal"
+  ],
+  "Inferno Demonlord": [
+   "Infernal"
+  ],
+  "Kindleheart Demon": [
+   "Infernal"
+  ],
+  "Kuudra Berserker": [
+   "Infernal",
+   "Undead"
+  ],
+  "Kuudra Follower": [
+   "Infernal",
+   "Undead"
+  ],
+  "Kuudra Knocker": [
+   "Infernal",
+   "Undead"
+  ],
+  "Kuudra Landmine": [
+   "Infernal",
+   "Undead"
+  ],
+  "Lava Blaze": [
+   "Infernal",
+   "Magmatic"
+  ],
+  "Lava Flame": [
+   "Infernal",
+   "Magmatic"
+  ],
+  "Liquid Hot Magma": [
+   "Infernal"
+  ],
+  "Magma Bacteria": [
+   "Infernal"
+  ],
+  "Millennia-Aged Blaze": [
+   "Infernal",
+   "Subterranean"
+  ],
+  "Mutated Blaze": [
+   "Infernal"
+  ],
+  "Smoldering Blaze": [
+   "Infernal",
+   "Subterranean"
+  ],
+  "Wandering Blaze": [
+   "Infernal"
+  ],
+  "Lava Pigman": [
+   "Magmatic",
+   "Undead"
+  ],
+  "Ragnarok": [
+   "Elusive",
+   "Magmatic",
+   "Skeletal"
+  ],
+  "Stridersurfer": [
+   "Magmatic",
+   "Undead",
+   "Woodland"
+  ],
+  "Beetle": [
+   "Pest"
+  ],
+  "Cricket": [
+   "Pest"
+  ],
+  "Dragonfly": [
+   "Pest"
+  ],
+  "Earthworm": [
+   "Pest"
+  ],
+  "Field Mouse": [
+   "Elusive",
+   "Pest"
+  ],
+  "Firefly": [
+   "Pest"
+  ],
+  "Fly": [
+   "Pest"
+  ],
+  "Ghostfly": [
+   "Pest",
+   "Spooky"
+  ],
+  "Locust": [
+   "Pest"
+  ],
+  "Lunar Moth": [
+   "Pest"
+  ],
+  "Mite": [
+   "Pest"
+  ],
+  "Mosquito": [
+   "Pest"
+  ],
+  "Moth": [
+   "Pest"
+  ],
+  "Praying Mantis": [
+   "Pest"
+  ],
+  "Rat": [
+   "Pest"
+  ],
+  "Slug": [
+   "Pest"
+  ],
+  "Commitment Phobia": [
+   "Shielded",
+   "Spooky"
+  ],
+  "Crazy Witch": [
+   "Shielded",
+   "Spooky"
+  ],
+  "Crazy Witch (Stranded)": [
+   "Shielded",
+   "Spooky"
+  ],
+  "Darkness Shade": [
+   "Shielded",
+   "Spooky"
+  ],
+  "Deadline": [
+   "Shielded",
+   "Spooky"
+  ],
+  "Diamond Goblin": [
+   "Elusive",
+   "Shielded",
+   "Timid"
+  ],
+  "Golden Goblin": [
+   "Elusive",
+   "Shielded",
+   "Timid"
+  ],
+  "Golden Jerry": [
+   "Elusive",
+   "Shielded",
+   "Timid"
+  ],
+  "Math Teacher": [
+   "Shielded",
+   "Spooky"
+  ],
+  "Phantom Spirit": [
+   "Shielded",
+   "Spooky"
+  ],
+  "Phantom Spirit (Stranded)": [
+   "Shielded",
+   "Spooky"
+  ],
+  "Primal Fear": [
+   "Shielded",
+   "Spooky"
+  ],
+  "Public Speaking Demon": [
+   "Shielded",
+   "Spooky"
+  ],
+  "Scary Jerry": [
+   "Shielded",
+   "Spooky"
+  ],
+  "Scary Jerry (Stranded)": [
+   "Shielded",
+   "Spooky"
+  ],
+  "Scatha": [
+   "Elusive",
+   "Shielded",
+   "Subterranean"
+  ],
+  "Stoneworm": [
+   "Shielded",
+   "Subterranean"
+  ],
+  "Trick or Treater": [
+   "Shielded",
+   "Spooky"
+  ],
+  "Trick or Treater (Stranded)": [
+   "Shielded",
+   "Spooky"
+  ],
+  "Vegan Crawler": [
+   "Shielded",
+   "Spooky"
+  ],
+  "Wither Gourd": [
+   "Shielded",
+   "Spooky"
+  ],
+  "Wither Gourd (Stranded)": [
+   "Shielded",
+   "Spooky"
+  ],
+  "Wraith": [
+   "Shielded",
+   "Spooky"
+  ],
+  "Wraith (Stranded)": [
+   "Shielded",
+   "Spooky"
+  ],
+  "Zombuddy": [
+   "Shielded",
+   "Undead"
+  ],
+  "Chillblade": [
+   "Skeletal",
+   "Woodland"
+  ],
+  "Chillshot": [
+   "Skeletal",
+   "Woodland"
+  ],
+  "Flint Skeleton": [
+   "Skeletal"
+  ],
+  "Jockey Skeleton": [
+   "Skeletal"
+  ],
+  "Miner Skeleton": [
+   "Skeletal"
+  ],
+  "Scared Skeleton": [
+   "Skeletal",
+   "Timid"
+  ],
+  "Skeleton": [
+   "Skeletal"
+  ],
+  "Skeleton (Stranded)": [
+   "Skeletal"
+  ],
+  "Skeleton (Unincorporated)": [
+   "Skeletal"
+  ],
+  "Skeleton Grunt": [
+   "Skeletal"
+  ],
+  "Skeleton Lord": [
+   "Skeletal"
+  ],
+  "Skeleton Master": [
+   "Skeletal"
+  ],
+  "Skeleton Soldier": [
+   "Skeletal"
+  ],
+  "Sniper": [
+   "Skeletal"
+  ],
+  "Super Archer": [
+   "Skeletal"
+  ],
+  "Undead Skeleton": [
+   "Skeletal",
+   "Undead"
+  ],
+  "Wither Guard": [
+   "Skeletal",
+   "Undead",
+   "Wither"
+  ],
+  "Wither Husk": [
+   "Skeletal",
+   "Wither"
+  ],
+  "Wither Miner": [
+   "Skeletal",
+   "Undead",
+   "Wither"
+  ],
+  "Wither Skeleton": [
+   "Skeletal",
+   "Wither"
+  ],
+  "Headless Zombie": [
+   "Spooky",
+   "Undead"
+  ],
+  "Admin": [
+   "Subterranean",
+   "Undead"
+  ],
+  "Crypt Dreadlord": [
+   "Subterranean",
+   "Undead",
+   "Wither"
+  ],
+  "Crypt Lurker": [
+   "Subterranean",
+   "Undead"
+  ],
+  "Crypt Souleater": [
+   "Subterranean",
+   "Undead",
+   "Wither"
+  ],
+  "Crypt Undead": [
+   "Subterranean",
+   "Undead"
+  ],
+  "Prince": [
+   "Subterranean",
+   "Undead"
+  ],
+  "Apostle": [
+   "Undead",
+   "Wither"
+  ],
+  "Atoned Champion": [
+   "Undead"
+  ],
+  "Atoned Horror": [
+   "Undead"
+  ],
+  "Atoned Revenant": [
+   "Undead"
+  ],
+  "Bigfoot": [
+   "Undead"
+  ],
+  "Crypt Ghoul": [
+   "Undead"
+  ],
+  "Crypt Ghoul (Stranded)": [
+   "Undead"
+  ],
+  "Deformed Revenant": [
+   "Undead"
+  ],
+  "Golden Ghoul": [
+   "Undead"
+  ],
+  "Golden Ghoul (Stranded)": [
+   "Undead"
+  ],
+  "Graveyard Zombie": [
+   "Undead"
+  ],
+  "Jolly Pink Giant": [
+   "Undead"
+  ],
+  "L.A.S.R.": [
+   "Undead"
+  ],
+  "Lapis Zombie": [
+   "Undead"
+  ],
+  "Lapis Zombie (Stranded)": [
+   "Undead"
+  ],
+  "Miner Zombie": [
+   "Undead"
+  ],
+  "Mutant Giant": [
+   "Undead"
+  ],
+  "Parched": [
+   "Undead",
+   "Woodland"
+  ],
+  "Redstone Piglin": [
+   "Undead"
+  ],
+  "Redstone Pigman (Stranded)": [
+   "Undead"
+  ],
+  "Revenant Champion": [
+   "Undead"
+  ],
+  "Revenant Horror": [
+   "Undead"
+  ],
+  "Revenant Sycophant": [
+   "Undead"
+  ],
+  "Super Tank Zombie": [
+   "Undead"
+  ],
+  "Tank Zombie": [
+   "Undead"
+  ],
+  "The Diamond Giant": [
+   "Undead"
+  ],
+  "Undead (Bonzo)": [
+   "Undead"
+  ],
+  "Undead (Watcher)": [
+   "Undead"
+  ],
+  "Zombie": [
+   "Undead"
+  ],
+  "Zombie (Stranded)": [
+   "Undead"
+  ],
+  "Zombie Commander": [
+   "Undead"
+  ],
+  "Zombie Grunt": [
+   "Undead"
+  ],
+  "Zombie Knight": [
+   "Undead"
+  ],
+  "Zombie Lord": [
+   "Undead"
+  ],
+  "Zombie Soldier": [
+   "Undead"
+  ],
+  "Zombie Villager": [
+   "Undead"
+  ],
+  "Zombie Villager (Stranded)": [
+   "Undead"
+  ],
+  "Smog": [
+   "Wither"
+  ],
+  "Vanquisher": [
+   "Elusive",
+   "Wither"
+  ],
+  "Hewver": [
+   "Woodland"
+  ]
+ }
+}

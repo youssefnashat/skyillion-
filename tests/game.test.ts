@@ -13,7 +13,7 @@ const cands = (text: string): Candidate[] => {
   assert.ok(p, text);
   return p.answers.map((a) => {
     const e = c.idx.all.get(a.id)!;
-    return { id: e.id, name: e.name, norm: e.norm };
+    return { id: e.id, name: e.name, norm: e.norm, kind: e.kind };
   });
 };
 const m = (input: string, prompt: string) => matchAnswer(input, cands(prompt), aliases, known);
@@ -126,4 +126,26 @@ test("a part that fits several answers asks for more", () => {
 
 test("a full name for the wrong prompt still says so", () => {
   assert.equal(m("hyperion", "Name a helmet").kind, "wrong_prompt");
+});
+
+test("a name shared by a pet and a mob is read as the mob on a mob prompt", () => {
+  const r = m("skeleton", "Name a Pest mob");
+  assert.equal(r.kind, "wrong_prompt");
+  assert.equal(r.kind === "wrong_prompt" && r.known.kind, "mob");
+});
+
+test("skeleton on the Undead prompt fills in Undead Skeleton (mobs can have several types)", () => {
+  const r = m("skeleton", "Name an Undead mob");
+  assert.equal(r.kind === "correct" && r.name, "Undead Skeleton");
+});
+
+test("autocorrect is generous with this prompt's answers", () => {
+  // two slips in a 7-letter word
+  const r = m("hpyerin", "Name a Legendary weapon");
+  assert.equal(r.kind === "correct" && r.name, "Hyperion");
+  // the start of a name is enough when it points at one answer
+  const p = m("terminat", "Name a Legendary weapon");
+  assert.equal(p.kind === "correct" && p.name, "Terminator");
+  const n = m("necrons blade", "Name a Legendary weapon");
+  assert.equal(n.kind === "correct" && n.name, "Necron's Blade (Unrefined)");
 });

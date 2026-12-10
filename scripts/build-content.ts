@@ -19,6 +19,21 @@ export function buildContent() {
   const raw = readData(DATA);
   const idx = buildEntities(raw);
   computeMentions(raw, idx);
+  // real-world popularity, if fetched (npm run popularity); optional so the build works without it
+  const popFile = path.join(DATA, "popularity.json");
+  if (fs.existsSync(popFile)) {
+    const pop = JSON.parse(fs.readFileSync(popFile, "utf8")) as { wiki: Record<string, number>; auctions: Record<string, number> };
+    for (const e of idx.all.values()) {
+      e.signals.wiki = pop.wiki[e.id] ?? 0;
+      e.signals.auctions = pop.auctions[e.id] ?? 0;
+    }
+  }
+  // real Minecraft icons (npm run icons); optional, the UI falls back to drawn ones
+  const iconFile = path.join(DATA, "icons.json");
+  if (fs.existsSync(iconFile)) {
+    const { icons } = JSON.parse(fs.readFileSync(iconFile, "utf8")) as { icons: Record<string, Entity["icon"]> };
+    for (const e of idx.all.values()) e.icon = icons[e.id] ?? null;
+  }
   const { prompts, skipped } = generatePrompts(raw, idx);
   // only ship entities that are answers somewhere (keeps the DB small)
   const used = new Set(prompts.flatMap((p) => p.answers));

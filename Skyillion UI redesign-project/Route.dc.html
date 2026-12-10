@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Skyillion route and tool ladder</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;600;700&amp;family=VT323&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#FFFF55}a:hover{color:#fff}
+</style>
+</helmet>
+<div style="width: 1440px; height: 1100px; box-sizing: border-box; padding: 40px 48px; background: #1b1820; font-family: 'Pixelify Sans', system-ui, sans-serif; color: #fff; display: flex; gap: 40px">
+
+<div style="flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: 6px; font-family: VT323, monospace; font-size: 20px; line-height: 1.1; color: #AAAAAA">
+<h1 style="margin: 0 0 4px; font-family: 'Pixelify Sans'; font-size: 36px; line-height: 1.05; color: #FFAA00">Mining Expedition: the route</h1>
+<p style="margin: 0 0 8px; font-size: 22px">Max 500 blocks per dig (5 prompts × 100). Inside the Deep Caverns the Lift carries you between floors, like the real one.</p>
+<div style="display: grid; grid-template-columns: 110px 230px minmax(0, 1fr) 220px; gap: 0 16px; padding: 0 12px 2px 8px"><span>Look</span><span>Stop · from block</span><span>Mobs and scenery</span><span>Tool you get</span></div>
+
+<div style="display: grid; grid-template-columns: 110px 230px minmax(0, 1fr) 220px; gap: 0 16px; align-items: center; background: #100010; box-shadow: inset 0 0 0 2px #2d2340; padding: 6px 12px 6px 6px">
+<div style="height: 52px; background: #8CC4F2; box-shadow: inset 0 -18px 0 #5fae3a, inset 0 -24px 0 #86d35a"></div>
+<div><span style="font-family: 'Pixelify Sans'; font-size: 22px; font-weight: 700; color: #55FF55">Hub</span> · 0</div>
+<div>Floats in the sky. Village roofs, clock tower, the Community Center.</div>
+<div><span style="color: #fff">Rookie Pickaxe</span><br>Common · Speed 150</div>
+</div>
+
+<div style="display: grid; grid-template-columns: 110px 230px minmax(0, 1fr) 220px; gap: 0 16px; align-items: center; background: #100010; box-shadow: inset 0 0 0 2px #2d2340; padding: 6px 12px 6px 6px">
+<div style="height: 52px; background: #8d8a80; box-shadow: inset 18px 12px 0 -10px #ffd34d, inset -26px -18px 0 -18px #ffd34d"></div>
+<div><span style="font-family: 'Pixelify Sans'; font-size: 22px; font-weight: 700; color: #FFFF55">Gold Mine</span> · 25</div>
+<div>Gold and iron ore walls, warm torchlight, the first real mine.</div>
+<div><span style="color: #fff">Rookie Pickaxe</span><br>no upgrade yet</div>
+</div>
+
+<div style="background: #100010; box-shadow: inset 0 0 0 2px #4a78ff; padding: 8px 12px 8px 6px; display: flex; flex-direction: column; gap: 4px">
+<div style="display: grid; grid-template-columns: 110px 230px minmax(0, 1fr) 220px; gap: 0 16px; align-items: center">
+<div style="font-family: 'Pixelify Sans'; font-size: 15px; color: #fff; padding-left: 6px">THE LIFT</div>
+<div><span style="font-family: 'Pixelify Sans'; font-size: 22px; font-weight: 700; color: #5555FF">Deep Caverns</span> · 60</div>
+<div>Lift Operator, Lapis Miner, Redstone Miner and Walter work these floors.</div>
+<div><span style="color: #55FF55">Lapis Pickaxe</span> at 70<br>Uncommon · Speed 200</div>
+</div>
+<div style="display: grid; grid-template-columns: 110px 230px minmax(0, 1fr) 220px; gap: 0 16px; align-items: center"><div style="height: 34px; background: #6f7a68; box-shadow: inset 14px 8px 0 -8px #3b3b3b"></div><div style="color: #fff">Gunpowder Mines · 60</div><div>Sneaky Creepers in coal and gravel</div><div></div></div>
+<div style="display: grid; grid-template-columns: 110px 230px minmax(0, 1fr) 220px; gap: 0 16px; align-items: center"><div style="height: 34px; background: #4b3a6e; box-shadow: inset 16px 8px 0 -8px #2f5fd0, inset -14px -8px 0 -8px #4a78ff"></div><div style="color: #fff">Lapis Quarry · 70</div><div>Purple cave walls, lapis veins, Lapis Zombies</div><div style="color: #55FF55">Lapis Pickaxe</div></div>
+<div style="display: grid; grid-template-columns: 110px 230px minmax(0, 1fr) 220px; gap: 0 16px; align-items: center"><div style="height: 34px; background: #9a6b5c; box-shadow: inset 16px 8px 0 -8px #c41616, inset 0 -8px 0 #8d8d8d"></div><div style="color: #fff">Pigmen's Den · 78</div><div>Granite, redstone, dripstone; Redstone Piglins and the Piglin Chief</div><div></div></div>
+<div style="display: grid; grid-template-columns: 110px 230px minmax(0, 1fr) 220px; gap: 0 16px; align-items: center"><div style="height: 34px; background: #4e7a2e; box-shadow: inset 16px 8px 0 -8px #17b34a, inset -14px -8px 0 -8px #d02a2a"></div><div style="color: #fff">Slimehill · 90</div><div>Jungle overgrowth, emerald ore, red mushrooms, Emerald Slimes</div><div></div></div>
+<div style="display: grid; grid-template-columns: 110px 230px minmax(0, 1fr) 220px; gap: 0 16px; align-items: center"><div style="height: 34px; background: #7d7d84; box-shadow: inset 16px 8px 0 -8px #5fe0ff"></div><div style="color: #fff">Diamond Reserve · 100</div><div>Diamond ore; Miner Zombies and Miner Skeletons</div><div></div></div>
+<div style="display: grid; grid-template-columns: 110px 230px minmax(0, 1fr) 220px; gap: 0 16px; align-items: center"><div style="height: 34px; background: #2a2530; box-shadow: inset 16px 8px 0 -8px #ff8a1a, inset -14px -8px 0 -8px #5fe0ff"></div><div style="color: #fff">Obsidian Sanctuary · 110</div><div>Blackstone pillars over lava; Miner Skeletons in diamond gear</div><div></div></div>
+</div>
+
+<div style="display: grid; grid-template-columns: 110px 230px minmax(0, 1fr) 220px; gap: 0 16px; align-items: center; background: #100010; box-shadow: inset 0 0 0 2px #3cbfb2; padding: 6px 12px 6px 6px">
+<div style="height: 52px; background: #4a4c55; box-shadow: inset 24px 8px 0 -14px #3cbfb2, inset -18px -16px 0 -10px #e8eaee"></div>
+<div><span style="font-family: 'Pixelify Sans'; font-size: 22px; font-weight: 700; color: #55FFFF">Dwarven Mines</span> · 120</div>
+<div>Royal Palace, mithril veins, titanium; Goblins, Glacite Walkers, Treasure Hoarders</div>
+<div><span style="color: #55FF55">Mithril Pickaxe</span> at 120<br><span style="color: #5555FF">Mithril Drill SX-R226</span> at 150</div>
+</div>
+
+<div style="display: grid; grid-template-columns: 110px 230px minmax(0, 1fr) 220px; gap: 0 16px; align-items: center; background: #100010; box-shadow: inset 0 0 0 2px #2d2340; padding: 6px 12px 6px 6px">
+<div style="height: 52px; background: #3b2a55; box-shadow: inset 20px 10px 0 -10px #b86bff, inset -18px -14px 0 -10px #ff8a3d"></div>
+<div><span style="font-family: 'Pixelify Sans'; font-size: 22px; font-weight: 700; color: #FF55FF">Crystal Hollows</span> · 220</div>
+<div>Mithril Deposits, Precursor Remnants, Jungle, Goblin Holdout, Magma Fields; Automatons, Yogs, Bal</div>
+<div><span style="color: #AA00AA">Titanium Drill DR-X355</span> at 220<br><span style="color: #FFAA00">DR-X655</span> at 280</div>
+</div>
+
+<div style="display: grid; grid-template-columns: 110px 230px minmax(0, 1fr) 220px; gap: 0 16px; align-items: center; background: #100010; box-shadow: inset 0 0 0 2px #2d2340; padding: 6px 12px 6px 6px">
+<div style="height: 52px; background: #5b7280; box-shadow: inset 20px 10px 0 -10px #9fe3ff, inset -18px -16px 0 -10px #e6f7ff"></div>
+<div><span style="font-family: 'Pixelify Sans'; font-size: 22px; font-weight: 700; color: #fff">Glacite Mineshafts</span> · 340</div>
+<div>Glacite Tunnels and frozen corpses; Glacite Cavers, Mages, Bowmen and Mutts</div>
+<div><span style="color: #FF55FF">Divan's Drill</span><br>Mythic · Speed 1800</div>
+</div>
+<p style="margin: 6px 0 0; font-size: 20px">Each stop shows 1–2 of its mobs as background nameplates, e.g. <span style="color: #AAAAAA">[Lv6]</span> <span style="color: #FF5555">Redstone Piglin</span> <span style="color: #55FF55">250/250</span><span style="color: #FF5555">❤</span>. Mob and NPC names come from mobs.json and npcs.json.</p>
+</div>
+
+<div style="width: 360px; flex: none; display: flex; flex-direction: column; gap: 16px">
+<h2 style="margin: 0; font-size: 28px; line-height: 1.1; color: #FFAA00">Later expeditions</h2>
+<p style="margin: 0; font-family: VT323, monospace; font-size: 20px; color: #AAAAAA">Same game, new path and new progression item. Locked in the Expeditions menu for now.</p>
+<div style="background: #100010; box-shadow: inset 0 0 0 3px #3a0f8f; padding: 14px 16px; font-family: VT323, monospace; font-size: 20px; line-height: 1.2">
+<div style="font-family: 'Pixelify Sans'; font-size: 22px; font-weight: 700; color: #FF5555">Dungeon Delve</div>
+<div style="color: #AAAAAA; margin-bottom: 6px">Descend the Catacombs floor by floor. Your weapon upgrades instead of your drill.</div>
+<div>Entrance · The Watcher</div><div>F1 Bonzo · F2 Scarf · F3 The Professor</div><div>F4 Thorn · F5 Livid · F6 Sadan</div><div style="color: #FFAA00">F7 Necron</div>
+</div>
+<div style="background: #100010; box-shadow: inset 0 0 0 3px #3a0f8f; padding: 14px 16px; font-family: VT323, monospace; font-size: 20px; line-height: 1.2">
+<div style="font-family: 'Pixelify Sans'; font-size: 22px; font-weight: 700; color: #FFAA00">Slayer Hunt</div>
+<div style="color: #AAAAAA; margin-bottom: 6px">Clear mobs on the way down. Each tier unlocks the next slayer boss.</div>
+<div>Revenant Horror · Tarantula Broodfather</div><div>Sven Packmaster · Voidgloom Seraph</div><div>Inferno Demonlord · Riftstalker Bloodfiend</div>
+</div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1100}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

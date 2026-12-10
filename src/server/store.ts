@@ -1,4 +1,5 @@
 import "server-only";
+import type { McIconSpec } from "@/lib/types";
 import fs from "node:fs";
 import path from "node:path";
 import { createClient, type SupabaseClient } from "@supabase/supabase-js";
@@ -12,7 +13,7 @@ export interface AnswerRow {
   kind: string;
   rarity: string | null;
   type: string | null;
-  icon: { itemid: string | null; damage: number; skull_texture: string | null } | null;
+  icon: McIconSpec | null;
   tooltip: string[];
   weight: number;
   seed: number;
@@ -22,6 +23,7 @@ export interface AnswerRow {
 export interface PromptData {
   id: number;
   text: string;
+  hint: string | null;
   answers: AnswerRow[];
 }
 
@@ -35,15 +37,26 @@ export interface PickArgs {
   counted: boolean;
 }
 
+export interface DailyPick {
+  player: string;
+  day: string;
+  promptId: number;
+  entityId: string | null;
+}
+
 export interface Store {
   mode: "supabase" | "local";
   approvedPromptIds(): Promise<number[]>;
+  /** Approved prompt id → its category (family), for admin test digs. */
+  promptFamilies(): Promise<Map<number, string>>;
   getPrompt(id: number): Promise<PromptData | null>;
   aliases(): Promise<Map<string, string>>;
   knownNames(): Promise<KnownName[]>;
   /** Returns the day's prompt ids, creating them with `make` if missing (first caller wins). */
   daily(day: string, make: () => number[]): Promise<number[]>;
   recordPick(a: PickArgs): Promise<boolean>;
+  /** Every saved answer on a daily dig's prompts (for the end screen's "deeper than X%" chart). */
+  dailyPicks(): Promise<DailyPick[]>;
   hitRateLimit(key: string, limit: number): Promise<boolean>;
   touchPlayer(id: string): Promise<void>;
 }
@@ -88,6 +101,10 @@ class SupabaseStore implements Store {
     (await this.all("prompts", "id", (q) => q.eq("status", "approved"))).map((r) => Number(r.id)),
   );
 
+  promptFamilies = cached(60_000, async () =>
+    new Map((await this.all("prompts", "id,family", (q) => q.eq("status", "approved"))).map((r) => [Number(r.id), String(r.family)])),
+  );
+
   aliases = cached(60_000, async () => {
     const rows = await this.all("aliases", "term,target", (q) => q.eq("enabled", true));
     return new Map(rows.map((r) => [r.term, r.target]));
@@ -98,7 +115,7 @@ class SupabaseStore implements Store {
   );
 
   async getPrompt(id: number): Promise<PromptData | null> {
-    const { data: p, error } = await this.db.from("prompts").select("id,text").eq("id", id).maybeSingle();
+    const { data: p, error } = await this.db.from("prompts").select("id,text,hint").eq("id", id).maybeSingle();
     if (error) throw new Error(error.message);
     if (!p) return null;
     const rows = await this.all(
@@ -109,6 +126,7 @@ class SupabaseStore implements Store {
     return {
       id: Number(p.id),
       text: p.text,
+      hint: p.hint ?? null,
       answers: rows.map((r) => ({
         id: r.entity_id,
         name: r.entities.name,
@@ -147,6 +165,16 @@ class SupabaseStore implements Store {
     return !!data;
   }
 
+  dailyPicks = cached(60_000, async (): Promise<DailyPick[]> => {
+    const days = await this.all("daily", "day,prompt_ids");
+    const daily = new Map(days.map((d) => [String(d.day), new Set((d.prompt_ids as number[]).map(Number))]));
+    if (!daily.size) return [];
+    const rows = await this.all("picks", "player_id,prompt_id,day,entity_id", (q) => q.in("day", [...daily.keys()]));
+    return rows
+      .filter((r) => daily.get(String(r.day))?.has(Number(r.prompt_id)))
+      .map((r) => ({ player: r.player_id, day: String(r.day), promptId: Number(r.prompt_id), entityId: r.entity_id }));
+  });
+
   async hitRateLimit(key: string, limit: number): Promise<boolean> {
     const { data, error } = await this.db.rpc("hit_rate_limit", { p_key: key, p_limit: limit });
     if (error) throw new Error(error.message);
@@ -165,6 +193,7 @@ class LocalStore implements Store {
   mode = "local" as const;
   private content: any;
   private picks = new Set<string>();
+  private pickRows: DailyPick[] = [];
   private real = new Map<string, number>();
   private days = new Map<string, number[]>();
   private limits = new Map<string, number>();
@@ -180,12 +209,17 @@ class LocalStore implements Store {
     return this.content.prompts.map((_: unknown, i: number) => i + 1);
   }
 
+  async promptFamilies() {
+    return new Map<number, string>(this.content.prompts.map((p: { family: string }, i: number) => [i + 1, p.family]));
+  }
+
   async getPrompt(id: number): Promise<PromptData | null> {
     const p = this.content.prompts[id - 1];
     if (!p) return null;
     return {
       id,
       text: p.text,
+      hint: p.hint ?? null,
       answers: p.answers.map((a: any) => {
         const e = this.content.entityById.get(a.id);
         return {
@@ -213,10 +247,15 @@ class LocalStore implements Store {
     const k = `${a.playerId}|${a.promptId}|${a.day}`;
     if (this.picks.has(k)) return false;
     this.picks.add(k);
+    if (this.days.get(a.day)?.includes(a.promptId)) this.pickRows.push({ player: a.playerId, day: a.day, promptId: a.promptId, entityId: a.entityId });
     if (!a.counted) return false;
     const rk = `${a.promptId}|${a.entityId}`;
     this.real.set(rk, (this.real.get(rk) ?? 0) + 1);
     return true;
+  }
+
+  async dailyPicks() {
+    return this.pickRows;
   }
 
   async hitRateLimit(key: string, limit: number) {

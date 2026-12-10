@@ -36,7 +36,7 @@ export function generatePrompts(d: RawData, idx: EntityIndex): { prompts: Genera
   const E = (id: string) => idx.all.get(id);
 
   /** allowLegacy: only for prompts specifically about legacy or fire-sale items. */
-  const emit = (family: string, key: string, text: string, ids: Iterable<string | null | undefined>, allowLegacy = false) => {
+  const emit = (family: string, key: string, text: string, ids: Iterable<string | null | undefined>, allowLegacy = false, hint?: string) => {
     const seen = new Set<string>();
     const answers: string[] = [];
     for (const id of ids) {
@@ -53,7 +53,7 @@ export function generatePrompts(d: RawData, idx: EntityIndex): { prompts: Genera
       skipped.push({ key: fullKey, text, count: answers.length });
       return;
     }
-    prompts.push({ key: fullKey, family, text, answers });
+    prompts.push({ key: fullKey, family, text, answers, ...(hint ? { hint } : {}) });
   };
 
   // ---------- gear by category / type / rarity
@@ -162,13 +162,21 @@ export function generatePrompts(d: RawData, idx: EntityIndex): { prompts: Genera
   for (const b of Object.values(d.bestiary)) for (const m of b.mobs) addMI(b.island, m);
   for (const [island, ids] of mobsByIsland) emit("mob_island", island, `Name a mob found in ${place(island)}`, ids);
   const mobTypes = new Map<string, Set<string>>();
-  for (const m of d.mobs)
-    for (const t of String(m.mob_types ?? "").split(",").map((s: string) => s.trim())) {
+  // from each mob's merged types (data export + wiki, see entities.ts)
+  for (const e of idx.all.values()) {
+    if (e.kind !== "mob") continue;
+    for (const t of String(e.type ?? "").split(",").map((s: string) => s.trim())) {
       if (!t || t === "None!" || t.includes("(")) continue;
       if (!mobTypes.has(t)) mobTypes.set(t, new Set());
-      mobTypes.get(t)!.add(mobId(m.name)!);
+      mobTypes.get(t)!.add(e.id);
     }
-  for (const [t, ids] of mobTypes) emit("mob_type", t, `Name ${an(t)} mob`, ids);
+  }
+  // SkyBlock's mob types differ from Minecraft's (a Skeleton is Skeletal, not Undead), so each prompt
+  // carries the type's description as a hint
+  for (const [t, ids] of mobTypes) {
+    const hint = MOB_TYPE_HINTS[t] ? `SkyBlock mob type: ${MOB_TYPE_HINTS[t]}` : undefined;
+    emit("mob_type", t, `Name ${an(t)} mob`, ids, false, hint);
+  }
   emit("mob_kind", "boss", "Name a boss", d.mobs.filter((m) => m.kind === "boss").map((m) => mobId(m.name)));
   emit("mob_kind", "miniboss", "Name a miniboss", d.mobs.filter((m) => m.kind === "miniboss").map((m) => mobId(m.name)));
   const scIds = (rows: any[]) => rows.map((s) => mobId(s.name));
@@ -235,3 +243,35 @@ export function generatePrompts(d: RawData, idx: EntityIndex): { prompts: Genera
 
   return { prompts, skipped };
 }
+
+/**
+ * What each SkyBlock mob type means, from the "Description" column of the wiki's Mob Types page
+ * (https://hypixelskyblock.minecraft.wiki/w/Mob_Types, CC BY-NC-SA 3.0), shortened. Never names an answer.
+ */
+const MOB_TYPE_HINTS: Record<string, string> = {
+  Airborne: "mobs that can fly",
+  Animal: "commonly found in The Farming Islands",
+  Aquatic: "commonly found when fishing",
+  Arcane: "commonly found in the Crimson Isle",
+  Arthropod: "commonly found in the Spider's Den",
+  Construct: "usually summoned by other enemies or players",
+  Critter: "typically found in Galatea, defeated with Galatea tools",
+  Cubic: "commonly found in the Deep Caverns",
+  Elusive: "rare and not seen very often",
+  Ender: "commonly found in The End",
+  Frozen: "commonly found in Jerry's Workshop",
+  Glacial: "commonly found in the Glacite Mineshafts",
+  Humanoid: "commonly found in the Crystal Hollows",
+  Infernal: "commonly found in the Crimson Isle",
+  Magmatic: "commonly found in the Crimson Isle",
+  Mythological: "commonly found during the Mythological Ritual",
+  Pest: "commonly found in The Garden",
+  Shielded: "killed by a number of hits instead of by Health",
+  Skeletal: "commonly found in The Catacombs",
+  Spooky: "commonly found during the Spooky Festival",
+  Subterranean: "commonly found in the Dwarven Mines",
+  Timid: "runs away when you approach",
+  Undead: "commonly found in the Hub",
+  Wither: "commonly found in The Catacombs",
+  Woodland: "commonly found in Galatea, only hurt by an Axe or Huntaxe",
+};

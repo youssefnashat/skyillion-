@@ -2,7 +2,7 @@ import "server-only";
 import { ABUSE, GAME } from "@/config/game";
 import { matchAnswer, wrongPromptMessage } from "@/lib/match";
 import { blocksFor, scoreAll, type Scored } from "@/lib/scoring";
-import type { AnswerResponse, AnswerView, Mode, PromptView, StartResponse } from "@/lib/types";
+import type { AnswerResponse, AnswerView, Mode, PreviewResponse, PromptView, StartResponse } from "@/lib/types";
 import { getStore, type AnswerRow } from "./store";
 import { makeToken, readToken } from "./security";
 
@@ -35,8 +35,9 @@ export function seededPick(ids: number[], seed: string, n: number): number[] {
   return a.slice(0, n);
 }
 
-export async function startDig(playerId: string, mode: Mode): Promise<StartResponse> {
+export async function startDig(playerId: string, mode: Mode, test?: { family: unknown; adminToken: unknown }): Promise<StartResponse> {
   const store = getStore();
+  if (mode === "test") return startTestDig(playerId, test);
   await store.touchPlayer(playerId);
   const ids = await store.approvedPromptIds();
   const n = GAME.promptsPerDig;
@@ -49,9 +50,27 @@ export async function startDig(playerId: string, mode: Mode): Promise<StartRespo
   const prompts: PromptView[] = [];
   for (const id of chosen) {
     const p = await store.getPrompt(id);
-    if (p) prompts.push({ id: p.id, text: p.text, answerCount: p.answers.length });
+    if (p) prompts.push({ id: p.id, text: p.text, hint: p.hint, answerCount: p.answers.length });
   }
   return { mode, day, prompts, localMode: store.mode === "local" };
+}
+
+/** Admin test dig: up to promptsPerDig random approved prompts from one category. */
+async function startTestDig(playerId: string, test?: { family: unknown; adminToken: unknown }): Promise<StartResponse> {
+  const { requireAdmin } = await import("./admin");
+  const { familyLabel } = await import("@/config/families");
+  requireAdmin(test?.adminToken);
+  const family = String(test?.family ?? "");
+  const store = getStore();
+  const ids = [...(await store.promptFamilies())].filter(([, f]) => f === family).map(([id]) => id);
+  if (!ids.length) throw new GameError(`No approved prompts in "${familyLabel(family)}".`, 404);
+  const chosen = seededPick(ids, `${playerId}:${Date.now()}:${Math.random()}`, Math.min(GAME.promptsPerDig, ids.length));
+  const prompts: PromptView[] = [];
+  for (const id of chosen) {
+    const p = await store.getPrompt(id);
+    if (p) prompts.push({ id: p.id, text: p.text, hint: p.hint, answerCount: p.answers.length });
+  }
+  return { mode: "test", category: familyLabel(family), day: today(), prompts, localMode: store.mode === "local" };
 }
 
 interface RevealToken {
@@ -99,8 +118,11 @@ function describe(k: { kind: string; type: string | null; rarity: string | null 
       return "armor set";
     case "pet":
       return "pet";
-    case "mob":
-      return "mob";
+    case "mob": {
+      // SkyBlock mob types from the data: "Wither, Skeletal" → "Wither and Skeletal mob"
+      const types = (k.type ?? "").split(",").map((s) => s.trim()).filter((s) => s && s !== "None!" && !s.includes("("));
+      return types.length ? `${types.join(" and ")} mob` : "mob";
+    }
     case "npc":
       return "NPC";
     case "mayor":
@@ -162,7 +184,8 @@ export async function answer(opts: {
   }
 
   // correct: count the pick (once per player per prompt per day, only at human speed)
-  const counted = await store.recordPick({
+  // test digs never count; practice and daily do (once per player per prompt per day)
+  const counted = tok.m !== "test" && await store.recordPick({
     playerId: opts.playerId, promptId: prompt.id, day: today(), entityId: m.id, ms, ipHash: opts.ipHash,
     counted: ms >= ABUSE.minAnswerMs,
   });
@@ -182,4 +205,52 @@ export async function answer(opts: {
     final: true,
     summary: summarize(answers, scored, m.id),
   };
+}
+
+/**
+ * How deep everyone else's daily digs went, for the end screen. A dig's depth is rebuilt from its
+ * saved answers (one per prompt; misses and timeouts save nothing, so they add 0), each scored as
+ * the answer scores now. Every day so far counts, minus the asking player's dig on `day`.
+ * Digs left before the end count with the depth they reached.
+ */
+export async function otherDepths(playerId: string, day: string): Promise<{ depths: number[] }> {
+  const store = getStore();
+  const picks = await store.dailyPicks();
+  const blocks = new Map<number, Map<string, number>>();
+  for (const id of new Set(picks.map((p) => p.promptId))) {
+    const p = await store.getPrompt(id);
+    if (!p) continue;
+    const scored = scoreAll(p.answers);
+    blocks.set(id, new Map([...scored].map(([eid, s]) => [eid, blocksFor(s.points)])));
+  }
+  const digs = new Map<string, number>();
+  for (const p of picks) {
+    if (p.player === playerId && p.day === day) continue;
+    const k = `${p.player}|${p.day}`;
+    digs.set(k, (digs.get(k) ?? 0) + (p.entityId ? (blocks.get(p.promptId)?.get(p.entityId) ?? 0) : 0));
+  }
+  return { depths: [...digs.values()].sort((a, b) => a - b) };
+}
+
+/**
+ * What the typed text would be read as, for the live "Matches: …" line under the input. Returns the
+ * name and rarity whether or not it's right for this prompt (a wrong-prompt match shows too), so the
+ * preview never says if a guess is correct; submitting does.
+ */
+export async function preview(opts: { playerId: string; token: unknown; input: string }): Promise<PreviewResponse> {
+  const store = getStore();
+  const tok = readToken<RevealToken>(opts.token);
+  if (!tok || tok.u !== opts.playerId) throw new GameError("Invalid or expired prompt token.", 400);
+  if (Date.now() - tok.t > (GAME.secondsPerPrompt + 3) * 1000) return { match: null };
+  if (!(await store.hitRateLimit(`pv:${opts.playerId}`, ABUSE.previewsPerMinute))) return { match: null };
+  const prompt = await store.getPrompt(tok.p);
+  if (!prompt) throw new GameError("Prompt not found.", 404);
+  const [aliases, known] = await Promise.all([store.aliases(), store.knownNames()]);
+  const m = matchAnswer((opts.input ?? "").slice(0, 80), prompt.answers, aliases, known);
+  if (m.kind === "correct") {
+    const a = prompt.answers.find((x) => x.id === m.id)!;
+    return { match: { name: a.name, rarity: a.rarity, kind: a.kind } };
+  }
+  if (m.kind === "wrong_prompt") return { match: { name: m.known.name, rarity: m.known.rarity, kind: m.known.kind } };
+  return { match: null };
 }

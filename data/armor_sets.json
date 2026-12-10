@@ -1,0 +1,7405 @@
+[
+ {
+  "set_id": "ABYSSAL",
+  "name": "Abyssal",
+  "pieces": [
+   "ABYSSAL_BOOTS",
+   "ABYSSAL_CHESTPLATE",
+   "ABYSSAL_HELMET",
+   "ABYSSAL_LEGGINGS"
+  ],
+  "piece_names": [
+   "Abyssal Boots",
+   "Abyssal Chestplate",
+   "Abyssal Helmet",
+   "Abyssal Leggings"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Full Set Bonus",
+   "name": "One with the Fish",
+   "trigger": null,
+   "description": "Grants the ability to breathe permanently while underwater."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "ADAPTIVE",
+  "name": "Adaptive",
+  "pieces": [
+   "ADAPTIVE_BOOTS",
+   "ADAPTIVE_CHESTPLATE",
+   "ADAPTIVE_HELMET",
+   "ADAPTIVE_LEGGINGS"
+  ],
+  "piece_names": [
+   "Adaptive Boots",
+   "Adaptive Chestplate",
+   "Adaptive Helmet",
+   "Adaptive Leggings"
+  ],
+  "rarities": [
+   "EPIC"
+  ],
+  "dungeon": true,
+  "set_bonus": {
+   "kind": "Full Set Bonus",
+   "name": "Efficient training",
+   "trigger": null,
+   "description": "Every 5 Catacombs levels, this armor piece gains +2% stats."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "AGARICUS_CAP",
+  "name": "Agaricus Cap",
+  "pieces": [
+   "AGARICUS_CAP_CAP"
+  ],
+  "piece_names": [
+   "Agaricus Cap Cap"
+  ],
+  "rarities": [
+   "RARE"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "ANGLER",
+  "name": "Angler",
+  "pieces": [
+   "ANGLER_BOOTS",
+   "ANGLER_CHESTPLATE",
+   "ANGLER_HELMET",
+   "ANGLER_LEGGINGS"
+  ],
+  "piece_names": [
+   "Angler Boots",
+   "Angler Chestplate",
+   "Angler Helmet",
+   "Angler Leggings"
+  ],
+  "rarities": [
+   "COMMON"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Tiered Bonus",
+   "name": "Depth Champion",
+   "trigger": null,
+   "description": "Reduces the damage taken from Sea Creatures by 3%."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "ANTI_BITE_SCARF",
+  "name": "Anti-Bite Scarf",
+  "pieces": [
+   "ANTI_BITE_SCARF"
+  ],
+  "piece_names": [
+   "Anti-Bite Scarf"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "ANTI_BITE_SCARF_2",
+  "name": "Anti-Bite Scarf",
+  "pieces": [
+   "ANTI_BITE_SCARF_2"
+  ],
+  "piece_names": [
+   "Anti-Bite Scarf"
+  ],
+  "rarities": [
+   "MYTHIC"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "ARACHNE",
+  "name": "Arachne's",
+  "pieces": [
+   "ARACHNE_BOOTS",
+   "ARACHNE_CHESTPLATE",
+   "ARACHNE_HELMET",
+   "ARACHNE_LEGGINGS"
+  ],
+  "piece_names": [
+   "Arachne's Boots",
+   "Arachne's Chestplate",
+   "Arachne's Helmet",
+   "Arachne's Leggings"
+  ],
+  "rarities": [
+   "RARE"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Tiered Bonus",
+   "name": "Arachne's Faithful",
+   "trigger": null,
+   "description": "Grants +5 Health and +5 Defense."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "ARMOR_OF_THE_RESISTANCE",
+  "name": "Boots of the Rising Sun",
+  "pieces": [
+   "ARMOR_OF_THE_RESISTANCE_BOOTS",
+   "ARMOR_OF_THE_RESISTANCE_CHESTPLATE",
+   "ARMOR_OF_THE_RESISTANCE_HELMET",
+   "ARMOR_OF_THE_RESISTANCE_LEGGINGS"
+  ],
+  "piece_names": [
+   "Boots of the Rising Sun",
+   "Chestplate of the Rising Sun",
+   "Helmet of the Rising Sun",
+   "Leggings of the Rising Sun"
+  ],
+  "rarities": [
+   "EPIC"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Full Set Bonus",
+   "name": "Power of the Resistance",
+   "trigger": null,
+   "description": "Provides a damage bonus while fighting against Dante, and reduces damage taken from Dante."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "ARMOR_OF_YOG",
+  "name": "Yog",
+  "pieces": [
+   "ARMOR_OF_YOG_BOOTS",
+   "ARMOR_OF_YOG_CHESTPLATE",
+   "ARMOR_OF_YOG_HELMET",
+   "ARMOR_OF_YOG_LEGGINGS"
+  ],
+  "piece_names": [
+   "Yog Boots",
+   "Yog Chestplate",
+   "Yog Helmet",
+   "Yog Leggings"
+  ],
+  "rarities": [
+   "EPIC"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Full Set Bonus",
+   "name": "Absorb",
+   "trigger": null,
+   "description": "Every 5 Yogs killed grants the wearer +1 Mining Speed. (Max 500)."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "AURORA",
+  "name": "Aurora",
+  "pieces": [
+   "AURORA_BOOTS",
+   "AURORA_CHESTPLATE",
+   "AURORA_HELMET",
+   "AURORA_LEGGINGS"
+  ],
+  "piece_names": [
+   "Aurora Boots",
+   "Aurora Chestplate",
+   "Aurora Helmet",
+   "Aurora Leggings"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Tiered Bonus",
+   "name": "Arcane Energy",
+   "trigger": null,
+   "description": "Every 1s, dealing Magic Damage from an ability grants 1 stack of Ѫ Arcane Energy. Lose 1 stack after 4s of not gaining a stack."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "BACKWATER",
+  "name": "Backwater",
+  "pieces": [
+   "BACKWATER_BOOTS",
+   "BACKWATER_CHESTPLATE",
+   "BACKWATER_HELMET",
+   "BACKWATER_LEGGINGS"
+  ],
+  "piece_names": [
+   "Backwater Boots",
+   "Backwater Chestplate",
+   "Backwater Helmet",
+   "Backwater Leggings"
+  ],
+  "rarities": [
+   "UNCOMMON"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Tiered Bonus",
+   "name": "Swamp Soldier",
+   "trigger": null,
+   "description": "Increases damage dealt to Sea Creatures by 5%."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "BALLOON_HAT_2024_AQUA",
+  "name": "Aqua 5th Anniversary Balloon",
+  "pieces": [
+   "BALLOON_HAT_2024_AQUA"
+  ],
+  "piece_names": [
+   "Aqua 5th Anniversary Balloon Hat"
+  ],
+  "rarities": [
+   "SPECIAL"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "BALLOON_HAT_2024_BLACK",
+  "name": "Black 5th Anniversary Balloon",
+  "pieces": [
+   "BALLOON_HAT_2024_BLACK"
+  ],
+  "piece_names": [
+   "Black 5th Anniversary Balloon Hat"
+  ],
+  "rarities": [
+   "SPECIAL"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "BALLOON_HAT_2024_GREEN",
+  "name": "Green 5th Anniversary Balloon",
+  "pieces": [
+   "BALLOON_HAT_2024_GREEN"
+  ],
+  "piece_names": [
+   "Green 5th Anniversary Balloon Hat"
+  ],
+  "rarities": [
+   "SPECIAL"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "BALLOON_HAT_2024_LIME",
+  "name": "Lime 5th Anniversary Balloon",
+  "pieces": [
+   "BALLOON_HAT_2024_LIME"
+  ],
+  "piece_names": [
+   "Lime 5th Anniversary Balloon Hat"
+  ],
+  "rarities": [
+   "SPECIAL"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "BALLOON_HAT_2024_ORANGE",
+  "name": "Orange 5th Anniversary Balloon",
+  "pieces": [
+   "BALLOON_HAT_2024_ORANGE"
+  ],
+  "piece_names": [
+   "Orange 5th Anniversary Balloon Hat"
+  ],
+  "rarities": [
+   "SPECIAL"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "BALLOON_HAT_2024_PINK",
+  "name": "Pink 5th Anniversary Balloon",
+  "pieces": [
+   "BALLOON_HAT_2024_PINK"
+  ],
+  "piece_names": [
+   "Pink 5th Anniversary Balloon Hat"
+  ],
+  "rarities": [
+   "SPECIAL"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "BALLOON_HAT_2024_PURPLE",
+  "name": "Purple 5th Anniversary Balloon",
+  "pieces": [
+   "BALLOON_HAT_2024_PURPLE"
+  ],
+  "piece_names": [
+   "Purple 5th Anniversary Balloon Hat"
+  ],
+  "rarities": [
+   "SPECIAL"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "BALLOON_HAT_2024_RED",
+  "name": "Red 5th Anniversary Balloon",
+  "pieces": [
+   "BALLOON_HAT_2024_RED"
+  ],
+  "piece_names": [
+   "Red 5th Anniversary Balloon Hat"
+  ],
+  "rarities": [
+   "SPECIAL"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "BALLOON_HAT_2024_YELLOW",
+  "name": "Yellow 5th Anniversary Balloon",
+  "pieces": [
+   "BALLOON_HAT_2024_YELLOW"
+  ],
+  "piece_names": [
+   "Yellow 5th Anniversary Balloon Hat"
+  ],
+  "rarities": [
+   "SPECIAL"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "BALLOON_HAT_2025_AQUA",
+  "name": "Aqua 6th Anniversary Balloon",
+  "pieces": [
+   "BALLOON_HAT_2025_AQUA"
+  ],
+  "piece_names": [
+   "Aqua 6th Anniversary Balloon Hat"
+  ],
+  "rarities": [
+   "SPECIAL"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "BALLOON_HAT_2025_BLACK",
+  "name": "Black 6th Anniversary Balloon",
+  "pieces": [
+   "BALLOON_HAT_2025_BLACK"
+  ],
+  "piece_names": [
+   "Black 6th Anniversary Balloon Hat"
+  ],
+  "rarities": [
+   "SPECIAL"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "BALLOON_HAT_2025_GREEN",
+  "name": "Green 6th Anniversary Balloon",
+  "pieces": [
+   "BALLOON_HAT_2025_GREEN"
+  ],
+  "piece_names": [
+   "Green 6th Anniversary Balloon Hat"
+  ],
+  "rarities": [
+   "SPECIAL"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "BALLOON_HAT_2025_LIME",
+  "name": "Lime 6th Anniversary Balloon",
+  "pieces": [
+   "BALLOON_HAT_2025_LIME"
+  ],
+  "piece_names": [
+   "Lime 6th Anniversary Balloon Hat"
+  ],
+  "rarities": [
+   "SPECIAL"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "BALLOON_HAT_2025_ORANGE",
+  "name": "Orange 6th Anniversary Balloon",
+  "pieces": [
+   "BALLOON_HAT_2025_ORANGE"
+  ],
+  "piece_names": [
+   "Orange 6th Anniversary Balloon Hat"
+  ],
+  "rarities": [
+   "SPECIAL"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "BALLOON_HAT_2025_PINK",
+  "name": "Pink 6th Anniversary Balloon",
+  "pieces": [
+   "BALLOON_HAT_2025_PINK"
+  ],
+  "piece_names": [
+   "Pink 6th Anniversary Balloon Hat"
+  ],
+  "rarities": [
+   "SPECIAL"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "BALLOON_HAT_2025_PURPLE",
+  "name": "Purple 6th Anniversary Balloon",
+  "pieces": [
+   "BALLOON_HAT_2025_PURPLE"
+  ],
+  "piece_names": [
+   "Purple 6th Anniversary Balloon Hat"
+  ],
+  "rarities": [
+   "SPECIAL"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "BALLOON_HAT_2025_RED",
+  "name": "Red 6th Anniversary Balloon",
+  "pieces": [
+   "BALLOON_HAT_2025_RED"
+  ],
+  "piece_names": [
+   "Red 6th Anniversary Balloon Hat"
+  ],
+  "rarities": [
+   "SPECIAL"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "BALLOON_HAT_2025_YELLOW",
+  "name": "Yellow 6th Anniversary Balloon",
+  "pieces": [
+   "BALLOON_HAT_2025_YELLOW"
+  ],
+  "piece_names": [
+   "Yellow 6th Anniversary Balloon Hat"
+  ],
+  "rarities": [
+   "SPECIAL"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "BAT_PERSON",
+  "name": "Bat Person",
+  "pieces": [
+   "BAT_PERSON_BOOTS",
+   "BAT_PERSON_CHESTPLATE",
+   "BAT_PERSON_HELMET",
+   "BAT_PERSON_LEGGINGS"
+  ],
+  "piece_names": [
+   "Bat Person Boots",
+   "Bat Person Chestplate",
+   "Bat Person Helmet",
+   "Bat Person Leggings"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Full Set Bonus",
+   "name": "Bat Powers Activate!",
+   "trigger": null,
+   "description": "Upgrades your grappling hook and turns you into a true vigilante! Grants a +5% chance to find rare Candy."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "BERSERKER",
+  "name": "Berserker",
+  "pieces": [
+   "BERSERKER_BOOTS",
+   "BERSERKER_CHESTPLATE",
+   "BERSERKER_HELMET",
+   "BERSERKER_LEGGINGS"
+  ],
+  "piece_names": [
+   "Berserker Boots",
+   "Berserker Chestplate",
+   "Berserker Helmet",
+   "Berserker Leggings"
+  ],
+  "rarities": [
+   "EPIC"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Tiered Bonus",
+   "name": "Berserk",
+   "trigger": null,
+   "description": "Reduces your health and defense by half and reduces the cost of health-consuming abilities by 20%."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "BETRAYAL_HEAD",
+  "name": "Head of Betrayal",
+  "pieces": [
+   "BETRAYAL_HEAD"
+  ],
+  "piece_names": [
+   "Head of Betrayal"
+  ],
+  "rarities": [
+   "UNCOMMON"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "BIOHAZARD",
+  "name": "Biohazard",
+  "pieces": [
+   "BIOHAZARD_BOOTS",
+   "BIOHAZARD_HELMET",
+   "BIOHAZARD_LEGGINGS"
+  ],
+  "piece_names": [
+   "Biohazard Boots",
+   "Biohazard Helmet",
+   "Biohazard Leggings"
+  ],
+  "rarities": [
+   "UNCOMMON"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "BIOHAZARD_SUIT",
+  "name": "Biohazard Suit",
+  "pieces": [
+   "BIOHAZARD_SUIT"
+  ],
+  "piece_names": [
+   "Biohazard Suit"
+  ],
+  "rarities": [
+   "UNCOMMON"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "BLAZE",
+  "name": "Blaze",
+  "pieces": [
+   "BLAZE_BOOTS",
+   "BLAZE_CHESTPLATE",
+   "BLAZE_HELMET",
+   "BLAZE_LEGGINGS"
+  ],
+  "piece_names": [
+   "Blaze Boots",
+   "Blaze Chestplate",
+   "Blaze Helmet",
+   "Blaze Leggings"
+  ],
+  "rarities": [
+   "EPIC"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Full Set Bonus",
+   "name": "Blazing Aura",
+   "trigger": null,
+   "description": "Damages mobs within 5 blocks for 3% of their max Health per second."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "BLOBFISH",
+  "name": "Blobfish",
+  "pieces": [
+   "BLOBFISH_HAT"
+  ],
+  "piece_names": [
+   "Blobfish Hat"
+  ],
+  "rarities": [
+   "UNCOMMON"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "BONZO",
+  "name": "Bonzo's",
+  "pieces": [
+   "BONZO_MASK"
+  ],
+  "piece_names": [
+   "Bonzo's Mask"
+  ],
+  "rarities": [
+   "RARE"
+  ],
+  "dungeon": true,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "BOOTS_OF_THE_PACK",
+  "name": "Boots of the Pack",
+  "pieces": [
+   "BOOTS_OF_THE_PACK"
+  ],
+  "piece_names": [
+   "Boots of the Pack"
+  ],
+  "rarities": [
+   "EPIC"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Full Set Bonus",
+   "name": "Armor of the Pack",
+   "trigger": null,
+   "description": "Gain +35 Strength and +80 Defense for each Armor of the Pack wearer within 30 blocks. Max of 3 players!"
+  },
+  "is_full_set": false
+ },
+ {
+  "set_id": "BOUNCY",
+  "name": "Bouncy",
+  "pieces": [
+   "BOUNCY_BOOTS",
+   "BOUNCY_CHESTPLATE",
+   "BOUNCY_HELMET",
+   "BOUNCY_LEGGINGS"
+  ],
+  "piece_names": [
+   "Bouncy Boots",
+   "Bouncy Chestplate",
+   "Bouncy Helmet",
+   "Bouncy Leggings"
+  ],
+  "rarities": [
+   "RARE"
+  ],
+  "dungeon": true,
+  "set_bonus": {
+   "kind": "Full Set Bonus",
+   "name": "Bouncing Arrow",
+   "trigger": null,
+   "description": "Your arrows have a 25% chance to bounce to another target after it hits something."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "BRONZE_HUNTER",
+  "name": "Bronze Hunter",
+  "pieces": [
+   "BRONZE_HUNTER_BOOTS",
+   "BRONZE_HUNTER_CHESTPLATE",
+   "BRONZE_HUNTER_HELMET",
+   "BRONZE_HUNTER_LEGGINGS"
+  ],
+  "piece_names": [
+   "Bronze Hunter Boots",
+   "Bronze Hunter Chestplate",
+   "Bronze Hunter Helmet",
+   "Bronze Hunter Leggings"
+  ],
+  "rarities": [
+   "UNCOMMON"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Tiered Bonus",
+   "name": "Peace Treaty",
+   "trigger": null,
+   "description": "Gain immunity to Sea Creatures but they are immune to you and you can no longer catch them."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "BURNED",
+  "name": "Burned",
+  "pieces": [
+   "BURNED_PANTS"
+  ],
+  "piece_names": [
+   "Burned Pants"
+  ],
+  "rarities": [
+   "RARE"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "BURNING_AURORA",
+  "name": "Burning Aurora",
+  "pieces": [
+   "BURNING_AURORA_BOOTS",
+   "BURNING_AURORA_CHESTPLATE",
+   "BURNING_AURORA_HELMET",
+   "BURNING_AURORA_LEGGINGS"
+  ],
+  "piece_names": [
+   "Burning Aurora Boots",
+   "Burning Aurora Chestplate",
+   "Burning Aurora Helmet",
+   "Burning Aurora Leggings"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Tiered Bonus",
+   "name": "Arcane Energy",
+   "trigger": null,
+   "description": "Every 1s, dealing Magic Damage from an ability grants 1 stack of Ѫ Arcane Energy. Lose 1 stack after 4s of not gaining a stack."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "BURNING_CRIMSON",
+  "name": "Burning Crimson",
+  "pieces": [
+   "BURNING_CRIMSON_BOOTS",
+   "BURNING_CRIMSON_CHESTPLATE",
+   "BURNING_CRIMSON_HELMET",
+   "BURNING_CRIMSON_LEGGINGS"
+  ],
+  "piece_names": [
+   "Burning Crimson Boots",
+   "Burning Crimson Chestplate",
+   "Burning Crimson Helmet",
+   "Burning Crimson Leggings"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Tiered Bonus",
+   "name": "Dominus",
+   "trigger": null,
+   "description": "Every 1.5s, melee attacks grant 1 stack of ᝐ Dominus. Lose 1 stack after 4s of not gaining a stack."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "BURNING_FERVOR",
+  "name": "Burning Fervor",
+  "pieces": [
+   "BURNING_FERVOR_BOOTS",
+   "BURNING_FERVOR_CHESTPLATE",
+   "BURNING_FERVOR_HELMET",
+   "BURNING_FERVOR_LEGGINGS"
+  ],
+  "piece_names": [
+   "Burning Fervor Boots",
+   "Burning Fervor Chestplate",
+   "Burning Fervor Helmet",
+   "Burning Fervor Leggings"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Tiered Bonus",
+   "name": "Fervor",
+   "trigger": null,
+   "description": "Every 1.5s, attacking a mob grants 1 stack of ҉ Fervor. Lose 1 stack after 4s of not gaining a stack."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "BURNING_HOLLOW",
+  "name": "Burning Hollow",
+  "pieces": [
+   "BURNING_HOLLOW_BOOTS",
+   "BURNING_HOLLOW_CHESTPLATE",
+   "BURNING_HOLLOW_HELMET",
+   "BURNING_HOLLOW_LEGGINGS"
+  ],
+  "piece_names": [
+   "Burning Hollow Boots",
+   "Burning Hollow Chestplate",
+   "Burning Hollow Helmet",
+   "Burning Hollow Leggings"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Tiered Bonus",
+   "name": "Spirit",
+   "trigger": null,
+   "description": "Every 3s, up to 5 nearby player's attacks grant 1 stack of ⚶ Spirit. (Max 20 Stacks) Lose 1 after 4s of not gaining a stack."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "BURNING_TERROR",
+  "name": "Burning Terror",
+  "pieces": [
+   "BURNING_TERROR_BOOTS",
+   "BURNING_TERROR_CHESTPLATE",
+   "BURNING_TERROR_HELMET",
+   "BURNING_TERROR_LEGGINGS"
+  ],
+  "piece_names": [
+   "Burning Terror Boots",
+   "Burning Terror Chestplate",
+   "Burning Terror Helmet",
+   "Burning Terror Leggings"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Tiered Bonus",
+   "name": "Hydra Strike",
+   "trigger": null,
+   "description": "Every 0.2s, arrow attacks grant 1 stack of ⁑ Hydra Strike. Lose 1 stack after 4s of not gaining a stack."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "CACTUS",
+  "name": "Cactus",
+  "pieces": [
+   "CACTUS_BOOTS",
+   "CACTUS_CHESTPLATE",
+   "CACTUS_HELMET",
+   "CACTUS_LEGGINGS"
+  ],
+  "piece_names": [
+   "Cactus Boots",
+   "Cactus Chestplate",
+   "Cactus Helmet",
+   "Cactus Leggings"
+  ],
+  "rarities": [
+   "COMMON"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Full Set Bonus",
+   "name": "Deflect",
+   "trigger": null,
+   "description": "Rebound 33% of the damage you take back at your enemy."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "CAKE_HAT_2026_AQUA",
+  "name": "Aqua 7th Anniversary Cake",
+  "pieces": [
+   "CAKE_HAT_2026_AQUA"
+  ],
+  "piece_names": [
+   "Aqua 7th Anniversary Cake Hat"
+  ],
+  "rarities": [
+   "SPECIAL"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "CAKE_HAT_2026_BLACK",
+  "name": "Black 7th Anniversary Cake",
+  "pieces": [
+   "CAKE_HAT_2026_BLACK"
+  ],
+  "piece_names": [
+   "Black 7th Anniversary Cake Hat"
+  ],
+  "rarities": [
+   "SPECIAL"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "CAKE_HAT_2026_GREEN",
+  "name": "Green 7th Anniversary Cake",
+  "pieces": [
+   "CAKE_HAT_2026_GREEN"
+  ],
+  "piece_names": [
+   "Green 7th Anniversary Cake Hat"
+  ],
+  "rarities": [
+   "SPECIAL"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "CAKE_HAT_2026_LIME",
+  "name": "Lime 7th Anniversary Cake",
+  "pieces": [
+   "CAKE_HAT_2026_LIME"
+  ],
+  "piece_names": [
+   "Lime 7th Anniversary Cake Hat"
+  ],
+  "rarities": [
+   "SPECIAL"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "CAKE_HAT_2026_ORANGE",
+  "name": "Orange 7th Anniversary Cake",
+  "pieces": [
+   "CAKE_HAT_2026_ORANGE"
+  ],
+  "piece_names": [
+   "Orange 7th Anniversary Cake Hat"
+  ],
+  "rarities": [
+   "SPECIAL"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "CAKE_HAT_2026_PINK",
+  "name": "Pink 7th Anniversary Cake",
+  "pieces": [
+   "CAKE_HAT_2026_PINK"
+  ],
+  "piece_names": [
+   "Pink 7th Anniversary Cake Hat"
+  ],
+  "rarities": [
+   "SPECIAL"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "CAKE_HAT_2026_PURPLE",
+  "name": "Purple 7th Anniversary Cake",
+  "pieces": [
+   "CAKE_HAT_2026_PURPLE"
+  ],
+  "piece_names": [
+   "Purple 7th Anniversary Cake Hat"
+  ],
+  "rarities": [
+   "SPECIAL"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "CAKE_HAT_2026_RED",
+  "name": "Red 7th Anniversary Cake",
+  "pieces": [
+   "CAKE_HAT_2026_RED"
+  ],
+  "piece_names": [
+   "Red 7th Anniversary Cake Hat"
+  ],
+  "rarities": [
+   "SPECIAL"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "CAKE_HAT_2026_YELLOW",
+  "name": "Yellow 7th Anniversary Cake",
+  "pieces": [
+   "CAKE_HAT_2026_YELLOW"
+  ],
+  "piece_names": [
+   "Yellow 7th Anniversary Cake Hat"
+  ],
+  "rarities": [
+   "SPECIAL"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "CANOPY",
+  "name": "Canopy",
+  "pieces": [
+   "CANOPY_BOOTS",
+   "CANOPY_CHESTPLATE",
+   "CANOPY_HELMET",
+   "CANOPY_LEGGINGS"
+  ],
+  "piece_names": [
+   "Canopy Sandals",
+   "Canopy Shirt",
+   "Canopy Mask",
+   "Canopy Pants"
+  ],
+  "rarities": [
+   "UNCOMMON"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": true
+ },
+ {
+  "set_id": "CASHMERE",
+  "name": "Cashmere",
+  "pieces": [
+   "CASHMERE_JACKET"
+  ],
+  "piece_names": [
+   "Cashmere Jacket"
+  ],
+  "rarities": [
+   "RARE"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "CELESTE",
+  "name": "Celeste",
+  "pieces": [
+   "CELESTE_BOOTS",
+   "CELESTE_CHESTPLATE",
+   "CELESTE_HELMET",
+   "CELESTE_LEGGINGS"
+  ],
+  "piece_names": [
+   "Celeste Boots",
+   "Celeste Chestplate",
+   "Celeste Helmet",
+   "Celeste Leggings"
+  ],
+  "rarities": [
+   "UNCOMMON"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": true
+ },
+ {
+  "set_id": "CHALLENGER",
+  "name": "Challenger's",
+  "pieces": [
+   "CHALLENGER_BOOTS",
+   "CHALLENGER_CHESTPLATE",
+   "CHALLENGER_HELMET",
+   "CHALLENGER_LEGGINGS"
+  ],
+  "piece_names": [
+   "Challenger's Boots",
+   "Challenger's Chestplate",
+   "Challenger's Helmet",
+   "Challenger's Leggings"
+  ],
+  "rarities": [
+   "EPIC"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Tiered Bonus",
+   "name": "Unearthed",
+   "trigger": null,
+   "description": "Deal +0% damage to Mythological mobs."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "CHARLIE",
+  "name": "Charlie's",
+  "pieces": [
+   "CHARLIE_TROUSERS"
+  ],
+  "piece_names": [
+   "Charlie's Trousers"
+  ],
+  "rarities": [
+   "COMMON"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "CHEAP_TUXEDO",
+  "name": "Cheap Tuxedo Oxfords",
+  "pieces": [
+   "CHEAP_TUXEDO_BOOTS",
+   "CHEAP_TUXEDO_CHESTPLATE",
+   "CHEAP_TUXEDO_LEGGINGS"
+  ],
+  "piece_names": [
+   "Cheap Tuxedo Oxfords",
+   "Cheap Tuxedo Jacket",
+   "Cheap Tuxedo Pants"
+  ],
+  "rarities": [
+   "EPIC"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Full Set Bonus",
+   "name": "Dashing",
+   "trigger": null,
+   "description": "Max health set to 75❤. Deal +50% damage! Very stylish."
+  },
+  "is_full_set": false
+ },
+ {
+  "set_id": "CHESTPLATE_OF_THE_PACK",
+  "name": "Chestplate of the Pack",
+  "pieces": [
+   "CHESTPLATE_OF_THE_PACK"
+  ],
+  "piece_names": [
+   "Chestplate of the Pack"
+  ],
+  "rarities": [
+   "EPIC"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Full Set Bonus",
+   "name": "Armor of the Pack",
+   "trigger": null,
+   "description": "Gain +35 Strength and +80 Defense for each Armor of the Pack wearer within 30 blocks. Max of 3 players!"
+  },
+  "is_full_set": false
+ },
+ {
+  "set_id": "CHICKEN_HEAD",
+  "name": "Chicken",
+  "pieces": [
+   "CHICKEN_HEAD"
+  ],
+  "piece_names": [
+   "Chicken Hat"
+  ],
+  "rarities": [
+   "COMMON"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "CHICKEN_LEGGS",
+  "name": "Chicken Leggs",
+  "pieces": [
+   "CHICKEN_LEGGS"
+  ],
+  "piece_names": [
+   "Chicken Leggs"
+  ],
+  "rarities": [
+   "RARE"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "CLOVER",
+  "name": "Clover",
+  "pieces": [
+   "CLOVER_HELMET"
+  ],
+  "piece_names": [
+   "Clover Helmet"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "CLOWNFISH",
+  "name": "Tropical Fish",
+  "pieces": [
+   "CLOWNFISH_HAT"
+  ],
+  "piece_names": [
+   "Tropical Fish Hat"
+  ],
+  "rarities": [
+   "UNCOMMON"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "COW_HEAD",
+  "name": "Cow",
+  "pieces": [
+   "COW_HEAD"
+  ],
+  "piece_names": [
+   "Cow Hat"
+  ],
+  "rarities": [
+   "COMMON"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "CREEPER",
+  "name": "Creeper",
+  "pieces": [
+   "CREEPER_HAT",
+   "CREEPER_LEGGINGS"
+  ],
+  "piece_names": [
+   "Creeper Hat",
+   "Creeper Pants"
+  ],
+  "rarities": [
+   "COMMON",
+   "RARE"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "CRIMSON",
+  "name": "Crimson",
+  "pieces": [
+   "CRIMSON_BOOTS",
+   "CRIMSON_CHESTPLATE",
+   "CRIMSON_HELMET",
+   "CRIMSON_LEGGINGS"
+  ],
+  "piece_names": [
+   "Crimson Boots",
+   "Crimson Chestplate",
+   "Crimson Helmet",
+   "Crimson Leggings"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Tiered Bonus",
+   "name": "Dominus",
+   "trigger": null,
+   "description": "Every 1.5s, melee attacks grant 1 stack of ᝐ Dominus. Lose 1 stack after 4s of not gaining a stack."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "CROPIE",
+  "name": "Cropie",
+  "pieces": [
+   "CROPIE_BOOTS",
+   "CROPIE_CHESTPLATE",
+   "CROPIE_HELMET",
+   "CROPIE_LEGGINGS"
+  ],
+  "piece_names": [
+   "Cropie Boots",
+   "Cropie Chestplate",
+   "Cropie Helmet",
+   "Cropie Leggings"
+  ],
+  "rarities": [
+   "UNCOMMON"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Tiered Bonus",
+   "name": "Squashbuckle",
+   "trigger": null,
+   "description": "Farming Pumpkins, Melons, and Cocoa Beans have a 0.01% chance of dropping a Squash. Inside the Greenhouse gives a 4.0% chance to drop one from any crop grown inside. Grants 0 Farming Fortune."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "CROWN_OF_AVARICE",
+  "name": "Crown of Avarice",
+  "pieces": [
+   "CROWN_OF_AVARICE"
+  ],
+  "piece_names": [
+   "Crown of Avarice"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "CROWN_OF_AVARICE_CELEBRATION",
+  "name": "Crown of Avarice",
+  "pieces": [
+   "CROWN_OF_AVARICE_CELEBRATION"
+  ],
+  "piece_names": [
+   "Crown of Avarice"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "CROWN_OF_GREED",
+  "name": "Crown of Greed",
+  "pieces": [
+   "CROWN_OF_GREED"
+  ],
+  "piece_names": [
+   "Crown of Greed"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "CRYSTAL",
+  "name": "Crystal",
+  "pieces": [
+   "CRYSTAL_BOOTS",
+   "CRYSTAL_CHESTPLATE",
+   "CRYSTAL_HELMET",
+   "CRYSTAL_LEGGINGS"
+  ],
+  "piece_names": [
+   "Crystal Boots",
+   "Crystal Chestplate",
+   "Crystal Helmet",
+   "Crystal Leggings"
+  ],
+  "rarities": [
+   "EPIC"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Full Set Bonus",
+   "name": "Refraction",
+   "trigger": null,
+   "description": "The stats of this armor change from 0 to 200% depending on the current light level."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "CRYSTALLIZED_HEART",
+  "name": "Crystallized Heart",
+  "pieces": [
+   "CRYSTALLIZED_HEART"
+  ],
+  "piece_names": [
+   "Crystallized Heart"
+  ],
+  "rarities": [
+   "RARE"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "DARK_GOGGLES",
+  "name": "Dark Goggles",
+  "pieces": [
+   "DARK_GOGGLES"
+  ],
+  "piece_names": [
+   "Dark Goggles"
+  ],
+  "rarities": [
+   "RARE"
+  ],
+  "dungeon": true,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "DCTR_SPACE_HELM",
+  "name": "Space",
+  "pieces": [
+   "DCTR_SPACE_HELM"
+  ],
+  "piece_names": [
+   "Space Helmet"
+  ],
+  "rarities": [
+   "SPECIAL"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "DETRANSFIGURED",
+  "name": "Used Detransfigured Face",
+  "pieces": [
+   "DETRANSFIGURED_MASK"
+  ],
+  "piece_names": [
+   "Used Detransfigured Face"
+  ],
+  "rarities": [
+   "EPIC"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "DIAMOND_BONZO_HEAD",
+  "name": "Diamond Bonzo Head",
+  "pieces": [
+   "DIAMOND_BONZO_HEAD"
+  ],
+  "piece_names": [
+   "Diamond Bonzo Head"
+  ],
+  "rarities": [
+   "SPECIAL"
+  ],
+  "dungeon": true,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "DIAMOND_HUNTER",
+  "name": "Diamond Hunter",
+  "pieces": [
+   "DIAMOND_HUNTER_BOOTS",
+   "DIAMOND_HUNTER_CHESTPLATE",
+   "DIAMOND_HUNTER_HELMET",
+   "DIAMOND_HUNTER_LEGGINGS"
+  ],
+  "piece_names": [
+   "Diamond Hunter Boots",
+   "Diamond Hunter Chestplate",
+   "Diamond Hunter Helmet",
+   "Diamond Hunter Leggings"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Tiered Bonus",
+   "name": "Peace Treaty",
+   "trigger": null,
+   "description": "Gain immunity to Sea Creatures but they are immune to you and you can no longer catch them."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "DIAMOND_LIVID_HEAD",
+  "name": "Diamond Livid Head",
+  "pieces": [
+   "DIAMOND_LIVID_HEAD"
+  ],
+  "piece_names": [
+   "Diamond Livid Head"
+  ],
+  "rarities": [
+   "SPECIAL"
+  ],
+  "dungeon": true,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "DIAMOND_NECRON_HEAD",
+  "name": "Diamond Necron Head",
+  "pieces": [
+   "DIAMOND_NECRON_HEAD"
+  ],
+  "piece_names": [
+   "Diamond Necron Head"
+  ],
+  "rarities": [
+   "SPECIAL"
+  ],
+  "dungeon": true,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "DIAMOND_PROFESSOR_HEAD",
+  "name": "Diamond Professor Head",
+  "pieces": [
+   "DIAMOND_PROFESSOR_HEAD"
+  ],
+  "piece_names": [
+   "Diamond Professor Head"
+  ],
+  "rarities": [
+   "SPECIAL"
+  ],
+  "dungeon": true,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "DIAMOND_SADAN_HEAD",
+  "name": "Diamond Sadan Head",
+  "pieces": [
+   "DIAMOND_SADAN_HEAD"
+  ],
+  "piece_names": [
+   "Diamond Sadan Head"
+  ],
+  "rarities": [
+   "SPECIAL"
+  ],
+  "dungeon": true,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "DIAMOND_SCARF_HEAD",
+  "name": "Diamond Scarf Head",
+  "pieces": [
+   "DIAMOND_SCARF_HEAD"
+  ],
+  "piece_names": [
+   "Diamond Scarf Head"
+  ],
+  "rarities": [
+   "SPECIAL"
+  ],
+  "dungeon": true,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "DIAMOND_THORN_HEAD",
+  "name": "Diamond Thorn Head",
+  "pieces": [
+   "DIAMOND_THORN_HEAD"
+  ],
+  "piece_names": [
+   "Diamond Thorn Head"
+  ],
+  "rarities": [
+   "SPECIAL"
+  ],
+  "dungeon": true,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "DIVAN",
+  "name": "Boots of Divan",
+  "pieces": [
+   "DIVAN_BOOTS",
+   "DIVAN_CHESTPLATE",
+   "DIVAN_HELMET",
+   "DIVAN_LEGGINGS"
+  ],
+  "piece_names": [
+   "Boots of Divan",
+   "Chestplate of Divan",
+   "Helmet of Divan",
+   "Leggings of Divan"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": true
+ },
+ {
+  "set_id": "DIVER",
+  "name": "Diver's",
+  "pieces": [
+   "DIVER_BOOTS",
+   "DIVER_CHESTPLATE",
+   "DIVER_HELMET",
+   "DIVER_LEGGINGS"
+  ],
+  "piece_names": [
+   "Diver's Boots",
+   "Diver's Shirt",
+   "Diver's Mask",
+   "Diver's Trunks"
+  ],
+  "rarities": [
+   "EPIC"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Full Set Bonus",
+   "name": "One with the Fish",
+   "trigger": null,
+   "description": "Grants the ability to breathe permanently while underwater."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "DUECES_BUILDER_CLAY",
+  "name": "The Builder's Clay",
+  "pieces": [
+   "DUECES_BUILDER_CLAY"
+  ],
+  "piece_names": [
+   "The Builder's Clay"
+  ],
+  "rarities": [
+   "SPECIAL"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "ELEANOR",
+  "name": "Eleanor's",
+  "pieces": [
+   "ELEANOR_CAP",
+   "ELEANOR_SLIPPERS",
+   "ELEANOR_TROUSERS",
+   "ELEANOR_TUNIC"
+  ],
+  "piece_names": [
+   "Eleanor's Cap",
+   "Eleanor's Slippers",
+   "Eleanor's Trousers",
+   "Eleanor's Tunic"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Tiered Bonus",
+   "name": "Riches",
+   "trigger": null,
+   "description": "Gain 1.1x Scavenger Coins."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "ELEGANT_TUXEDO",
+  "name": "Elegant Tuxedo Oxfords",
+  "pieces": [
+   "ELEGANT_TUXEDO_BOOTS",
+   "ELEGANT_TUXEDO_CHESTPLATE",
+   "ELEGANT_TUXEDO_LEGGINGS"
+  ],
+  "piece_names": [
+   "Elegant Tuxedo Oxfords",
+   "Elegant Tuxedo Jacket",
+   "Elegant Tuxedo Pants"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Full Set Bonus",
+   "name": "Dashing",
+   "trigger": null,
+   "description": "Max health set to 250❤. Deal +150% damage! Very stylish."
+  },
+  "is_full_set": false
+ },
+ {
+  "set_id": "EMERALD_ARMOR",
+  "name": "Emerald Armor",
+  "pieces": [
+   "EMERALD_ARMOR_BOOTS",
+   "EMERALD_ARMOR_CHESTPLATE",
+   "EMERALD_ARMOR_HELMET",
+   "EMERALD_ARMOR_LEGGINGS"
+  ],
+  "piece_names": [
+   "Emerald Armor Boots",
+   "Emerald Armor Chestplate",
+   "Emerald Armor Helmet",
+   "Emerald Armor Leggings"
+  ],
+  "rarities": [
+   "EPIC"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Full Set Bonus",
+   "name": "Tank",
+   "trigger": null,
+   "description": "Increases Health by +1 and Defense by +1 for every 3,000 Emeralds in your collection. Max 350 each."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "ENCHANTED_JACK_O_LANTERN",
+  "name": "Lantern",
+  "pieces": [
+   "ENCHANTED_JACK_O_LANTERN"
+  ],
+  "piece_names": [
+   "Lantern Helmet"
+  ],
+  "rarities": [
+   "UNCOMMON"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "END",
+  "name": "Ender",
+  "pieces": [
+   "END_BOOTS",
+   "END_CHESTPLATE",
+   "END_HELMET",
+   "END_LEGGINGS"
+  ],
+  "piece_names": [
+   "Ender Boots",
+   "Ender Chestplate",
+   "Ender Helmet",
+   "Ender Leggings"
+  ],
+  "rarities": [
+   "EPIC"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": true
+ },
+ {
+  "set_id": "ENDERMAN",
+  "name": "Enderman",
+  "pieces": [
+   "ENDERMAN_MASK"
+  ],
+  "piece_names": [
+   "Enderman Mask"
+  ],
+  "rarities": [
+   "UNCOMMON"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "ETALPTSEHC_NORI",
+  "name": "etalptsehC norI",
+  "pieces": [
+   "ETALPTSEHC_NORI"
+  ],
+  "piece_names": [
+   "etalptsehC norI"
+  ],
+  "rarities": [
+   "RARE"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "EXCEEDINGLY_COMFY_SNEAKERS",
+  "name": "Exceedingly Comfy Sneakers",
+  "pieces": [
+   "EXCEEDINGLY_COMFY_SNEAKERS"
+  ],
+  "piece_names": [
+   "Exceedingly Comfy Sneakers"
+  ],
+  "rarities": [
+   "EPIC"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "FAIRY",
+  "name": "Fairy's",
+  "pieces": [
+   "FAIRY_BOOTS",
+   "FAIRY_CHESTPLATE",
+   "FAIRY_HELMET",
+   "FAIRY_LEGGINGS"
+  ],
+  "piece_names": [
+   "Fairy's Galoshes",
+   "Fairy's Polo",
+   "Fairy's Fedora",
+   "Fairy's Trousers"
+  ],
+  "rarities": [
+   "RARE"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Full Set Bonus",
+   "name": "Fairy's Outfit",
+   "trigger": null,
+   "description": "Gain 1❤ per Fairy Soul. You found: 1 Fairy Soul"
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "FALLEN_STAR",
+  "name": "Fallen Star",
+  "pieces": [
+   "FALLEN_STAR_HAT"
+  ],
+  "piece_names": [
+   "Fallen Star Helmet"
+  ],
+  "rarities": [
+   "RARE"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "FANCY_TUXEDO",
+  "name": "Fancy Tuxedo Oxfords",
+  "pieces": [
+   "FANCY_TUXEDO_BOOTS",
+   "FANCY_TUXEDO_CHESTPLATE",
+   "FANCY_TUXEDO_LEGGINGS"
+  ],
+  "piece_names": [
+   "Fancy Tuxedo Oxfords",
+   "Fancy Tuxedo Jacket",
+   "Fancy Tuxedo Pants"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Full Set Bonus",
+   "name": "Dashing",
+   "trigger": null,
+   "description": "Max health set to 150❤. Deal +100% damage! Very stylish."
+  },
+  "is_full_set": false
+ },
+ {
+  "set_id": "FARMER",
+  "name": "Farmer",
+  "pieces": [
+   "FARMER_BOOTS"
+  ],
+  "piece_names": [
+   "Farmer Boots"
+  ],
+  "rarities": [
+   "UNCOMMON"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "FARM_ARMOR",
+  "name": "Haymaker",
+  "pieces": [
+   "FARM_ARMOR_BOOTS",
+   "FARM_ARMOR_CHESTPLATE",
+   "FARM_ARMOR_HELMET",
+   "FARM_ARMOR_LEGGINGS"
+  ],
+  "piece_names": [
+   "Haymaker Boots",
+   "Haymaker Chestplate",
+   "Haymaker Helmet",
+   "Haymaker Leggings"
+  ],
+  "rarities": [
+   "COMMON"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": true
+ },
+ {
+  "set_id": "FARM_SUIT",
+  "name": "Farmhand",
+  "pieces": [
+   "FARM_SUIT_BOOTS",
+   "FARM_SUIT_CHESTPLATE",
+   "FARM_SUIT_HELMET",
+   "FARM_SUIT_LEGGINGS"
+  ],
+  "piece_names": [
+   "Farmhand Boots",
+   "Farmhand Chestplate",
+   "Farmhand Helmet",
+   "Farmhand Leggings"
+  ],
+  "rarities": [
+   "COMMON"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": true
+ },
+ {
+  "set_id": "FEMURGROWTH",
+  "name": "Femurgrowth",
+  "pieces": [
+   "FEMURGROWTH_LEGGINGS"
+  ],
+  "piece_names": [
+   "Femurgrowth Leggings"
+  ],
+  "rarities": [
+   "EPIC"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "FERMENTO",
+  "name": "Fermento",
+  "pieces": [
+   "FERMENTO_BOOTS",
+   "FERMENTO_CHESTPLATE",
+   "FERMENTO_HELMET",
+   "FERMENTO_LEGGINGS"
+  ],
+  "piece_names": [
+   "Fermento Boots",
+   "Fermento Chestplate",
+   "Fermento Helmet",
+   "Fermento Leggings"
+  ],
+  "rarities": [
+   "EPIC"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Tiered Bonus",
+   "name": "Feast",
+   "trigger": null,
+   "description": "Farming Wild Rose, Sunflower, and Moonflower have a 0.002% chance of dropping a Helianthus. Inside the Greenhouse gives a 0.8% chance to drop one from any crop grown inside. Also combines the Tiered Bonuses of wearing 0 pieces of the Tater Armor, Cropie Armor, and Squash Armor. Grants 0 Farming Fortune."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "FERVOR",
+  "name": "Fervor",
+  "pieces": [
+   "FERVOR_BOOTS",
+   "FERVOR_CHESTPLATE",
+   "FERVOR_HELMET",
+   "FERVOR_LEGGINGS"
+  ],
+  "piece_names": [
+   "Fervor Boots",
+   "Fervor Chestplate",
+   "Fervor Helmet",
+   "Fervor Leggings"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Tiered Bonus",
+   "name": "Fervor",
+   "trigger": null,
+   "description": "Every 1.5s, attacking a mob grants 1 stack of ҉ Fervor. Lose 1 stack after 4s of not gaining a stack."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "FIERY_AURORA",
+  "name": "Fiery Aurora",
+  "pieces": [
+   "FIERY_AURORA_BOOTS",
+   "FIERY_AURORA_CHESTPLATE",
+   "FIERY_AURORA_HELMET",
+   "FIERY_AURORA_LEGGINGS"
+  ],
+  "piece_names": [
+   "Fiery Aurora Boots",
+   "Fiery Aurora Chestplate",
+   "Fiery Aurora Helmet",
+   "Fiery Aurora Leggings"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Tiered Bonus",
+   "name": "Arcane Energy",
+   "trigger": null,
+   "description": "Every 1s, dealing Magic Damage from an ability grants 1 stack of Ѫ Arcane Energy. Lose 1 stack after 4s of not gaining a stack."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "FIERY_CRIMSON",
+  "name": "Fiery Crimson",
+  "pieces": [
+   "FIERY_CRIMSON_BOOTS",
+   "FIERY_CRIMSON_CHESTPLATE",
+   "FIERY_CRIMSON_HELMET",
+   "FIERY_CRIMSON_LEGGINGS"
+  ],
+  "piece_names": [
+   "Fiery Crimson Boots",
+   "Fiery Crimson Chestplate",
+   "Fiery Crimson Helmet",
+   "Fiery Crimson Leggings"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Tiered Bonus",
+   "name": "Dominus",
+   "trigger": null,
+   "description": "Every 1.5s, melee attacks grant 1 stack of ᝐ Dominus. Lose 1 stack after 4s of not gaining a stack."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "FIERY_FERVOR",
+  "name": "Fiery Fervor",
+  "pieces": [
+   "FIERY_FERVOR_BOOTS",
+   "FIERY_FERVOR_CHESTPLATE",
+   "FIERY_FERVOR_HELMET",
+   "FIERY_FERVOR_LEGGINGS"
+  ],
+  "piece_names": [
+   "Fiery Fervor Boots",
+   "Fiery Fervor Chestplate",
+   "Fiery Fervor Helmet",
+   "Fiery Fervor Leggings"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Tiered Bonus",
+   "name": "Fervor",
+   "trigger": null,
+   "description": "Every 1.5s, attacking a mob grants 1 stack of ҉ Fervor. Lose 1 stack after 4s of not gaining a stack."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "FIERY_HOLLOW",
+  "name": "Fiery Hollow",
+  "pieces": [
+   "FIERY_HOLLOW_BOOTS",
+   "FIERY_HOLLOW_CHESTPLATE",
+   "FIERY_HOLLOW_HELMET",
+   "FIERY_HOLLOW_LEGGINGS"
+  ],
+  "piece_names": [
+   "Fiery Hollow Boots",
+   "Fiery Hollow Chestplate",
+   "Fiery Hollow Helmet",
+   "Fiery Hollow Leggings"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Tiered Bonus",
+   "name": "Spirit",
+   "trigger": null,
+   "description": "Every 3s, up to 5 nearby player's attacks grant 1 stack of ⚶ Spirit. (Max 30 Stacks) Lose 1 after 4s of not gaining a stack."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "FIERY_TERROR",
+  "name": "Fiery Terror",
+  "pieces": [
+   "FIERY_TERROR_BOOTS",
+   "FIERY_TERROR_CHESTPLATE",
+   "FIERY_TERROR_HELMET",
+   "FIERY_TERROR_LEGGINGS"
+  ],
+  "piece_names": [
+   "Fiery Terror Boots",
+   "Fiery Terror Chestplate",
+   "Fiery Terror Helmet",
+   "Fiery Terror Leggings"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Tiered Bonus",
+   "name": "Hydra Strike",
+   "trigger": null,
+   "description": "Every 0.2s, arrow attacks grant 1 stack of ⁑ Hydra Strike. Lose 1 stack after 4s of not gaining a stack."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "FIG",
+  "name": "Fig Striders",
+  "pieces": [
+   "FIG_BOOTS",
+   "FIG_CHESTPLATE",
+   "FIG_HELMET",
+   "FIG_LEGGINGS"
+  ],
+  "piece_names": [
+   "Fig Striders",
+   "Figmail",
+   "Fig Cap",
+   "Fig Trousers"
+  ],
+  "rarities": [
+   "RARE"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": true
+ },
+ {
+  "set_id": "FINAL_DESTINATION",
+  "name": "Final Destination",
+  "pieces": [
+   "FINAL_DESTINATION_BOOTS",
+   "FINAL_DESTINATION_CHESTPLATE",
+   "FINAL_DESTINATION_HELMET",
+   "FINAL_DESTINATION_LEGGINGS"
+  ],
+  "piece_names": [
+   "Final Destination Boots",
+   "Final Destination Chestplate",
+   "Final Destination Helmet",
+   "Final Destination Leggings"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Full Set Bonus",
+   "name": "Vivacious Darkness",
+   "trigger": null,
+   "description": "Costs 2⸎ Soulflow per 5s in combat while sneaking: ⁍ +30 Strength ⁍ +20 Attack Speed ⁍ +10 Speed ⁍ Multiply Intelligence by 1.25x ⁍ +200 Ferocity against Endermen ⁍ +100% damage against Endermen"
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "FISH",
+  "name": "Fish",
+  "pieces": [
+   "FISH_HAT"
+  ],
+  "piece_names": [
+   "Fish Hat"
+  ],
+  "rarities": [
+   "COMMON"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "FLAME_BREAKER",
+  "name": "Flamebreaker",
+  "pieces": [
+   "FLAME_BREAKER_BOOTS",
+   "FLAME_BREAKER_CHESTPLATE",
+   "FLAME_BREAKER_HELMET",
+   "FLAME_BREAKER_LEGGINGS"
+  ],
+  "piece_names": [
+   "Flamebreaker Boots",
+   "Flamebreaker Chestplate",
+   "Flamebreaker Helmet",
+   "Flamebreaker Leggings"
+  ],
+  "rarities": [
+   "EPIC"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": true
+ },
+ {
+  "set_id": "FLAMING",
+  "name": "Flaming",
+  "pieces": [
+   "FLAMING_CHESTPLATE"
+  ],
+  "piece_names": [
+   "Flaming Chestplate"
+  ],
+  "rarities": [
+   "RARE"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "FLEX",
+  "name": "Flex",
+  "pieces": [
+   "FLEX_HELMET"
+  ],
+  "piece_names": [
+   "Flex Helmet"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "FROGGLES",
+  "name": "Froggles",
+  "pieces": [
+   "FROGGLES"
+  ],
+  "piece_names": [
+   "Froggles"
+  ],
+  "rarities": [
+   "UNCOMMON"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "FROGGLES_DIAMOND",
+  "name": "Diamond Froggles",
+  "pieces": [
+   "FROGGLES_DIAMOND"
+  ],
+  "piece_names": [
+   "Diamond Froggles"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "FROGGLES_GOLD",
+  "name": "Golden Froggles",
+  "pieces": [
+   "FROGGLES_GOLD"
+  ],
+  "piece_names": [
+   "Golden Froggles"
+  ],
+  "rarities": [
+   "EPIC"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "FROGGLES_SILVER",
+  "name": "Silver Froggles",
+  "pieces": [
+   "FROGGLES_SILVER"
+  ],
+  "piece_names": [
+   "Silver Froggles"
+  ],
+  "rarities": [
+   "RARE"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "FROZEN_BLAZE",
+  "name": "Frozen Blaze",
+  "pieces": [
+   "FROZEN_BLAZE_BOOTS",
+   "FROZEN_BLAZE_CHESTPLATE",
+   "FROZEN_BLAZE_HELMET",
+   "FROZEN_BLAZE_LEGGINGS"
+  ],
+  "piece_names": [
+   "Frozen Blaze Boots",
+   "Frozen Blaze Chestplate",
+   "Frozen Blaze Helmet",
+   "Frozen Blaze Leggings"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Full Set Bonus",
+   "name": "Frozen Blazing Aura",
+   "trigger": null,
+   "description": "Damages mobs in a 5 block range for 300 base damage + 3% of their max Health every second and applies Slowness I for 4 seconds."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "GENERALS_ARMOR_OF_THE_RESISTANCE",
+  "name": "Boots of the Rising Sun",
+  "pieces": [
+   "GENERALS_ARMOR_OF_THE_RESISTANCE_BOOTS",
+   "GENERALS_ARMOR_OF_THE_RESISTANCE_CHESTPLATE",
+   "GENERALS_ARMOR_OF_THE_RESISTANCE_HELMET",
+   "GENERALS_ARMOR_OF_THE_RESISTANCE_LEGGINGS"
+  ],
+  "piece_names": [
+   "Boots of the Rising Sun",
+   "Chestplate of the Rising Sun",
+   "Helmet of the Rising Sun",
+   "Leggings of the Rising Sun"
+  ],
+  "rarities": [
+   "EPIC"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Full Set Bonus",
+   "name": "Power of the Resistance",
+   "trigger": null,
+   "description": "Provides a damage bonus while fighting against Dante, and reduces damage taken from Dante."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "GHOST",
+  "name": "Ghostly",
+  "pieces": [
+   "GHOST_BOOTS"
+  ],
+  "piece_names": [
+   "Ghostly Boots"
+  ],
+  "rarities": [
+   "EPIC"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "GLACITE",
+  "name": "Glacite",
+  "pieces": [
+   "GLACITE_BOOTS",
+   "GLACITE_CHESTPLATE",
+   "GLACITE_HELMET",
+   "GLACITE_LEGGINGS"
+  ],
+  "piece_names": [
+   "Glacite Boots",
+   "Glacite Chestplate",
+   "Glacite Helmet",
+   "Glacite Leggings"
+  ],
+  "rarities": [
+   "EPIC"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Full Set Bonus",
+   "name": "Expert Miner",
+   "trigger": null,
+   "description": "Grants +2 Mining Speed per Mining Skill level unlocked."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "GLOSSY_MINERAL",
+  "name": "Glossy Mineral",
+  "pieces": [
+   "GLOSSY_MINERAL_BOOTS",
+   "GLOSSY_MINERAL_CHESTPLATE",
+   "GLOSSY_MINERAL_HELMET",
+   "GLOSSY_MINERAL_LEGGINGS"
+  ],
+  "piece_names": [
+   "Glossy Mineral Boots",
+   "Glossy Mineral Chestplate",
+   "Glossy Mineral Helmet",
+   "Glossy Mineral Leggings"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Tiered Bonus",
+   "name": "Glossy Mineralworks",
+   "trigger": null,
+   "description": "Grants +0 Mining Spread on Ores and Blocks."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "GOBLIN",
+  "name": "Goblin",
+  "pieces": [
+   "GOBLIN_BOOTS",
+   "GOBLIN_CHESTPLATE",
+   "GOBLIN_HELMET",
+   "GOBLIN_LEGGINGS"
+  ],
+  "piece_names": [
+   "Goblin Boots",
+   "Goblin Chestplate",
+   "Goblin Helmet",
+   "Goblin Leggings"
+  ],
+  "rarities": [
+   "RARE"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Full Set Bonus",
+   "name": "Smart Miner",
+   "trigger": null,
+   "description": "Converts your Intelligence into Mining Speed. +1 Mining Speed for every 15 Intelligence removed."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "GOLD_BONZO_HEAD",
+  "name": "Golden Bonzo Head",
+  "pieces": [
+   "GOLD_BONZO_HEAD"
+  ],
+  "piece_names": [
+   "Golden Bonzo Head"
+  ],
+  "rarities": [
+   "SPECIAL"
+  ],
+  "dungeon": true,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "GOLD_HUNTER",
+  "name": "Gold Hunter",
+  "pieces": [
+   "GOLD_HUNTER_BOOTS",
+   "GOLD_HUNTER_CHESTPLATE",
+   "GOLD_HUNTER_HELMET",
+   "GOLD_HUNTER_LEGGINGS"
+  ],
+  "piece_names": [
+   "Gold Hunter Boots",
+   "Gold Hunter Chestplate",
+   "Gold Hunter Helmet",
+   "Gold Hunter Leggings"
+  ],
+  "rarities": [
+   "EPIC"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Tiered Bonus",
+   "name": "Peace Treaty",
+   "trigger": null,
+   "description": "Gain immunity to Sea Creatures but they are immune to you and you can no longer catch them."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "GOLD_LIVID_HEAD",
+  "name": "Golden Livid Head",
+  "pieces": [
+   "GOLD_LIVID_HEAD"
+  ],
+  "piece_names": [
+   "Golden Livid Head"
+  ],
+  "rarities": [
+   "SPECIAL"
+  ],
+  "dungeon": true,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "GOLD_NECRON_HEAD",
+  "name": "Golden Necron Head",
+  "pieces": [
+   "GOLD_NECRON_HEAD"
+  ],
+  "piece_names": [
+   "Golden Necron Head"
+  ],
+  "rarities": [
+   "SPECIAL"
+  ],
+  "dungeon": true,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "GOLD_PROFESSOR_HEAD",
+  "name": "Golden Professor Head",
+  "pieces": [
+   "GOLD_PROFESSOR_HEAD"
+  ],
+  "piece_names": [
+   "Golden Professor Head"
+  ],
+  "rarities": [
+   "SPECIAL"
+  ],
+  "dungeon": true,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "GOLD_SADAN_HEAD",
+  "name": "Golden Sadan Head",
+  "pieces": [
+   "GOLD_SADAN_HEAD"
+  ],
+  "piece_names": [
+   "Golden Sadan Head"
+  ],
+  "rarities": [
+   "SPECIAL"
+  ],
+  "dungeon": true,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "GOLD_SCARF_HEAD",
+  "name": "Golden Scarf Head",
+  "pieces": [
+   "GOLD_SCARF_HEAD"
+  ],
+  "piece_names": [
+   "Golden Scarf Head"
+  ],
+  "rarities": [
+   "SPECIAL"
+  ],
+  "dungeon": true,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "GOLD_THORN_HEAD",
+  "name": "Golden Thorn Head",
+  "pieces": [
+   "GOLD_THORN_HEAD"
+  ],
+  "piece_names": [
+   "Golden Thorn Head"
+  ],
+  "rarities": [
+   "SPECIAL"
+  ],
+  "dungeon": true,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "GOLEM",
+  "name": "Golem",
+  "pieces": [
+   "GOLEM_HAT"
+  ],
+  "piece_names": [
+   "Golem Hat"
+  ],
+  "rarities": [
+   "COMMON"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "GOLEM_ARMOR",
+  "name": "Golem Armor",
+  "pieces": [
+   "GOLEM_ARMOR_BOOTS",
+   "GOLEM_ARMOR_CHESTPLATE",
+   "GOLEM_ARMOR_HELMET",
+   "GOLEM_ARMOR_LEGGINGS"
+  ],
+  "piece_names": [
+   "Golem Armor Boots",
+   "Golem Armor Chestplate",
+   "Golem Armor Helmet",
+   "Golem Armor Leggings"
+  ],
+  "rarities": [
+   "RARE"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Full Set Bonus",
+   "name": "Absorption",
+   "trigger": null,
+   "description": "Grants the wearer Absorption 3 for 20 seconds when they kill an enemy."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "GREAT_SPOOK",
+  "name": "Great Spook",
+  "pieces": [
+   "GREAT_SPOOK_BOOTS",
+   "GREAT_SPOOK_CHESTPLATE",
+   "GREAT_SPOOK_HELMET",
+   "GREAT_SPOOK_LEGGINGS"
+  ],
+  "piece_names": [
+   "Great Spook Boots",
+   "Great Spook Chestplate",
+   "Great Spook Helmet",
+   "Great Spook Leggings"
+  ],
+  "rarities": [
+   "EPIC"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Full Set Bonus",
+   "name": "Spooky",
+   "trigger": null,
+   "description": "Lets you spook other players while worn by punching them with the Great Spook Staff."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "GROWTH",
+  "name": "Boots of Growth",
+  "pieces": [
+   "GROWTH_BOOTS",
+   "GROWTH_CHESTPLATE",
+   "GROWTH_HELMET",
+   "GROWTH_LEGGINGS"
+  ],
+  "piece_names": [
+   "Boots of Growth",
+   "Chestplate of Growth",
+   "Helmet of Growth",
+   "Leggings of Growth"
+  ],
+  "rarities": [
+   "RARE"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": true
+ },
+ {
+  "set_id": "GUARDIAN",
+  "name": "Guardian",
+  "pieces": [
+   "GUARDIAN_CHESTPLATE"
+  ],
+  "piece_names": [
+   "Guardian Chestplate"
+  ],
+  "rarities": [
+   "RARE"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "GUNTHER_SNEAKERS",
+  "name": "Gunther's Sneakers",
+  "pieces": [
+   "GUNTHER_SNEAKERS"
+  ],
+  "piece_names": [
+   "Gunther's Sneakers"
+  ],
+  "rarities": [
+   "RARE"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "HARDENED_DIAMOND",
+  "name": "Hardened Diamond",
+  "pieces": [
+   "HARDENED_DIAMOND_BOOTS",
+   "HARDENED_DIAMOND_CHESTPLATE",
+   "HARDENED_DIAMOND_HELMET",
+   "HARDENED_DIAMOND_LEGGINGS"
+  ],
+  "piece_names": [
+   "Hardened Diamond Boots",
+   "Hardened Diamond Chestplate",
+   "Hardened Diamond Helmet",
+   "Hardened Diamond Leggings"
+  ],
+  "rarities": [
+   "RARE"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": true
+ },
+ {
+  "set_id": "HEAT",
+  "name": "Heat",
+  "pieces": [
+   "HEAT_BOOTS",
+   "HEAT_CHESTPLATE",
+   "HEAT_HELMET",
+   "HEAT_LEGGINGS"
+  ],
+  "piece_names": [
+   "Heat Boots",
+   "Heat Chestplate",
+   "Heat Helmet",
+   "Heat Leggings"
+  ],
+  "rarities": [
+   "RARE"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Full Set Bonus",
+   "name": "Heat Shield",
+   "trigger": null,
+   "description": "You are immune to Heat."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "HEAVY",
+  "name": "Heavy",
+  "pieces": [
+   "HEAVY_BOOTS",
+   "HEAVY_CHESTPLATE",
+   "HEAVY_HELMET",
+   "HEAVY_LEGGINGS"
+  ],
+  "piece_names": [
+   "Heavy Boots",
+   "Heavy Chestplate",
+   "Heavy Helmet",
+   "Heavy Leggings"
+  ],
+  "rarities": [
+   "RARE"
+  ],
+  "dungeon": true,
+  "set_bonus": {
+   "kind": "Full Set Bonus",
+   "name": "Vindicate",
+   "trigger": null,
+   "description": "Grants +1 walk speed for every 50 defense that you have."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "HELIANTHUS",
+  "name": "Helianthus",
+  "pieces": [
+   "HELIANTHUS_BOOTS",
+   "HELIANTHUS_CHESTPLATE",
+   "HELIANTHUS_HELMET",
+   "HELIANTHUS_LEGGINGS"
+  ],
+  "piece_names": [
+   "Helianthus Boots",
+   "Helianthus Chestplate",
+   "Helianthus Helmet",
+   "Helianthus Leggings"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Tiered Bonus",
+   "name": "Feast",
+   "trigger": null,
+   "description": "Combines the Tiered Bonuses of wearing 0 pieces of the Tater Armor, Cropie Armor, Squash Armor, and Fermento Armor. Grants 0 Farming Fortune."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "HELIX_ARMOR",
+  "name": "Helix",
+  "pieces": [
+   "HELIX_ARMOR_BOOTS",
+   "HELIX_ARMOR_CHESTPLATE",
+   "HELIX_ARMOR_HELMET",
+   "HELIX_ARMOR_LEGGINGS"
+  ],
+  "piece_names": [
+   "Helix Boots",
+   "Helix Chestplate",
+   "Helix Helmet",
+   "Helix Leggings"
+  ],
+  "rarities": [
+   "EPIC"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": true
+ },
+ {
+  "set_id": "HELMET_OF_THE_PACK",
+  "name": "Helmet of the Pack",
+  "pieces": [
+   "HELMET_OF_THE_PACK"
+  ],
+  "piece_names": [
+   "Helmet of the Pack"
+  ],
+  "rarities": [
+   "EPIC"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Full Set Bonus",
+   "name": "Armor of the Pack",
+   "trigger": null,
+   "description": "Gain +35 Strength and +80 Defense for each Armor of the Pack wearer within 30 blocks. Max of 3 players!"
+  },
+  "is_full_set": false
+ },
+ {
+  "set_id": "HOLLOW",
+  "name": "Hollow",
+  "pieces": [
+   "HOLLOW_BOOTS",
+   "HOLLOW_CHESTPLATE",
+   "HOLLOW_HELMET",
+   "HOLLOW_LEGGINGS"
+  ],
+  "piece_names": [
+   "Hollow Boots",
+   "Hollow Chestplate",
+   "Hollow Helmet",
+   "Hollow Leggings"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Tiered Bonus",
+   "name": "Spirit",
+   "trigger": null,
+   "description": "Every 3s, up to 5 nearby player's attacks grant 1 stack of ⚶ Spirit. (Max 10 Stacks) Lose 1 after 4s of not gaining a stack."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "HOLY_DRAGON",
+  "name": "Holy Dragon",
+  "pieces": [
+   "HOLY_DRAGON_BOOTS",
+   "HOLY_DRAGON_CHESTPLATE",
+   "HOLY_DRAGON_HELMET",
+   "HOLY_DRAGON_LEGGINGS"
+  ],
+  "piece_names": [
+   "Holy Dragon Boots",
+   "Holy Dragon Chestplate",
+   "Holy Dragon Helmet",
+   "Holy Dragon Leggings"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Full Set Bonus",
+   "name": "Holy Blood",
+   "trigger": null,
+   "description": "Grants +75 Health Regen to you and all players within 10 blocks. Effect only applies once!"
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "HOT_AURORA",
+  "name": "Hot Aurora",
+  "pieces": [
+   "HOT_AURORA_BOOTS",
+   "HOT_AURORA_CHESTPLATE",
+   "HOT_AURORA_HELMET",
+   "HOT_AURORA_LEGGINGS"
+  ],
+  "piece_names": [
+   "Hot Aurora Boots",
+   "Hot Aurora Chestplate",
+   "Hot Aurora Helmet",
+   "Hot Aurora Leggings"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Tiered Bonus",
+   "name": "Arcane Energy",
+   "trigger": null,
+   "description": "Every 1s, dealing Magic Damage from an ability grants 1 stack of Ѫ Arcane Energy. Lose 1 stack after 4s of not gaining a stack."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "HOT_CRIMSON",
+  "name": "Hot Crimson",
+  "pieces": [
+   "HOT_CRIMSON_BOOTS",
+   "HOT_CRIMSON_CHESTPLATE",
+   "HOT_CRIMSON_HELMET",
+   "HOT_CRIMSON_LEGGINGS"
+  ],
+  "piece_names": [
+   "Hot Crimson Boots",
+   "Hot Crimson Chestplate",
+   "Hot Crimson Helmet",
+   "Hot Crimson Leggings"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Tiered Bonus",
+   "name": "Dominus",
+   "trigger": null,
+   "description": "Every 1.5s, melee attacks grant 1 stack of ᝐ Dominus. Lose 1 stack after 4s of not gaining a stack."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "HOT_FERVOR",
+  "name": "Hot Fervor",
+  "pieces": [
+   "HOT_FERVOR_BOOTS",
+   "HOT_FERVOR_CHESTPLATE",
+   "HOT_FERVOR_HELMET",
+   "HOT_FERVOR_LEGGINGS"
+  ],
+  "piece_names": [
+   "Hot Fervor Boots",
+   "Hot Fervor Chestplate",
+   "Hot Fervor Helmet",
+   "Hot Fervor Leggings"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Tiered Bonus",
+   "name": "Fervor",
+   "trigger": null,
+   "description": "Every 1.5s, attacking a mob grants 1 stack of ҉ Fervor. Lose 1 stack after 4s of not gaining a stack."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "HOT_HOLLOW",
+  "name": "Hot Hollow",
+  "pieces": [
+   "HOT_HOLLOW_BOOTS",
+   "HOT_HOLLOW_CHESTPLATE",
+   "HOT_HOLLOW_HELMET",
+   "HOT_HOLLOW_LEGGINGS"
+  ],
+  "piece_names": [
+   "Hot Hollow Boots",
+   "Hot Hollow Chestplate",
+   "Hot Hollow Helmet",
+   "Hot Hollow Leggings"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Tiered Bonus",
+   "name": "Spirit",
+   "trigger": null,
+   "description": "Every 3s, up to 5 nearby player's attacks grant 1 stack of ⚶ Spirit. (Max 15 Stacks) Lose 1 after 4s of not gaining a stack."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "HOT_TERROR",
+  "name": "Hot Terror",
+  "pieces": [
+   "HOT_TERROR_BOOTS",
+   "HOT_TERROR_CHESTPLATE",
+   "HOT_TERROR_HELMET",
+   "HOT_TERROR_LEGGINGS"
+  ],
+  "piece_names": [
+   "Hot Terror Boots",
+   "Hot Terror Chestplate",
+   "Hot Terror Helmet",
+   "Hot Terror Leggings"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Tiered Bonus",
+   "name": "Hydra Strike",
+   "trigger": null,
+   "description": "Every 0.2s, arrow attacks grant 1 stack of ⁑ Hydra Strike. Lose 1 stack after 4s of not gaining a stack."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "INFERNAL_AURORA",
+  "name": "Infernal Aurora",
+  "pieces": [
+   "INFERNAL_AURORA_BOOTS",
+   "INFERNAL_AURORA_CHESTPLATE",
+   "INFERNAL_AURORA_HELMET",
+   "INFERNAL_AURORA_LEGGINGS"
+  ],
+  "piece_names": [
+   "Infernal Aurora Boots",
+   "Infernal Aurora Chestplate",
+   "Infernal Aurora Helmet",
+   "Infernal Aurora Leggings"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Tiered Bonus",
+   "name": "Arcane Energy",
+   "trigger": null,
+   "description": "Every 1s, dealing Magic Damage from an ability grants 1 stack of Ѫ Arcane Energy. Lose 1 stack after 4s of not gaining a stack."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "INFERNAL_CRIMSON",
+  "name": "Infernal Crimson",
+  "pieces": [
+   "INFERNAL_CRIMSON_BOOTS",
+   "INFERNAL_CRIMSON_CHESTPLATE",
+   "INFERNAL_CRIMSON_HELMET",
+   "INFERNAL_CRIMSON_LEGGINGS"
+  ],
+  "piece_names": [
+   "Infernal Crimson Boots",
+   "Infernal Crimson Chestplate",
+   "Infernal Crimson Helmet",
+   "Infernal Crimson Leggings"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Tiered Bonus",
+   "name": "Dominus",
+   "trigger": null,
+   "description": "Every 1.5s, melee attacks grant 1 stack of ᝐ Dominus. Lose 1 stack after 4s of not gaining a stack."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "INFERNAL_FERVOR",
+  "name": "Infernal Fervor",
+  "pieces": [
+   "INFERNAL_FERVOR_BOOTS",
+   "INFERNAL_FERVOR_CHESTPLATE",
+   "INFERNAL_FERVOR_HELMET",
+   "INFERNAL_FERVOR_LEGGINGS"
+  ],
+  "piece_names": [
+   "Infernal Fervor Boots",
+   "Infernal Fervor Chestplate",
+   "Infernal Fervor Helmet",
+   "Infernal Fervor Leggings"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Tiered Bonus",
+   "name": "Fervor",
+   "trigger": null,
+   "description": "Every 1.5s, attacking a mob grants 1 stack of ҉ Fervor. Lose 1 stack after 4s of not gaining a stack."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "INFERNAL_HOLLOW",
+  "name": "Infernal Hollow",
+  "pieces": [
+   "INFERNAL_HOLLOW_BOOTS",
+   "INFERNAL_HOLLOW_CHESTPLATE",
+   "INFERNAL_HOLLOW_HELMET",
+   "INFERNAL_HOLLOW_LEGGINGS"
+  ],
+  "piece_names": [
+   "Infernal Hollow Boots",
+   "Infernal Hollow Chestplate",
+   "Infernal Hollow Helmet",
+   "Infernal Hollow Leggings"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Tiered Bonus",
+   "name": "Spirit",
+   "trigger": null,
+   "description": "Every 3s, up to 5 nearby player's attacks grant 1 stack of ⚶ Spirit. (Max 40 Stacks) Lose 1 after 4s of not gaining a stack."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "INFERNAL_TERROR",
+  "name": "Infernal Terror",
+  "pieces": [
+   "INFERNAL_TERROR_BOOTS",
+   "INFERNAL_TERROR_CHESTPLATE",
+   "INFERNAL_TERROR_HELMET",
+   "INFERNAL_TERROR_LEGGINGS"
+  ],
+  "piece_names": [
+   "Infernal Terror Boots",
+   "Infernal Terror Chestplate",
+   "Infernal Terror Helmet",
+   "Infernal Terror Leggings"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Tiered Bonus",
+   "name": "Hydra Strike",
+   "trigger": null,
+   "description": "Every 0.2s, arrow attacks grant 1 stack of ⁑ Hydra Strike. Lose 1 stack after 4s of not gaining a stack."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "KALHUIKI",
+  "name": "Kalhuiki",
+  "pieces": [
+   "KALHUIKI_MASK"
+  ],
+  "piece_names": [
+   "Kalhuiki Mask"
+  ],
+  "rarities": [
+   "COMMON"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "KELLY_TSHIRT",
+  "name": "Kelly's T-Shirt",
+  "pieces": [
+   "KELLY_TSHIRT"
+  ],
+  "piece_names": [
+   "Kelly's T-Shirt"
+  ],
+  "rarities": [
+   "COMMON"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "KRAMPUS",
+  "name": "Krampus",
+  "pieces": [
+   "KRAMPUS_HELMET"
+  ],
+  "piece_names": [
+   "Krampus Helmet"
+  ],
+  "rarities": [
+   "EPIC"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "KUUDRA_FOLLOWER",
+  "name": "Kuudra Follower",
+  "pieces": [
+   "KUUDRA_FOLLOWER_BOOTS",
+   "KUUDRA_FOLLOWER_CHESTPLATE",
+   "KUUDRA_FOLLOWER_HELMET",
+   "KUUDRA_FOLLOWER_LEGGINGS"
+  ],
+  "piece_names": [
+   "Kuudra Follower Boots",
+   "Kuudra Follower Chestplate",
+   "Kuudra Follower Helmet",
+   "Kuudra Follower Leggings"
+  ],
+  "rarities": [
+   "SPECIAL"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Full Set Bonus",
+   "name": "Follower",
+   "trigger": null,
+   "description": "Shows that you are a true follower of Kuudra."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "LAPIS_ARMOR",
+  "name": "Lapis Armor",
+  "pieces": [
+   "LAPIS_ARMOR_BOOTS",
+   "LAPIS_ARMOR_CHESTPLATE",
+   "LAPIS_ARMOR_HELMET",
+   "LAPIS_ARMOR_LEGGINGS"
+  ],
+  "piece_names": [
+   "Lapis Armor Boots",
+   "Lapis Armor Chestplate",
+   "Lapis Armor Helmet",
+   "Lapis Armor Leggings"
+  ],
+  "rarities": [
+   "UNCOMMON"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": true
+ },
+ {
+  "set_id": "LEAFLET",
+  "name": "Leaflet",
+  "pieces": [
+   "LEAFLET_BOOTS",
+   "LEAFLET_CHESTPLATE",
+   "LEAFLET_HELMET",
+   "LEAFLET_LEGGINGS"
+  ],
+  "piece_names": [
+   "Leaflet Sandals",
+   "Leaflet Tunic",
+   "Leaflet Hat",
+   "Leaflet Pants"
+  ],
+  "rarities": [
+   "COMMON"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": true
+ },
+ {
+  "set_id": "LEGGINGS_OF_THE_COVEN",
+  "name": "Leggings of the Coven",
+  "pieces": [
+   "LEGGINGS_OF_THE_COVEN"
+  ],
+  "piece_names": [
+   "Leggings of the Coven"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "LEGGINGS_OF_THE_PACK",
+  "name": "Leggings of the Pack",
+  "pieces": [
+   "LEGGINGS_OF_THE_PACK"
+  ],
+  "piece_names": [
+   "Leggings of the Pack"
+  ],
+  "rarities": [
+   "EPIC"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Full Set Bonus",
+   "name": "Armor of the Pack",
+   "trigger": null,
+   "description": "Gain +35 Strength and +80 Defense for each Armor of the Pack wearer within 30 blocks. Max of 3 players!"
+  },
+  "is_full_set": false
+ },
+ {
+  "set_id": "LIVELY_SEPULTURE",
+  "name": "Lively Sepulture",
+  "pieces": [
+   "LIVELY_SEPULTURE_CHESTPLATE"
+  ],
+  "piece_names": [
+   "Lively Sepulture Chestplate"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "MAGMA_FISH",
+  "name": "Magmafish",
+  "pieces": [
+   "MAGMA_FISH_HAT"
+  ],
+  "piece_names": [
+   "Magmafish Hat"
+  ],
+  "rarities": [
+   "UNCOMMON"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "MAGMA_LORD",
+  "name": "Magma Lord",
+  "pieces": [
+   "MAGMA_LORD_BOOTS",
+   "MAGMA_LORD_CHESTPLATE",
+   "MAGMA_LORD_HELMET",
+   "MAGMA_LORD_LEGGINGS"
+  ],
+  "piece_names": [
+   "Magma Lord Boots",
+   "Magma Lord Chestplate",
+   "Magma Lord Helmet",
+   "Magma Lord Leggings"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Tiered Bonus",
+   "name": "Fireproof",
+   "trigger": null,
+   "description": "Provides immunity to Crimson Isle Lava."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "MASTIFF",
+  "name": "Mastiff",
+  "pieces": [
+   "MASTIFF_BOOTS",
+   "MASTIFF_CHESTPLATE",
+   "MASTIFF_HELMET",
+   "MASTIFF_LEGGINGS"
+  ],
+  "piece_names": [
+   "Mastiff Boots",
+   "Mastiff Chestplate",
+   "Mastiff Crown",
+   "Mastiff Leggings"
+  ],
+  "rarities": [
+   "EPIC"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Full Set Bonus",
+   "name": "Absolute Unit",
+   "trigger": null,
+   "description": "- Receive -20% damage from Animal mobs. - Gain +1%❤ Health per 25 Crit Damage. (Max 40% HP). - Gain +1 Crit Damage per 2 Defense. - Heal 150❤ when hit, consuming 5 Vitality. (1s cooldown). - Your Defense is capped at 300."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "MELODY",
+  "name": "Melody's",
+  "pieces": [
+   "MELODY_SHOES"
+  ],
+  "piece_names": [
+   "Melody's Shoes"
+  ],
+  "rarities": [
+   "COMMON"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "MELON",
+  "name": "Tater",
+  "pieces": [
+   "MELON_BOOTS",
+   "MELON_CHESTPLATE",
+   "MELON_HELMET",
+   "MELON_LEGGINGS"
+  ],
+  "piece_names": [
+   "Tater Boots",
+   "Tater Chestplate",
+   "Tater Helmet",
+   "Tater Leggings"
+  ],
+  "rarities": [
+   "UNCOMMON"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Tiered Bonus",
+   "name": "Cropier Crops",
+   "trigger": null,
+   "description": "Farming Wheat, Carrots, and Potatoes has a 0.03% chance of dropping a Cropie. Inside the Greenhouse gives a 12.0% chance to drop one from any crop grown inside. Grants 0 Farming Fortune."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "MENDER",
+  "name": "Mender",
+  "pieces": [
+   "MENDER_CROWN",
+   "MENDER_HELMET"
+  ],
+  "piece_names": [
+   "Mender Crown",
+   "Mender Helmet"
+  ],
+  "rarities": [
+   "EPIC",
+   "RARE"
+  ],
+  "dungeon": true,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "MENDER_FEDORA",
+  "name": "Mender Fedora",
+  "pieces": [
+   "MENDER_FEDORA"
+  ],
+  "piece_names": [
+   "Mender Fedora"
+  ],
+  "rarities": [
+   "EPIC"
+  ],
+  "dungeon": true,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "MERCENARY",
+  "name": "Mercenary",
+  "pieces": [
+   "MERCENARY_BOOTS",
+   "MERCENARY_CHESTPLATE",
+   "MERCENARY_HELMET",
+   "MERCENARY_LEGGINGS"
+  ],
+  "piece_names": [
+   "Mercenary Boots",
+   "Mercenary Chestplate",
+   "Mercenary Helmet",
+   "Mercenary Leggings"
+  ],
+  "rarities": [
+   "RARE"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Full Set Bonus",
+   "name": "Death Tax",
+   "trigger": null,
+   "description": "Earn +5 coins and heal 20❤ each kill. Only against level 10+ mobs!"
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "METAL",
+  "name": "Metal",
+  "pieces": [
+   "METAL_CHESTPLATE"
+  ],
+  "piece_names": [
+   "Metal Chestplate"
+  ],
+  "rarities": [
+   "EPIC"
+  ],
+  "dungeon": true,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "MINERAL",
+  "name": "Mineral",
+  "pieces": [
+   "MINERAL_BOOTS",
+   "MINERAL_CHESTPLATE",
+   "MINERAL_HELMET",
+   "MINERAL_LEGGINGS"
+  ],
+  "piece_names": [
+   "Mineral Boots",
+   "Mineral Chestplate",
+   "Mineral Helmet",
+   "Mineral Leggings"
+  ],
+  "rarities": [
+   "EPIC"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Tiered Bonus",
+   "name": "Mineralworks",
+   "trigger": null,
+   "description": "Grants +0 Mining Spread on Ores and Blocks."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "MINER_OUTFIT",
+  "name": "Prospecting",
+  "pieces": [
+   "MINER_OUTFIT_BOOTS",
+   "MINER_OUTFIT_CHESTPLATE",
+   "MINER_OUTFIT_HELMET",
+   "MINER_OUTFIT_LEGGINGS"
+  ],
+  "piece_names": [
+   "Prospecting Boots",
+   "Prospecting Chestplate",
+   "Prospecting Helmet",
+   "Prospecting Leggings"
+  ],
+  "rarities": [
+   "UNCOMMON"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Full Set Bonus",
+   "name": "Beginner's Boost",
+   "trigger": null,
+   "description": "Grants +40 Mining Speed."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "MITHRIL_COAT",
+  "name": "Mithril Coat",
+  "pieces": [
+   "MITHRIL_COAT"
+  ],
+  "piece_names": [
+   "Mithril Coat"
+  ],
+  "rarities": [
+   "EPIC"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "MOLE",
+  "name": "Mole",
+  "pieces": [
+   "MOLE_HAT"
+  ],
+  "piece_names": [
+   "Mole Hat"
+  ],
+  "rarities": [
+   "COMMON"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "MOOGMA",
+  "name": "Moogma",
+  "pieces": [
+   "MOOGMA_LEGGINGS"
+  ],
+  "piece_names": [
+   "Moogma Leggings"
+  ],
+  "rarities": [
+   "RARE"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "MUSHROOM",
+  "name": "Mushroom",
+  "pieces": [
+   "MUSHROOM_BOOTS",
+   "MUSHROOM_CHESTPLATE",
+   "MUSHROOM_HELMET",
+   "MUSHROOM_LEGGINGS"
+  ],
+  "piece_names": [
+   "Mushroom Boots",
+   "Mushroom Chestplate",
+   "Mushroom Helmet",
+   "Mushroom Leggings"
+  ],
+  "rarities": [
+   "COMMON"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Full Set Bonus",
+   "name": "Night Affinity",
+   "trigger": null,
+   "description": "Grants the wearer permanent Night Vision while worn."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "MUSIC",
+  "name": "Stereo",
+  "pieces": [
+   "MUSIC_PANTS"
+  ],
+  "piece_names": [
+   "Stereo Pants"
+  ],
+  "rarities": [
+   "EPIC"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "MYTHOS",
+  "name": "Mythos",
+  "pieces": [
+   "MYTHOS_BOOTS",
+   "MYTHOS_CHESTPLATE",
+   "MYTHOS_HELMET",
+   "MYTHOS_LEGGINGS"
+  ],
+  "piece_names": [
+   "Mythos Boots",
+   "Mythos Chestplate",
+   "Mythos Helmet",
+   "Mythos Leggings"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Tiered Bonus",
+   "name": "Unearthed",
+   "trigger": null,
+   "description": "Deal +0% damage to Mythological mobs."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "NECROMANCER_LORD",
+  "name": "Necromancer Lord",
+  "pieces": [
+   "NECROMANCER_LORD_BOOTS",
+   "NECROMANCER_LORD_CHESTPLATE",
+   "NECROMANCER_LORD_HELMET",
+   "NECROMANCER_LORD_LEGGINGS"
+  ],
+  "piece_names": [
+   "Necromancer Lord Boots",
+   "Necromancer Lord Chestplate",
+   "Necromancer Lord Helmet",
+   "Necromancer Lord Leggings"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": true,
+  "set_bonus": {
+   "kind": "Full Set Bonus",
+   "name": "Soul Whisper",
+   "trigger": null,
+   "description": "Increase the damage of your necromancer summoned mobs by 20%."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "NOT_DEADGEHOG",
+  "name": "Not-Dead-Gehog",
+  "pieces": [
+   "NOT_DEADGEHOG_MASK"
+  ],
+  "piece_names": [
+   "Not-Dead-Gehog Mask"
+  ],
+  "rarities": [
+   "UNCOMMON"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "NUTCRACKER",
+  "name": "Nutcracker",
+  "pieces": [
+   "NUTCRACKER_BOOTS",
+   "NUTCRACKER_CHESTPLATE",
+   "NUTCRACKER_HELMET",
+   "NUTCRACKER_LEGGINGS"
+  ],
+  "piece_names": [
+   "Nutcracker Boots",
+   "Nutcracker Chestplate",
+   "Nutcracker Helmet",
+   "Nutcracker Leggings"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Full Set Bonus",
+   "name": "Cold Thumb",
+   "trigger": null,
+   "description": "Allows the wearer to shoot unlimited snowballs when using Frosty the Snow Cannon."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "OBSIDIAN",
+  "name": "Obsidian",
+  "pieces": [
+   "OBSIDIAN_CHESTPLATE"
+  ],
+  "piece_names": [
+   "Obsidian Chestplate"
+  ],
+  "rarities": [
+   "EPIC"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "OLD_DRAGON",
+  "name": "Old Dragon",
+  "pieces": [
+   "OLD_DRAGON_BOOTS",
+   "OLD_DRAGON_CHESTPLATE",
+   "OLD_DRAGON_HELMET",
+   "OLD_DRAGON_LEGGINGS"
+  ],
+  "piece_names": [
+   "Old Dragon Boots",
+   "Old Dragon Chestplate",
+   "Old Dragon Helmet",
+   "Old Dragon Leggings"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Full Set Bonus",
+   "name": "Old Blood",
+   "trigger": null,
+   "description": "Increases the strength of Growth, Protection, Feather Falling, Sugar Rush, and True Protection while worn."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "ORANGE",
+  "name": "Orange",
+  "pieces": [
+   "ORANGE_CHESTPLATE"
+  ],
+  "piece_names": [
+   "Orange Chestplate"
+  ],
+  "rarities": [
+   "EPIC"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "OXFORD",
+  "name": "Oxford",
+  "pieces": [
+   "OXFORD_SHOES"
+  ],
+  "piece_names": [
+   "Oxford Shoes"
+  ],
+  "rarities": [
+   "RARE"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "PARTY",
+  "name": "Party Top",
+  "pieces": [
+   "PARTY_HAT"
+  ],
+  "piece_names": [
+   "Party Top Hat"
+  ],
+  "rarities": [
+   "UNCOMMON"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Tiered Bonus",
+   "name": "Carnival Craze",
+   "trigger": null,
+   "description": "Gain +4% more Carnival Tokens."
+  },
+  "is_full_set": false
+ },
+ {
+  "set_id": "PARTY_HAT_CRAB_AQUA",
+  "name": "Aqua 1st Anniversary Crab",
+  "pieces": [
+   "PARTY_HAT_CRAB_AQUA"
+  ],
+  "piece_names": [
+   "Aqua 1st Anniversary Crab Hat"
+  ],
+  "rarities": [
+   "SPECIAL"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "PARTY_HAT_CRAB_AQUA_ANIMATED",
+  "name": "Aqua 3rd Anniversary Animated Crab",
+  "pieces": [
+   "PARTY_HAT_CRAB_AQUA_ANIMATED"
+  ],
+  "piece_names": [
+   "Aqua 3rd Anniversary Animated Crab Hat"
+  ],
+  "rarities": [
+   "SPECIAL"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "PARTY_HAT_CRAB_BLACK",
+  "name": "Black 1st Anniversary Crab",
+  "pieces": [
+   "PARTY_HAT_CRAB_BLACK"
+  ],
+  "piece_names": [
+   "Black 1st Anniversary Crab Hat"
+  ],
+  "rarities": [
+   "SPECIAL"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "PARTY_HAT_CRAB_BLACK_ANIMATED",
+  "name": "Black 3rd Anniversary Animated Crab",
+  "pieces": [
+   "PARTY_HAT_CRAB_BLACK_ANIMATED"
+  ],
+  "piece_names": [
+   "Black 3rd Anniversary Animated Crab Hat"
+  ],
+  "rarities": [
+   "SPECIAL"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "PARTY_HAT_CRAB_GREEN",
+  "name": "Green 1st Anniversary Crab",
+  "pieces": [
+   "PARTY_HAT_CRAB_GREEN"
+  ],
+  "piece_names": [
+   "Green 1st Anniversary Crab Hat"
+  ],
+  "rarities": [
+   "SPECIAL"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "PARTY_HAT_CRAB_GREEN_ANIMATED",
+  "name": "Green 3rd Anniversary Animated Crab",
+  "pieces": [
+   "PARTY_HAT_CRAB_GREEN_ANIMATED"
+  ],
+  "piece_names": [
+   "Green 3rd Anniversary Animated Crab Hat"
+  ],
+  "rarities": [
+   "SPECIAL"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "PARTY_HAT_CRAB_LIME",
+  "name": "Lime 1st Anniversary Crab",
+  "pieces": [
+   "PARTY_HAT_CRAB_LIME"
+  ],
+  "piece_names": [
+   "Lime 1st Anniversary Crab Hat"
+  ],
+  "rarities": [
+   "SPECIAL"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "PARTY_HAT_CRAB_LIME_ANIMATED",
+  "name": "Lime 3rd Anniversary Animated Crab",
+  "pieces": [
+   "PARTY_HAT_CRAB_LIME_ANIMATED"
+  ],
+  "piece_names": [
+   "Lime 3rd Anniversary Animated Crab Hat"
+  ],
+  "rarities": [
+   "SPECIAL"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "PARTY_HAT_CRAB_ORANGE",
+  "name": "Orange 1st Anniversary Crab",
+  "pieces": [
+   "PARTY_HAT_CRAB_ORANGE"
+  ],
+  "piece_names": [
+   "Orange 1st Anniversary Crab Hat"
+  ],
+  "rarities": [
+   "SPECIAL"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "PARTY_HAT_CRAB_ORANGE_ANIMATED",
+  "name": "Orange 3rd Anniversary Animated Crab",
+  "pieces": [
+   "PARTY_HAT_CRAB_ORANGE_ANIMATED"
+  ],
+  "piece_names": [
+   "Orange 3rd Anniversary Animated Crab Hat"
+  ],
+  "rarities": [
+   "SPECIAL"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "PARTY_HAT_CRAB_PINK",
+  "name": "Pink 1st Anniversary Crab",
+  "pieces": [
+   "PARTY_HAT_CRAB_PINK"
+  ],
+  "piece_names": [
+   "Pink 1st Anniversary Crab Hat"
+  ],
+  "rarities": [
+   "SPECIAL"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "PARTY_HAT_CRAB_PINK_ANIMATED",
+  "name": "Pink 3rd Anniversary Animated Crab",
+  "pieces": [
+   "PARTY_HAT_CRAB_PINK_ANIMATED"
+  ],
+  "piece_names": [
+   "Pink 3rd Anniversary Animated Crab Hat"
+  ],
+  "rarities": [
+   "SPECIAL"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "PARTY_HAT_CRAB_PURPLE",
+  "name": "Purple 1st Anniversary Crab",
+  "pieces": [
+   "PARTY_HAT_CRAB_PURPLE"
+  ],
+  "piece_names": [
+   "Purple 1st Anniversary Crab Hat"
+  ],
+  "rarities": [
+   "SPECIAL"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "PARTY_HAT_CRAB_PURPLE_ANIMATED",
+  "name": "Purple 3rd Anniversary Animated Crab",
+  "pieces": [
+   "PARTY_HAT_CRAB_PURPLE_ANIMATED"
+  ],
+  "piece_names": [
+   "Purple 3rd Anniversary Animated Crab Hat"
+  ],
+  "rarities": [
+   "SPECIAL"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "PARTY_HAT_CRAB_RED",
+  "name": "Red 1st Anniversary Crab",
+  "pieces": [
+   "PARTY_HAT_CRAB_RED"
+  ],
+  "piece_names": [
+   "Red 1st Anniversary Crab Hat"
+  ],
+  "rarities": [
+   "SPECIAL"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "PARTY_HAT_CRAB_RED_ANIMATED",
+  "name": "Red 3rd Anniversary Animated Crab",
+  "pieces": [
+   "PARTY_HAT_CRAB_RED_ANIMATED"
+  ],
+  "piece_names": [
+   "Red 3rd Anniversary Animated Crab Hat"
+  ],
+  "rarities": [
+   "SPECIAL"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "PARTY_HAT_CRAB_YELLOW",
+  "name": "Yellow 1st Anniversary Crab",
+  "pieces": [
+   "PARTY_HAT_CRAB_YELLOW"
+  ],
+  "piece_names": [
+   "Yellow 1st Anniversary Crab Hat"
+  ],
+  "rarities": [
+   "SPECIAL"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "PARTY_HAT_CRAB_YELLOW_ANIMATED",
+  "name": "Yellow 3rd Anniversary Animated Crab",
+  "pieces": [
+   "PARTY_HAT_CRAB_YELLOW_ANIMATED"
+  ],
+  "piece_names": [
+   "Yellow 3rd Anniversary Animated Crab Hat"
+  ],
+  "rarities": [
+   "SPECIAL"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "PARTY_HAT_SLOTH_CHEEKY",
+  "name": "Cheeky 4th Anniversary Sloth",
+  "pieces": [
+   "PARTY_HAT_SLOTH_CHEEKY"
+  ],
+  "piece_names": [
+   "Cheeky 4th Anniversary Sloth Hat"
+  ],
+  "rarities": [
+   "SPECIAL"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "PARTY_HAT_SLOTH_COOL",
+  "name": "Cool 4th Anniversary Sloth",
+  "pieces": [
+   "PARTY_HAT_SLOTH_COOL"
+  ],
+  "piece_names": [
+   "Cool 4th Anniversary Sloth Hat"
+  ],
+  "rarities": [
+   "SPECIAL"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "PARTY_HAT_SLOTH_CUTE",
+  "name": "Cute 4th Anniversary Sloth",
+  "pieces": [
+   "PARTY_HAT_SLOTH_CUTE"
+  ],
+  "piece_names": [
+   "Cute 4th Anniversary Sloth Hat"
+  ],
+  "rarities": [
+   "SPECIAL"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "PARTY_HAT_SLOTH_DERP",
+  "name": "Derp 4th Anniversary Sloth",
+  "pieces": [
+   "PARTY_HAT_SLOTH_DERP"
+  ],
+  "piece_names": [
+   "Derp 4th Anniversary Sloth Hat"
+  ],
+  "rarities": [
+   "SPECIAL"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "PARTY_HAT_SLOTH_FLUSHED",
+  "name": "Flushed 4th Anniversary Sloth",
+  "pieces": [
+   "PARTY_HAT_SLOTH_FLUSHED"
+  ],
+  "piece_names": [
+   "Flushed 4th Anniversary Sloth Hat"
+  ],
+  "rarities": [
+   "SPECIAL"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "PARTY_HAT_SLOTH_GRUMPY",
+  "name": "Grumpy 4th Anniversary Sloth",
+  "pieces": [
+   "PARTY_HAT_SLOTH_GRUMPY"
+  ],
+  "piece_names": [
+   "Grumpy 4th Anniversary Sloth Hat"
+  ],
+  "rarities": [
+   "SPECIAL"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "PARTY_HAT_SLOTH_HAPPY",
+  "name": "Happy 4th Anniversary Sloth",
+  "pieces": [
+   "PARTY_HAT_SLOTH_HAPPY"
+  ],
+  "piece_names": [
+   "Happy 4th Anniversary Sloth Hat"
+  ],
+  "rarities": [
+   "SPECIAL"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "PARTY_HAT_SLOTH_REGULAR",
+  "name": "Regular 4th Anniversary Sloth",
+  "pieces": [
+   "PARTY_HAT_SLOTH_REGULAR"
+  ],
+  "piece_names": [
+   "Regular 4th Anniversary Sloth Hat"
+  ],
+  "rarities": [
+   "SPECIAL"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "PARTY_HAT_SLOTH_SHOCK",
+  "name": "Shock 4th Anniversary Sloth",
+  "pieces": [
+   "PARTY_HAT_SLOTH_SHOCK"
+  ],
+  "piece_names": [
+   "Shock 4th Anniversary Sloth Hat"
+  ],
+  "rarities": [
+   "SPECIAL"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "PARTY_HAT_SLOTH_TEARS",
+  "name": "Tears 4th Anniversary Sloth",
+  "pieces": [
+   "PARTY_HAT_SLOTH_TEARS"
+  ],
+  "piece_names": [
+   "Tears 4th Anniversary Sloth Hat"
+  ],
+  "rarities": [
+   "SPECIAL"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "PERFECT_BOOTS_1",
+  "name": "Perfect Boots - Tier I",
+  "pieces": [
+   "PERFECT_BOOTS_1"
+  ],
+  "piece_names": [
+   "Perfect Boots - Tier I"
+  ],
+  "rarities": [
+   "RARE"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "PERFECT_BOOTS_10",
+  "name": "Perfect Boots - Tier X",
+  "pieces": [
+   "PERFECT_BOOTS_10"
+  ],
+  "piece_names": [
+   "Perfect Boots - Tier X"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "PERFECT_BOOTS_11",
+  "name": "Perfect Boots - Tier XI",
+  "pieces": [
+   "PERFECT_BOOTS_11"
+  ],
+  "piece_names": [
+   "Perfect Boots - Tier XI"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "PERFECT_BOOTS_12",
+  "name": "Perfect Boots - Tier XII",
+  "pieces": [
+   "PERFECT_BOOTS_12"
+  ],
+  "piece_names": [
+   "Perfect Boots - Tier XII"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "PERFECT_BOOTS_13",
+  "name": "Perfect Boots - Tier XIII",
+  "pieces": [
+   "PERFECT_BOOTS_13"
+  ],
+  "piece_names": [
+   "Perfect Boots - Tier XIII"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "PERFECT_BOOTS_2",
+  "name": "Perfect Boots - Tier II",
+  "pieces": [
+   "PERFECT_BOOTS_2"
+  ],
+  "piece_names": [
+   "Perfect Boots - Tier II"
+  ],
+  "rarities": [
+   "RARE"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "PERFECT_BOOTS_3",
+  "name": "Perfect Boots - Tier III",
+  "pieces": [
+   "PERFECT_BOOTS_3"
+  ],
+  "piece_names": [
+   "Perfect Boots - Tier III"
+  ],
+  "rarities": [
+   "RARE"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "PERFECT_BOOTS_4",
+  "name": "Perfect Boots - Tier IV",
+  "pieces": [
+   "PERFECT_BOOTS_4"
+  ],
+  "piece_names": [
+   "Perfect Boots - Tier IV"
+  ],
+  "rarities": [
+   "EPIC"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "PERFECT_BOOTS_5",
+  "name": "Perfect Boots - Tier V",
+  "pieces": [
+   "PERFECT_BOOTS_5"
+  ],
+  "piece_names": [
+   "Perfect Boots - Tier V"
+  ],
+  "rarities": [
+   "EPIC"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "PERFECT_BOOTS_6",
+  "name": "Perfect Boots - Tier VI",
+  "pieces": [
+   "PERFECT_BOOTS_6"
+  ],
+  "piece_names": [
+   "Perfect Boots - Tier VI"
+  ],
+  "rarities": [
+   "EPIC"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "PERFECT_BOOTS_7",
+  "name": "Perfect Boots - Tier VII",
+  "pieces": [
+   "PERFECT_BOOTS_7"
+  ],
+  "piece_names": [
+   "Perfect Boots - Tier VII"
+  ],
+  "rarities": [
+   "EPIC"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "PERFECT_BOOTS_8",
+  "name": "Perfect Boots - Tier VIII",
+  "pieces": [
+   "PERFECT_BOOTS_8"
+  ],
+  "piece_names": [
+   "Perfect Boots - Tier VIII"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "PERFECT_BOOTS_9",
+  "name": "Perfect Boots - Tier IX",
+  "pieces": [
+   "PERFECT_BOOTS_9"
+  ],
+  "piece_names": [
+   "Perfect Boots - Tier IX"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "PERFECT_CHESTPLATE_1",
+  "name": "Perfect Chestplate - Tier I",
+  "pieces": [
+   "PERFECT_CHESTPLATE_1"
+  ],
+  "piece_names": [
+   "Perfect Chestplate - Tier I"
+  ],
+  "rarities": [
+   "RARE"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "PERFECT_CHESTPLATE_10",
+  "name": "Perfect Chestplate - Tier X",
+  "pieces": [
+   "PERFECT_CHESTPLATE_10"
+  ],
+  "piece_names": [
+   "Perfect Chestplate - Tier X"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "PERFECT_CHESTPLATE_11",
+  "name": "Perfect Chestplate - Tier XI",
+  "pieces": [
+   "PERFECT_CHESTPLATE_11"
+  ],
+  "piece_names": [
+   "Perfect Chestplate - Tier XI"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "PERFECT_CHESTPLATE_12",
+  "name": "Perfect Chestplate - Tier XII",
+  "pieces": [
+   "PERFECT_CHESTPLATE_12"
+  ],
+  "piece_names": [
+   "Perfect Chestplate - Tier XII"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "PERFECT_CHESTPLATE_13",
+  "name": "Perfect Chestplate - Tier XIII",
+  "pieces": [
+   "PERFECT_CHESTPLATE_13"
+  ],
+  "piece_names": [
+   "Perfect Chestplate - Tier XIII"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "PERFECT_CHESTPLATE_2",
+  "name": "Perfect Chestplate - Tier II",
+  "pieces": [
+   "PERFECT_CHESTPLATE_2"
+  ],
+  "piece_names": [
+   "Perfect Chestplate - Tier II"
+  ],
+  "rarities": [
+   "RARE"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "PERFECT_CHESTPLATE_3",
+  "name": "Perfect Chestplate - Tier III",
+  "pieces": [
+   "PERFECT_CHESTPLATE_3"
+  ],
+  "piece_names": [
+   "Perfect Chestplate - Tier III"
+  ],
+  "rarities": [
+   "RARE"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "PERFECT_CHESTPLATE_4",
+  "name": "Perfect Chestplate - Tier IV",
+  "pieces": [
+   "PERFECT_CHESTPLATE_4"
+  ],
+  "piece_names": [
+   "Perfect Chestplate - Tier IV"
+  ],
+  "rarities": [
+   "EPIC"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "PERFECT_CHESTPLATE_5",
+  "name": "Perfect Chestplate - Tier V",
+  "pieces": [
+   "PERFECT_CHESTPLATE_5"
+  ],
+  "piece_names": [
+   "Perfect Chestplate - Tier V"
+  ],
+  "rarities": [
+   "EPIC"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "PERFECT_CHESTPLATE_6",
+  "name": "Perfect Chestplate - Tier VI",
+  "pieces": [
+   "PERFECT_CHESTPLATE_6"
+  ],
+  "piece_names": [
+   "Perfect Chestplate - Tier VI"
+  ],
+  "rarities": [
+   "EPIC"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "PERFECT_CHESTPLATE_7",
+  "name": "Perfect Chestplate - Tier VII",
+  "pieces": [
+   "PERFECT_CHESTPLATE_7"
+  ],
+  "piece_names": [
+   "Perfect Chestplate - Tier VII"
+  ],
+  "rarities": [
+   "EPIC"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "PERFECT_CHESTPLATE_8",
+  "name": "Perfect Chestplate - Tier VIII",
+  "pieces": [
+   "PERFECT_CHESTPLATE_8"
+  ],
+  "piece_names": [
+   "Perfect Chestplate - Tier VIII"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "PERFECT_CHESTPLATE_9",
+  "name": "Perfect Chestplate - Tier IX",
+  "pieces": [
+   "PERFECT_CHESTPLATE_9"
+  ],
+  "piece_names": [
+   "Perfect Chestplate - Tier IX"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "PERFECT_HELMET_1",
+  "name": "Perfect Helmet - Tier I",
+  "pieces": [
+   "PERFECT_HELMET_1"
+  ],
+  "piece_names": [
+   "Perfect Helmet - Tier I"
+  ],
+  "rarities": [
+   "RARE"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "PERFECT_HELMET_10",
+  "name": "Perfect Helmet - Tier X",
+  "pieces": [
+   "PERFECT_HELMET_10"
+  ],
+  "piece_names": [
+   "Perfect Helmet - Tier X"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "PERFECT_HELMET_11",
+  "name": "Perfect Helmet - Tier XI",
+  "pieces": [
+   "PERFECT_HELMET_11"
+  ],
+  "piece_names": [
+   "Perfect Helmet - Tier XI"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "PERFECT_HELMET_12",
+  "name": "Perfect Helmet - Tier XII",
+  "pieces": [
+   "PERFECT_HELMET_12"
+  ],
+  "piece_names": [
+   "Perfect Helmet - Tier XII"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "PERFECT_HELMET_13",
+  "name": "Perfect Helmet - Tier XIII",
+  "pieces": [
+   "PERFECT_HELMET_13"
+  ],
+  "piece_names": [
+   "Perfect Helmet - Tier XIII"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "PERFECT_HELMET_2",
+  "name": "Perfect Helmet - Tier II",
+  "pieces": [
+   "PERFECT_HELMET_2"
+  ],
+  "piece_names": [
+   "Perfect Helmet - Tier II"
+  ],
+  "rarities": [
+   "RARE"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "PERFECT_HELMET_3",
+  "name": "Perfect Helmet - Tier III",
+  "pieces": [
+   "PERFECT_HELMET_3"
+  ],
+  "piece_names": [
+   "Perfect Helmet - Tier III"
+  ],
+  "rarities": [
+   "RARE"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "PERFECT_HELMET_4",
+  "name": "Perfect Helmet - Tier IV",
+  "pieces": [
+   "PERFECT_HELMET_4"
+  ],
+  "piece_names": [
+   "Perfect Helmet - Tier IV"
+  ],
+  "rarities": [
+   "EPIC"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "PERFECT_HELMET_5",
+  "name": "Perfect Helmet - Tier V",
+  "pieces": [
+   "PERFECT_HELMET_5"
+  ],
+  "piece_names": [
+   "Perfect Helmet - Tier V"
+  ],
+  "rarities": [
+   "EPIC"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "PERFECT_HELMET_6",
+  "name": "Perfect Helmet - Tier VI",
+  "pieces": [
+   "PERFECT_HELMET_6"
+  ],
+  "piece_names": [
+   "Perfect Helmet - Tier VI"
+  ],
+  "rarities": [
+   "EPIC"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "PERFECT_HELMET_7",
+  "name": "Perfect Helmet - Tier VII",
+  "pieces": [
+   "PERFECT_HELMET_7"
+  ],
+  "piece_names": [
+   "Perfect Helmet - Tier VII"
+  ],
+  "rarities": [
+   "EPIC"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "PERFECT_HELMET_8",
+  "name": "Perfect Helmet - Tier VIII",
+  "pieces": [
+   "PERFECT_HELMET_8"
+  ],
+  "piece_names": [
+   "Perfect Helmet - Tier VIII"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "PERFECT_HELMET_9",
+  "name": "Perfect Helmet - Tier IX",
+  "pieces": [
+   "PERFECT_HELMET_9"
+  ],
+  "piece_names": [
+   "Perfect Helmet - Tier IX"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "PERFECT_LEGGINGS_1",
+  "name": "Perfect Leggings - Tier I",
+  "pieces": [
+   "PERFECT_LEGGINGS_1"
+  ],
+  "piece_names": [
+   "Perfect Leggings - Tier I"
+  ],
+  "rarities": [
+   "RARE"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "PERFECT_LEGGINGS_10",
+  "name": "Perfect Leggings - Tier X",
+  "pieces": [
+   "PERFECT_LEGGINGS_10"
+  ],
+  "piece_names": [
+   "Perfect Leggings - Tier X"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "PERFECT_LEGGINGS_11",
+  "name": "Perfect Leggings - Tier XI",
+  "pieces": [
+   "PERFECT_LEGGINGS_11"
+  ],
+  "piece_names": [
+   "Perfect Leggings - Tier XI"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "PERFECT_LEGGINGS_12",
+  "name": "Perfect Leggings - Tier XII",
+  "pieces": [
+   "PERFECT_LEGGINGS_12"
+  ],
+  "piece_names": [
+   "Perfect Leggings - Tier XII"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "PERFECT_LEGGINGS_13",
+  "name": "Perfect Leggings - Tier XIII",
+  "pieces": [
+   "PERFECT_LEGGINGS_13"
+  ],
+  "piece_names": [
+   "Perfect Leggings - Tier XIII"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "PERFECT_LEGGINGS_2",
+  "name": "Perfect Leggings - Tier II",
+  "pieces": [
+   "PERFECT_LEGGINGS_2"
+  ],
+  "piece_names": [
+   "Perfect Leggings - Tier II"
+  ],
+  "rarities": [
+   "RARE"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "PERFECT_LEGGINGS_3",
+  "name": "Perfect Leggings - Tier III",
+  "pieces": [
+   "PERFECT_LEGGINGS_3"
+  ],
+  "piece_names": [
+   "Perfect Leggings - Tier III"
+  ],
+  "rarities": [
+   "RARE"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "PERFECT_LEGGINGS_4",
+  "name": "Perfect Leggings - Tier IV",
+  "pieces": [
+   "PERFECT_LEGGINGS_4"
+  ],
+  "piece_names": [
+   "Perfect Leggings - Tier IV"
+  ],
+  "rarities": [
+   "EPIC"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "PERFECT_LEGGINGS_5",
+  "name": "Perfect Leggings - Tier V",
+  "pieces": [
+   "PERFECT_LEGGINGS_5"
+  ],
+  "piece_names": [
+   "Perfect Leggings - Tier V"
+  ],
+  "rarities": [
+   "EPIC"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "PERFECT_LEGGINGS_6",
+  "name": "Perfect Leggings - Tier VI",
+  "pieces": [
+   "PERFECT_LEGGINGS_6"
+  ],
+  "piece_names": [
+   "Perfect Leggings - Tier VI"
+  ],
+  "rarities": [
+   "EPIC"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "PERFECT_LEGGINGS_7",
+  "name": "Perfect Leggings - Tier VII",
+  "pieces": [
+   "PERFECT_LEGGINGS_7"
+  ],
+  "piece_names": [
+   "Perfect Leggings - Tier VII"
+  ],
+  "rarities": [
+   "EPIC"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "PERFECT_LEGGINGS_8",
+  "name": "Perfect Leggings - Tier VIII",
+  "pieces": [
+   "PERFECT_LEGGINGS_8"
+  ],
+  "piece_names": [
+   "Perfect Leggings - Tier VIII"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "PERFECT_LEGGINGS_9",
+  "name": "Perfect Leggings - Tier IX",
+  "pieces": [
+   "PERFECT_LEGGINGS_9"
+  ],
+  "piece_names": [
+   "Perfect Leggings - Tier IX"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "POWER_WITHER",
+  "name": "Necron's",
+  "pieces": [
+   "POWER_WITHER_BOOTS",
+   "POWER_WITHER_CHESTPLATE",
+   "POWER_WITHER_HELMET",
+   "POWER_WITHER_LEGGINGS"
+  ],
+  "piece_names": [
+   "Necron's Boots",
+   "Necron's Chestplate",
+   "Necron's Helmet",
+   "Necron's Leggings"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": true,
+  "set_bonus": {
+   "kind": "Full Set Bonus",
+   "name": "Witherborn",
+   "trigger": null,
+   "description": "Spawns a wither minion every 30 seconds up to a maximum 1 wither. Your withers will travel to and explode on nearby enemies."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "PRECURSOR_EYE",
+  "name": "Precursor Eye",
+  "pieces": [
+   "PRECURSOR_EYE"
+  ],
+  "piece_names": [
+   "Precursor Eye"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": true,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "PRIMORDIAL",
+  "name": "Primordial",
+  "pieces": [
+   "PRIMORDIAL_BOOTS",
+   "PRIMORDIAL_CHESTPLATE",
+   "PRIMORDIAL_HELMET",
+   "PRIMORDIAL_LEGGINGS"
+  ],
+  "piece_names": [
+   "Primordial Boots",
+   "Primordial Chestplate",
+   "Primordial Helmet",
+   "Primordial Leggings"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Tiered Bonus",
+   "name": "Octodexterity",
+   "trigger": null,
+   "description": "Every 3rd strike, deal +50% Damage and apply Venom reducing healing by 10% for 4 seconds."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "PROTECTOR_DRAGON",
+  "name": "Protector Dragon",
+  "pieces": [
+   "PROTECTOR_DRAGON_BOOTS",
+   "PROTECTOR_DRAGON_CHESTPLATE",
+   "PROTECTOR_DRAGON_HELMET",
+   "PROTECTOR_DRAGON_LEGGINGS"
+  ],
+  "piece_names": [
+   "Protector Dragon Boots",
+   "Protector Dragon Chestplate",
+   "Protector Dragon Helmet",
+   "Protector Dragon Leggings"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Full Set Bonus",
+   "name": "Protective Blood",
+   "trigger": null,
+   "description": "Increases the defense of each armor piece by +1% Defense for each missing percent of HP."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "PUFFERFISH",
+  "name": "Pufferfish",
+  "pieces": [
+   "PUFFERFISH_HAT"
+  ],
+  "piece_names": [
+   "Pufferfish Hat"
+  ],
+  "rarities": [
+   "COMMON"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "PUFFERFISH_HAT_CELEBRATION",
+  "name": "Pufferfish",
+  "pieces": [
+   "PUFFERFISH_HAT_CELEBRATION"
+  ],
+  "piece_names": [
+   "Pufferfish Hat"
+  ],
+  "rarities": [
+   "COMMON"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "PUMPKIN",
+  "name": "Sprout",
+  "pieces": [
+   "PUMPKIN_BOOTS",
+   "PUMPKIN_CHESTPLATE",
+   "PUMPKIN_HELMET",
+   "PUMPKIN_LEGGINGS"
+  ],
+  "piece_names": [
+   "Sprout Boots",
+   "Sprout Chestplate",
+   "Sprout Helmet",
+   "Sprout Leggings"
+  ],
+  "rarities": [
+   "UNCOMMON"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": true
+ },
+ {
+  "set_id": "RABBIT",
+  "name": "Rabbit",
+  "pieces": [
+   "RABBIT_BOOTS",
+   "RABBIT_CHESTPLATE",
+   "RABBIT_HAT",
+   "RABBIT_HELMET",
+   "RABBIT_LEGGINGS"
+  ],
+  "piece_names": [
+   "Rabbit Boots",
+   "Rabbit Chestplate",
+   "Rabbit Hat",
+   "Rabbit Helmet",
+   "Rabbit Leggings"
+  ],
+  "rarities": [
+   "COMMON",
+   "UNCOMMON"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Full Set Bonus",
+   "name": "Springsneak",
+   "trigger": "SNEAK",
+   "description": "While sneaking, you have permanent Jump Boost II."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "RACING",
+  "name": "Racing",
+  "pieces": [
+   "RACING_HELMET"
+  ],
+  "piece_names": [
+   "Racing Helmet"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "RAMPART",
+  "name": "Rampart",
+  "pieces": [
+   "RAMPART_BOOTS",
+   "RAMPART_CHESTPLATE",
+   "RAMPART_HELMET",
+   "RAMPART_LEGGINGS"
+  ],
+  "piece_names": [
+   "Rampart Boots",
+   "Rampart Chestplate",
+   "Rampart Helmet",
+   "Rampart Leggings"
+  ],
+  "rarities": [
+   "RARE"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": true
+ },
+ {
+  "set_id": "RANCHERS",
+  "name": "Rancher's",
+  "pieces": [
+   "RANCHERS_BOOTS"
+  ],
+  "piece_names": [
+   "Rancher's Boots"
+  ],
+  "rarities": [
+   "EPIC"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "REAPER",
+  "name": "Reaper",
+  "pieces": [
+   "REAPER_BOOTS",
+   "REAPER_CHESTPLATE",
+   "REAPER_LEGGINGS",
+   "REAPER_MASK"
+  ],
+  "piece_names": [
+   "Reaper Boots",
+   "Reaper Chestplate",
+   "Reaper Leggings",
+   "Reaper Mask"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Full Set Bonus",
+   "name": "Enrage",
+   "trigger": "SNEAK",
+   "description": "Enrage for 6s gaining 100 Speed, 100 Damage, and 100 Strength. Cooldown: 25s"
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "RED_SWEATER",
+  "name": "Red Sweater",
+  "pieces": [
+   "RED_SWEATER"
+  ],
+  "piece_names": [
+   "Red Sweater"
+  ],
+  "rarities": [
+   "RARE"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "REKINDLED_EMBER",
+  "name": "Rekindled Ember",
+  "pieces": [
+   "REKINDLED_EMBER_BOOTS",
+   "REKINDLED_EMBER_CHESTPLATE",
+   "REKINDLED_EMBER_HELMET",
+   "REKINDLED_EMBER_LEGGINGS"
+  ],
+  "piece_names": [
+   "Rekindled Ember Boots",
+   "Rekindled Ember Chestplate",
+   "Rekindled Ember Helmet",
+   "Rekindled Ember Leggings"
+  ],
+  "rarities": [
+   "EPIC"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Tiered Bonus",
+   "name": "Rekindle",
+   "trigger": null,
+   "description": "Increase all of your outgoing burning damage by 200%. For each second you are on fire additionally increase all burning damage by 1.2% up to 50%. When wearing 2 or more armor pieces of this set, melee attacks from ignited mobs will set you on fire!"
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "RETRO_ENCABULATING_VISOR",
+  "name": "Retro-Encabulating Visor",
+  "pieces": [
+   "RETRO_ENCABULATING_VISOR"
+  ],
+  "piece_names": [
+   "Retro-Encabulating Visor"
+  ],
+  "rarities": [
+   "MYTHIC"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "REVENANT",
+  "name": "Revenant",
+  "pieces": [
+   "REVENANT_BOOTS",
+   "REVENANT_CHESTPLATE",
+   "REVENANT_LEGGINGS"
+  ],
+  "piece_names": [
+   "Revenant Boots",
+   "Revenant Chestplate",
+   "Revenant Leggings"
+  ],
+  "rarities": [
+   "EPIC"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Full Set Bonus",
+   "name": "Trolling The Reaper",
+   "trigger": null,
+   "description": "Healing Wands heal +50%. Gain +100 against Undead mobs."
+  },
+  "is_full_set": false
+ },
+ {
+  "set_id": "REVIVED_HEART",
+  "name": "Revived Heart",
+  "pieces": [
+   "REVIVED_HEART"
+  ],
+  "piece_names": [
+   "Revived Heart"
+  ],
+  "rarities": [
+   "EPIC"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "ROSETTA",
+  "name": "Rosetta's",
+  "pieces": [
+   "ROSETTA_BOOTS",
+   "ROSETTA_CHESTPLATE",
+   "ROSETTA_HELMET",
+   "ROSETTA_LEGGINGS"
+  ],
+  "piece_names": [
+   "Rosetta's Boots",
+   "Rosetta's Chestplate",
+   "Rosetta's Helmet",
+   "Rosetta's Leggings"
+  ],
+  "rarities": [
+   "UNCOMMON"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": true
+ },
+ {
+  "set_id": "ROTTEN",
+  "name": "Rotten",
+  "pieces": [
+   "ROTTEN_BOOTS",
+   "ROTTEN_CHESTPLATE",
+   "ROTTEN_HELMET",
+   "ROTTEN_LEGGINGS"
+  ],
+  "piece_names": [
+   "Rotten Boots",
+   "Rotten Chestplate",
+   "Rotten Helmet",
+   "Rotten Leggings"
+  ],
+  "rarities": [
+   "RARE"
+  ],
+  "dungeon": true,
+  "set_bonus": {
+   "kind": "Full Set Bonus",
+   "name": "Sieve Body",
+   "trigger": null,
+   "description": "Gain an additional 20% knockback resistance to arrows."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "SALMON",
+  "name": "Salmon",
+  "pieces": [
+   "SALMON_BOOTS",
+   "SALMON_CHESTPLATE",
+   "SALMON_HAT",
+   "SALMON_HELMET",
+   "SALMON_LEGGINGS"
+  ],
+  "piece_names": [
+   "Salmon Boots",
+   "Salmon Chestplate",
+   "Salmon Hat",
+   "Salmon Helmet",
+   "Salmon Leggings"
+  ],
+  "rarities": [
+   "COMMON",
+   "EPIC"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": true
+ },
+ {
+  "set_id": "SALMON_BOOTS_NEW",
+  "name": "Salmon",
+  "pieces": [
+   "SALMON_BOOTS_NEW"
+  ],
+  "piece_names": [
+   "Salmon Boots"
+  ],
+  "rarities": [
+   "RARE"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "SALMON_CHESTPLATE_NEW",
+  "name": "Salmon",
+  "pieces": [
+   "SALMON_CHESTPLATE_NEW"
+  ],
+  "piece_names": [
+   "Salmon Chestplate"
+  ],
+  "rarities": [
+   "RARE"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "SALMON_HAT_CELEBRATION",
+  "name": "Salmon",
+  "pieces": [
+   "SALMON_HAT_CELEBRATION"
+  ],
+  "piece_names": [
+   "Salmon Hat"
+  ],
+  "rarities": [
+   "COMMON"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "SALMON_HELMET_NEW",
+  "name": "Salmon",
+  "pieces": [
+   "SALMON_HELMET_NEW"
+  ],
+  "piece_names": [
+   "Salmon Helmet"
+  ],
+  "rarities": [
+   "RARE"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "SALMON_LEGGINGS_NEW",
+  "name": "Salmon",
+  "pieces": [
+   "SALMON_LEGGINGS_NEW"
+  ],
+  "piece_names": [
+   "Salmon Leggings"
+  ],
+  "rarities": [
+   "RARE"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "SATIN",
+  "name": "Satin",
+  "pieces": [
+   "SATIN_TROUSERS"
+  ],
+  "piece_names": [
+   "Satin Trousers"
+  ],
+  "rarities": [
+   "RARE"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "SEA_LANTERN",
+  "name": "Sea Lantern",
+  "pieces": [
+   "SEA_LANTERN_HAT"
+  ],
+  "piece_names": [
+   "Sea Lantern Hat"
+  ],
+  "rarities": [
+   "UNCOMMON"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "SHADOW_ASSASSIN",
+  "name": "Shadow Assassin",
+  "pieces": [
+   "SHADOW_ASSASSIN_BOOTS",
+   "SHADOW_ASSASSIN_CHESTPLATE",
+   "SHADOW_ASSASSIN_HELMET",
+   "SHADOW_ASSASSIN_LEGGINGS"
+  ],
+  "piece_names": [
+   "Shadow Assassin Boots",
+   "Shadow Assassin Chestplate",
+   "Shadow Assassin Helmet",
+   "Shadow Assassin Leggings"
+  ],
+  "rarities": [
+   "EPIC"
+  ],
+  "dungeon": true,
+  "set_bonus": {
+   "kind": "Full Set Bonus",
+   "name": "Shadow Assassin",
+   "trigger": null,
+   "description": "Grants +1 Strength for every mob you kill in The Catacombs. (Strength resets after each run)"
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "SHADOW_GOGGLES",
+  "name": "Shadow Goggles",
+  "pieces": [
+   "SHADOW_GOGGLES"
+  ],
+  "piece_names": [
+   "Shadow Goggles"
+  ],
+  "rarities": [
+   "EPIC"
+  ],
+  "dungeon": true,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "SHARK_SCALE",
+  "name": "Shark Scale",
+  "pieces": [
+   "SHARK_SCALE_BOOTS",
+   "SHARK_SCALE_CHESTPLATE",
+   "SHARK_SCALE_HELMET",
+   "SHARK_SCALE_LEGGINGS"
+  ],
+  "piece_names": [
+   "Shark Scale Boots",
+   "Shark Scale Chestplate",
+   "Shark Scale Helmet",
+   "Shark Scale Leggings"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Full Set Bonus",
+   "name": "Absorb",
+   "trigger": null,
+   "description": "Doubles your Defense while in water."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "SHIMMERING_LIGHT",
+  "name": "Shimmering Light",
+  "pieces": [
+   "SHIMMERING_LIGHT_HOOD",
+   "SHIMMERING_LIGHT_SLIPPERS",
+   "SHIMMERING_LIGHT_TROUSERS",
+   "SHIMMERING_LIGHT_TUNIC"
+  ],
+  "piece_names": [
+   "Shimmering Light Hood",
+   "Shimmering Light Slippers",
+   "Shimmering Light Trousers",
+   "Shimmering Light Tunic"
+  ],
+  "rarities": [
+   "RARE"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Tiered Bonus",
+   "name": "Shimmer",
+   "trigger": null,
+   "description": "Earn +200% XP Orbs from killing monsters and mining."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "SILVER_HUNTER",
+  "name": "Silver Hunter",
+  "pieces": [
+   "SILVER_HUNTER_BOOTS",
+   "SILVER_HUNTER_CHESTPLATE",
+   "SILVER_HUNTER_HELMET",
+   "SILVER_HUNTER_LEGGINGS"
+  ],
+  "piece_names": [
+   "Silver Hunter Boots",
+   "Silver Hunter Chestplate",
+   "Silver Hunter Helmet",
+   "Silver Hunter Leggings"
+  ],
+  "rarities": [
+   "RARE"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Tiered Bonus",
+   "name": "Peace Treaty",
+   "trigger": null,
+   "description": "Gain immunity to Sea Creatures but they are immune to you and you can no longer catch them."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "SKELETON",
+  "name": "Skeleton",
+  "pieces": [
+   "SKELETON_HAT",
+   "SKELETON_HELMET"
+  ],
+  "piece_names": [
+   "Skeleton Hat",
+   "Skeleton's Helmet"
+  ],
+  "rarities": [
+   "COMMON",
+   "RARE"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "SKELETON_GRUNT",
+  "name": "Skeleton Grunt",
+  "pieces": [
+   "SKELETON_GRUNT_BOOTS",
+   "SKELETON_GRUNT_CHESTPLATE",
+   "SKELETON_GRUNT_HELMET",
+   "SKELETON_GRUNT_LEGGINGS"
+  ],
+  "piece_names": [
+   "Skeleton Grunt Boots",
+   "Skeleton Grunt Chestplate",
+   "Skeleton Grunt Helmet",
+   "Skeleton Grunt Leggings"
+  ],
+  "rarities": [
+   "RARE"
+  ],
+  "dungeon": true,
+  "set_bonus": null,
+  "is_full_set": true
+ },
+ {
+  "set_id": "SKELETON_LORD",
+  "name": "Skeleton Lord",
+  "pieces": [
+   "SKELETON_LORD_BOOTS",
+   "SKELETON_LORD_CHESTPLATE",
+   "SKELETON_LORD_HELMET",
+   "SKELETON_LORD_LEGGINGS"
+  ],
+  "piece_names": [
+   "Skeleton Lord Boots",
+   "Skeleton Lord Chestplate",
+   "Skeleton Lord Helmet",
+   "Skeleton Lord Leggings"
+  ],
+  "rarities": [
+   "EPIC"
+  ],
+  "dungeon": true,
+  "set_bonus": {
+   "kind": "Full Set Bonus",
+   "name": "Dungeon Lord",
+   "trigger": null,
+   "description": "Gains +5 Strength and +10 Crit Damage every minute spent in the Dungeon."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "SKELETON_MASTER",
+  "name": "Skeleton Master",
+  "pieces": [
+   "SKELETON_MASTER_BOOTS",
+   "SKELETON_MASTER_CHESTPLATE",
+   "SKELETON_MASTER_HELMET",
+   "SKELETON_MASTER_LEGGINGS"
+  ],
+  "piece_names": [
+   "Skeleton Master Boots",
+   "Skeleton Master Chestplate",
+   "Skeleton Master Helmet",
+   "Skeleton Master Leggings"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": true,
+  "set_bonus": {
+   "kind": "Full Set Bonus",
+   "name": "Skeleton Master",
+   "trigger": null,
+   "description": "Increase the damage you deal with arrows by 25%."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "SKELETON_SOLDIER",
+  "name": "Skeleton Soldier",
+  "pieces": [
+   "SKELETON_SOLDIER_BOOTS",
+   "SKELETON_SOLDIER_CHESTPLATE",
+   "SKELETON_SOLDIER_HELMET",
+   "SKELETON_SOLDIER_LEGGINGS"
+  ],
+  "piece_names": [
+   "Skeleton Soldier Boots",
+   "Skeleton Soldier Chestplate",
+   "Skeleton Soldier Helmet",
+   "Skeleton Soldier Leggings"
+  ],
+  "rarities": [
+   "EPIC"
+  ],
+  "dungeon": true,
+  "set_bonus": {
+   "kind": "Full Set Bonus",
+   "name": "Skeleton Soldier",
+   "trigger": null,
+   "description": "Increase the damage you deal with arrows by an extra 25%."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "SKELETOR",
+  "name": "Skeletor",
+  "pieces": [
+   "SKELETOR_BOOTS",
+   "SKELETOR_CHESTPLATE",
+   "SKELETOR_HELMET",
+   "SKELETOR_LEGGINGS"
+  ],
+  "piece_names": [
+   "Skeletor Boots",
+   "Skeletor Chestplate",
+   "Skeletor Helmet",
+   "Skeletor Leggings"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": true,
+  "set_bonus": {
+   "kind": "Full Set Bonus",
+   "name": "Skeletor",
+   "trigger": null,
+   "description": "Grants +1 Strength and +1 Crit Damage for every 10 Skeletor kills"
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "SLIME",
+  "name": "Slime",
+  "pieces": [
+   "SLIME_HAT"
+  ],
+  "piece_names": [
+   "Slime Hat"
+  ],
+  "rarities": [
+   "COMMON"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "SLUG",
+  "name": "Slug",
+  "pieces": [
+   "SLUG_BOOTS"
+  ],
+  "piece_names": [
+   "Slug Boots"
+  ],
+  "rarities": [
+   "RARE"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "SNAKE_IN_A_BOOT",
+  "name": "Snake-in-a-Boot",
+  "pieces": [
+   "SNAKE_IN_A_BOOT"
+  ],
+  "piece_names": [
+   "Snake-in-a-Boot"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "SNIPER",
+  "name": "Sniper",
+  "pieces": [
+   "SNIPER_HELMET"
+  ],
+  "piece_names": [
+   "Sniper Helmet"
+  ],
+  "rarities": [
+   "EPIC"
+  ],
+  "dungeon": true,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "SNORKELING",
+  "name": "Snorkeling",
+  "pieces": [
+   "SNORKELING_BOOTS",
+   "SNORKELING_CHESTPLATE",
+   "SNORKELING_HELMET",
+   "SNORKELING_LEGGINGS"
+  ],
+  "piece_names": [
+   "Snorkeling Shoes",
+   "Snorkeling Vest",
+   "Snorkeling Visor",
+   "Snorkeling Pants"
+  ],
+  "rarities": [
+   "UNCOMMON"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Tiered Bonus",
+   "name": "Long Tuba",
+   "trigger": null,
+   "description": "Grants +2 Respiration."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "SNOW_SUIT",
+  "name": "Snow Suit",
+  "pieces": [
+   "SNOW_SUIT_BOOTS",
+   "SNOW_SUIT_CHESTPLATE",
+   "SNOW_SUIT_HELMET",
+   "SNOW_SUIT_LEGGINGS"
+  ],
+  "piece_names": [
+   "Snow Suit Boots",
+   "Snow Suit Chestplate",
+   "Snow Suit Helmet",
+   "Snow Suit Leggings"
+  ],
+  "rarities": [
+   "EPIC"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Full Set Bonus",
+   "name": "Cold Thumb",
+   "trigger": null,
+   "description": "Allows the wearer to shoot unlimited snowballs when using Frosty the Snow Cannon."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "SORROW",
+  "name": "Sorrow",
+  "pieces": [
+   "SORROW_BOOTS",
+   "SORROW_CHESTPLATE",
+   "SORROW_HELMET",
+   "SORROW_LEGGINGS"
+  ],
+  "piece_names": [
+   "Sorrow Boots",
+   "Sorrow Chestplate",
+   "Sorrow Helmet",
+   "Sorrow Leggings"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Tiered Bonus",
+   "name": "Gravekeeper",
+   "trigger": null,
+   "description": "Deal +10% damage to Ghosts and gain +5 Magic Find on them."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "SPEEDSTER",
+  "name": "Speedster",
+  "pieces": [
+   "SPEEDSTER_BOOTS",
+   "SPEEDSTER_CHESTPLATE",
+   "SPEEDSTER_HELMET",
+   "SPEEDSTER_LEGGINGS"
+  ],
+  "piece_names": [
+   "Speedster Boots",
+   "Speedster Chestplate",
+   "Speedster Helmet",
+   "Speedster Leggings"
+  ],
+  "rarities": [
+   "UNCOMMON"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Full Set Bonus",
+   "name": "Bonus Speed",
+   "trigger": null,
+   "description": "Increases Speed by +20."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "SPEED_WITHER",
+  "name": "Maxor's",
+  "pieces": [
+   "SPEED_WITHER_BOOTS",
+   "SPEED_WITHER_CHESTPLATE",
+   "SPEED_WITHER_HELMET",
+   "SPEED_WITHER_LEGGINGS"
+  ],
+  "piece_names": [
+   "Maxor's Boots",
+   "Maxor's Chestplate",
+   "Maxor's Helmet",
+   "Maxor's Leggings"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": true,
+  "set_bonus": {
+   "kind": "Full Set Bonus",
+   "name": "Witherborn",
+   "trigger": null,
+   "description": "Spawns a wither minion every 30 seconds up to a maximum 1 wither. Your withers will travel to and explode on nearby enemies."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "SPIDER",
+  "name": "Spider's",
+  "pieces": [
+   "SPIDER_BOOTS",
+   "SPIDER_HAT"
+  ],
+  "piece_names": [
+   "Spider's Boots",
+   "Spider Hat"
+  ],
+  "rarities": [
+   "COMMON",
+   "RARE"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "SPIRIT",
+  "name": "Spirit",
+  "pieces": [
+   "SPIRIT_MASK"
+  ],
+  "piece_names": [
+   "Spirit Mask"
+  ],
+  "rarities": [
+   "EPIC"
+  ],
+  "dungeon": true,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "SPONGE",
+  "name": "Sponge",
+  "pieces": [
+   "SPONGE_BOOTS",
+   "SPONGE_CHESTPLATE",
+   "SPONGE_HELMET",
+   "SPONGE_LEGGINGS"
+  ],
+  "piece_names": [
+   "Sponge Boots",
+   "Sponge Chestplate",
+   "Sponge Helmet",
+   "Sponge Leggings"
+  ],
+  "rarities": [
+   "EPIC"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Full Set Bonus",
+   "name": "Absorb",
+   "trigger": null,
+   "description": "Doubles your Defense while in water."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "SPOOKY",
+  "name": "Spooky",
+  "pieces": [
+   "SPOOKY_BOOTS",
+   "SPOOKY_CHESTPLATE",
+   "SPOOKY_HELMET",
+   "SPOOKY_LEGGINGS"
+  ],
+  "piece_names": [
+   "Spooky Boots",
+   "Spooky Chestplate",
+   "Spooky Helmet",
+   "Spooky Leggings"
+  ],
+  "rarities": [
+   "EPIC"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Full Set Bonus",
+   "name": "Candy Man",
+   "trigger": null,
+   "description": "Grants a +5% chance to find rare Candy."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "SPRING",
+  "name": "Spring",
+  "pieces": [
+   "SPRING_BOOTS"
+  ],
+  "piece_names": [
+   "Spring Boots"
+  ],
+  "rarities": [
+   "RARE"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "SQUASH",
+  "name": "Squash",
+  "pieces": [
+   "SQUASH_BOOTS",
+   "SQUASH_CHESTPLATE",
+   "SQUASH_HELMET",
+   "SQUASH_LEGGINGS"
+  ],
+  "piece_names": [
+   "Squash Boots",
+   "Squash Chestplate",
+   "Squash Helmet",
+   "Squash Leggings"
+  ],
+  "rarities": [
+   "RARE"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Tiered Bonus",
+   "name": "Mento Fermento",
+   "trigger": null,
+   "description": "Farming Sugar Cane, Cacti, Mushrooms, and Nether Warts has a 0.005% chance of dropping a Fermento. Inside the Greenhouse gives a 2.0% chance to drop one from any crop grown inside. Grants 0 Farming Fortune."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "SQUID",
+  "name": "Squid",
+  "pieces": [
+   "SQUID_BOOTS",
+   "SQUID_HAT"
+  ],
+  "piece_names": [
+   "Squid Boots",
+   "Squid Hat"
+  ],
+  "rarities": [
+   "COMMON",
+   "UNCOMMON"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "SQUIRE",
+  "name": "Squire",
+  "pieces": [
+   "SQUIRE_BOOTS",
+   "SQUIRE_CHESTPLATE",
+   "SQUIRE_HELMET",
+   "SQUIRE_LEGGINGS"
+  ],
+  "piece_names": [
+   "Squire Boots",
+   "Squire Chestplate",
+   "Squire Helmet",
+   "Squire Leggings"
+  ],
+  "rarities": [
+   "UNCOMMON"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": true
+ },
+ {
+  "set_id": "STARLIGHT",
+  "name": "Starlight",
+  "pieces": [
+   "STARLIGHT_BOOTS",
+   "STARLIGHT_CHESTPLATE",
+   "STARLIGHT_HELMET",
+   "STARLIGHT_LEGGINGS"
+  ],
+  "piece_names": [
+   "Starlight Boots",
+   "Starlight Chestplate",
+   "Starlight Helmet",
+   "Starlight Leggings"
+  ],
+  "rarities": [
+   "RARE"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Full Set Bonus",
+   "name": "Starpower",
+   "trigger": null,
+   "description": "Increases the duration of Starfall by 2x and its range by +1."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "STEEL",
+  "name": "Steel",
+  "pieces": [
+   "STEEL_CHESTPLATE"
+  ],
+  "piece_names": [
+   "Steel Chestplate"
+  ],
+  "rarities": [
+   "EPIC"
+  ],
+  "dungeon": true,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "STONE",
+  "name": "Stone",
+  "pieces": [
+   "STONE_CHESTPLATE"
+  ],
+  "piece_names": [
+   "Stone Chestplate"
+  ],
+  "rarities": [
+   "RARE"
+  ],
+  "dungeon": true,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "STRONG_DRAGON",
+  "name": "Strong Dragon",
+  "pieces": [
+   "STRONG_DRAGON_BOOTS",
+   "STRONG_DRAGON_CHESTPLATE",
+   "STRONG_DRAGON_HELMET",
+   "STRONG_DRAGON_LEGGINGS"
+  ],
+  "piece_names": [
+   "Strong Dragon Boots",
+   "Strong Dragon Chestplate",
+   "Strong Dragon Helmet",
+   "Strong Dragon Leggings"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Full Set Bonus",
+   "name": "Strong Blood",
+   "trigger": null,
+   "description": "Improves Aspect of the End ⋗ +75 Damage"
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "SUNFLOWER_HEAD",
+  "name": "Sunflower Head",
+  "pieces": [
+   "SUNFLOWER_HEAD"
+  ],
+  "piece_names": [
+   "Sunflower Head"
+  ],
+  "rarities": [
+   "UNCOMMON"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "SUPERIOR_DRAGON",
+  "name": "Superior Dragon",
+  "pieces": [
+   "SUPERIOR_DRAGON_BOOTS",
+   "SUPERIOR_DRAGON_CHESTPLATE",
+   "SUPERIOR_DRAGON_HELMET",
+   "SUPERIOR_DRAGON_LEGGINGS"
+  ],
+  "piece_names": [
+   "Superior Dragon Boots",
+   "Superior Dragon Chestplate",
+   "Superior Dragon Helmet",
+   "Superior Dragon Leggings"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Full Set Bonus",
+   "name": "Superior Blood",
+   "trigger": null,
+   "description": "Increases all Combat Stats by 5% and Aspect of the Dragons ability deals +50% damage."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "SUPER_HEAVY",
+  "name": "Super Heavy",
+  "pieces": [
+   "SUPER_HEAVY_BOOTS",
+   "SUPER_HEAVY_CHESTPLATE",
+   "SUPER_HEAVY_HELMET",
+   "SUPER_HEAVY_LEGGINGS"
+  ],
+  "piece_names": [
+   "Super Heavy Boots",
+   "Super Heavy Chestplate",
+   "Super Heavy Helmet",
+   "Super Heavy Leggings"
+  ],
+  "rarities": [
+   "EPIC"
+  ],
+  "dungeon": true,
+  "set_bonus": {
+   "kind": "Full Set Bonus",
+   "name": "Vindicate",
+   "trigger": null,
+   "description": "Grants +1 walk speed for every 50 defense that you have."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "S_LOGO",
+  "name": "W Logo",
+  "pieces": [
+   "S_LOGO_CHESTPLATE"
+  ],
+  "piece_names": [
+   "W Logo"
+  ],
+  "rarities": [
+   "MYTHIC"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "TANK_MINER",
+  "name": "Miner",
+  "pieces": [
+   "TANK_MINER_BOOTS",
+   "TANK_MINER_CHESTPLATE",
+   "TANK_MINER_HELMET",
+   "TANK_MINER_LEGGINGS"
+  ],
+  "piece_names": [
+   "Miner Boots",
+   "Miner Chestplate",
+   "Miner Helmet",
+   "Miner Leggings"
+  ],
+  "rarities": [
+   "RARE"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": true
+ },
+ {
+  "set_id": "TANK_WITHER",
+  "name": "Goldor's",
+  "pieces": [
+   "TANK_WITHER_BOOTS",
+   "TANK_WITHER_CHESTPLATE",
+   "TANK_WITHER_HELMET",
+   "TANK_WITHER_LEGGINGS"
+  ],
+  "piece_names": [
+   "Goldor's Boots",
+   "Goldor's Chestplate",
+   "Goldor's Helmet",
+   "Goldor's Leggings"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": true,
+  "set_bonus": {
+   "kind": "Full Set Bonus",
+   "name": "Witherborn",
+   "trigger": null,
+   "description": "Spawns a wither minion every 30 seconds up to a maximum 1 wither. Your withers will travel to and explode on nearby enemies."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "TARANTULA",
+  "name": "Tarantula",
+  "pieces": [
+   "TARANTULA_BOOTS",
+   "TARANTULA_CHESTPLATE",
+   "TARANTULA_HELMET",
+   "TARANTULA_LEGGINGS"
+  ],
+  "piece_names": [
+   "Tarantula Boots",
+   "Tarantula Chestplate",
+   "Tarantula Helmet",
+   "Tarantula Leggings"
+  ],
+  "rarities": [
+   "EPIC"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Full Set Bonus",
+   "name": "Octodexterity",
+   "trigger": null,
+   "description": "Every 4th strike, deal +100% Damage and apply Venom reducing healing by 40% for 4 seconds."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "TAURUS",
+  "name": "Taurus",
+  "pieces": [
+   "TAURUS_HELMET"
+  ],
+  "piece_names": [
+   "Taurus Helmet"
+  ],
+  "rarities": [
+   "RARE"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "TERROR",
+  "name": "Terror",
+  "pieces": [
+   "TERROR_BOOTS",
+   "TERROR_CHESTPLATE",
+   "TERROR_HELMET",
+   "TERROR_LEGGINGS"
+  ],
+  "piece_names": [
+   "Terror Boots",
+   "Terror Chestplate",
+   "Terror Helmet",
+   "Terror Leggings"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Tiered Bonus",
+   "name": "Hydra Strike",
+   "trigger": null,
+   "description": "Every 0.2s, arrow attacks grant 1 stack of ⁑ Hydra Strike. Lose 1 stack after 4s of not gaining a stack."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "THERMODYNAMIC",
+  "name": "Thermodynamic",
+  "pieces": [
+   "THERMODYNAMIC_BOOTS",
+   "THERMODYNAMIC_CHESTPLATE",
+   "THERMODYNAMIC_HELMET",
+   "THERMODYNAMIC_LEGGINGS"
+  ],
+  "piece_names": [
+   "Thermodynamic Boots",
+   "Thermodynamic Chestplate",
+   "Thermodynamic Helmet",
+   "Thermodynamic Leggings"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Full Set Bonus",
+   "name": "Newton's Demise",
+   "trigger": null,
+   "description": "Grants +50 Attack Speed Cap."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "THORNS",
+  "name": "Spirit",
+  "pieces": [
+   "THORNS_BOOTS"
+  ],
+  "piece_names": [
+   "Spirit Boots"
+  ],
+  "rarities": [
+   "EPIC"
+  ],
+  "dungeon": true,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "THUNDER",
+  "name": "Thunder",
+  "pieces": [
+   "THUNDER_BOOTS",
+   "THUNDER_CHESTPLATE",
+   "THUNDER_HELMET",
+   "THUNDER_LEGGINGS"
+  ],
+  "piece_names": [
+   "Thunder Boots",
+   "Thunder Chestplate",
+   "Thunder Helmet",
+   "Thunder Leggings"
+  ],
+  "rarities": [
+   "EPIC"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Tiered Bonus",
+   "name": "Static Charge",
+   "trigger": null,
+   "description": "Gains 1 static charge every 30 seconds. Hitting a target will cause a discharge, adding 15% damage to that hit for each charge collected."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "TIKI",
+  "name": "Tiki",
+  "pieces": [
+   "TIKI_MASK"
+  ],
+  "piece_names": [
+   "Tiki Mask"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "UGLY",
+  "name": "Ugly",
+  "pieces": [
+   "UGLY_BOOTS"
+  ],
+  "piece_names": [
+   "Ugly Boots"
+  ],
+  "rarities": [
+   "MYTHIC"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "UNSTABLE_DRAGON",
+  "name": "Unstable Dragon",
+  "pieces": [
+   "UNSTABLE_DRAGON_BOOTS",
+   "UNSTABLE_DRAGON_CHESTPLATE",
+   "UNSTABLE_DRAGON_HELMET",
+   "UNSTABLE_DRAGON_LEGGINGS"
+  ],
+  "piece_names": [
+   "Unstable Dragon Boots",
+   "Unstable Dragon Chestplate",
+   "Unstable Dragon Helmet",
+   "Unstable Dragon Leggings"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Full Set Bonus",
+   "name": "Unstable Blood",
+   "trigger": null,
+   "description": "Sometimes strikes nearby mobs with lightning. It's unstable!"
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "VAMPIRE",
+  "name": "Vampire",
+  "pieces": [
+   "VAMPIRE_MASK"
+  ],
+  "piece_names": [
+   "Vampire Mask"
+  ],
+  "rarities": [
+   "RARE"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "VAMPIRE_WITCH",
+  "name": "Vampire Witch",
+  "pieces": [
+   "VAMPIRE_WITCH_MASK"
+  ],
+  "piece_names": [
+   "Vampire Witch Mask"
+  ],
+  "rarities": [
+   "EPIC"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "VELVET_TOP",
+  "name": "Velvet Top",
+  "pieces": [
+   "VELVET_TOP_HAT"
+  ],
+  "piece_names": [
+   "Velvet Top Hat"
+  ],
+  "rarities": [
+   "RARE"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "WARDEN",
+  "name": "Warden",
+  "pieces": [
+   "WARDEN_HELMET"
+  ],
+  "piece_names": [
+   "Warden Helmet"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "WARM_WIZARD_FACE",
+  "name": "Warm Wizard Face",
+  "pieces": [
+   "WARM_WIZARD_FACE"
+  ],
+  "piece_names": [
+   "Warm Wizard Face"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "WARM_WIZARD_FACE_2",
+  "name": "Warmer Wizard Face",
+  "pieces": [
+   "WARM_WIZARD_FACE_2"
+  ],
+  "piece_names": [
+   "Warmer Wizard Face"
+  ],
+  "rarities": [
+   "MYTHIC"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "WATER_HYDRA_HEAD",
+  "name": "Water Hydra Head",
+  "pieces": [
+   "WATER_HYDRA_HEAD"
+  ],
+  "piece_names": [
+   "Water Hydra Head"
+  ],
+  "rarities": [
+   "EPIC"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "WEREWOLF",
+  "name": "Werewolf",
+  "pieces": [
+   "WEREWOLF_BOOTS",
+   "WEREWOLF_CHESTPLATE",
+   "WEREWOLF_HELMET",
+   "WEREWOLF_LEGGINGS"
+  ],
+  "piece_names": [
+   "Werewolf Boots",
+   "Werewolf Chestplate",
+   "Werewolf Helmet",
+   "Werewolf Leggings"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Full Set Bonus",
+   "name": "Regenerative Howl",
+   "trigger": null,
+   "description": "Upon activating Ferocity gain 50 Defense for 5s (up to 10 stacks)."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "WISE_DRAGON",
+  "name": "Wise Dragon",
+  "pieces": [
+   "WISE_DRAGON_BOOTS",
+   "WISE_DRAGON_CHESTPLATE",
+   "WISE_DRAGON_HELMET",
+   "WISE_DRAGON_LEGGINGS"
+  ],
+  "piece_names": [
+   "Wise Dragon Boots",
+   "Wise Dragon Chestplate",
+   "Wise Dragon Helmet",
+   "Wise Dragon Leggings"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Full Set Bonus",
+   "name": "Wise Blood",
+   "trigger": null,
+   "description": "Abilities have 2/3 of the mana cost."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "WISE_WITHER",
+  "name": "Storm's",
+  "pieces": [
+   "WISE_WITHER_BOOTS",
+   "WISE_WITHER_CHESTPLATE",
+   "WISE_WITHER_HELMET",
+   "WISE_WITHER_LEGGINGS"
+  ],
+  "piece_names": [
+   "Storm's Boots",
+   "Storm's Chestplate",
+   "Storm's Helmet",
+   "Storm's Leggings"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": true,
+  "set_bonus": {
+   "kind": "Full Set Bonus",
+   "name": "Witherborn",
+   "trigger": null,
+   "description": "Spawns a wither minion every 30 seconds up to a maximum 1 wither. Your withers will travel to and explode on nearby enemies."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "WITCH",
+  "name": "Witch",
+  "pieces": [
+   "WITCH_MASK"
+  ],
+  "piece_names": [
+   "Witch Mask"
+  ],
+  "rarities": [
+   "RARE"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "WITHER",
+  "name": "Wither",
+  "pieces": [
+   "WITHER_BOOTS",
+   "WITHER_CHESTPLATE",
+   "WITHER_HELMET",
+   "WITHER_LEGGINGS"
+  ],
+  "piece_names": [
+   "Wither Boots",
+   "Wither Chestplate",
+   "Wither Helmet",
+   "Wither Leggings"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": true,
+  "set_bonus": {
+   "kind": "Full Set Bonus",
+   "name": "Witherborn",
+   "trigger": null,
+   "description": "Spawns a wither minion every 30 seconds up to a maximum 1 wither. Your withers will travel to and explode on nearby enemies."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "WITHER_GOGGLES",
+  "name": "Wither Goggles",
+  "pieces": [
+   "WITHER_GOGGLES"
+  ],
+  "piece_names": [
+   "Wither Goggles"
+  ],
+  "rarities": [
+   "EPIC"
+  ],
+  "dungeon": true,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "WIZARDMAN",
+  "name": "Wizardman",
+  "pieces": [
+   "WIZARDMAN_LEGGINGS"
+  ],
+  "piece_names": [
+   "Wizardman Leggings"
+  ],
+  "rarities": [
+   "MYTHIC"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "WIZARD_FACE",
+  "name": "Wizard Face",
+  "pieces": [
+   "WIZARD_FACE"
+  ],
+  "piece_names": [
+   "Wizard Face"
+  ],
+  "rarities": [
+   "MYTHIC"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "WYLD",
+  "name": "Wyld",
+  "pieces": [
+   "WYLD_BOOTS",
+   "WYLD_CHESTPLATE",
+   "WYLD_HELMET",
+   "WYLD_LEGGINGS"
+  ],
+  "piece_names": [
+   "Wyld Boots",
+   "Wyld Chain Top",
+   "Wyld Helmet on a Helmet",
+   "Wyld Leggings"
+  ],
+  "rarities": [
+   "UNCOMMON"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": true
+ },
+ {
+  "set_id": "YOUNG_DRAGON",
+  "name": "Young Dragon",
+  "pieces": [
+   "YOUNG_DRAGON_BOOTS",
+   "YOUNG_DRAGON_CHESTPLATE",
+   "YOUNG_DRAGON_HELMET",
+   "YOUNG_DRAGON_LEGGINGS"
+  ],
+  "piece_names": [
+   "Young Dragon Boots",
+   "Young Dragon Chestplate",
+   "Young Dragon Helmet",
+   "Young Dragon Leggings"
+  ],
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Full Set Bonus",
+   "name": "Young Blood",
+   "trigger": null,
+   "description": "Gain +70 Walk Speed while you are above 50% HP. +100 Walk Speed Cap"
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "ZOMBIE",
+  "name": "Zombie",
+  "pieces": [
+   "ZOMBIE_BOOTS",
+   "ZOMBIE_CHESTPLATE",
+   "ZOMBIE_HAT",
+   "ZOMBIE_LEGGINGS"
+  ],
+  "piece_names": [
+   "Zombie Boots",
+   "Zombie Chestplate",
+   "Zombie Hat",
+   "Zombie Leggings"
+  ],
+  "rarities": [
+   "COMMON",
+   "EPIC"
+  ],
+  "dungeon": false,
+  "set_bonus": {
+   "kind": "Full Set Bonus",
+   "name": "Projectile Absorption",
+   "trigger": null,
+   "description": "Heals the wearer for 10 per second for 5 seconds when hit by a projectile."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "ZOMBIE_COMMANDER",
+  "name": "Zombie Commander",
+  "pieces": [
+   "ZOMBIE_COMMANDER_BOOTS",
+   "ZOMBIE_COMMANDER_CHESTPLATE",
+   "ZOMBIE_COMMANDER_HELMET",
+   "ZOMBIE_COMMANDER_LEGGINGS"
+  ],
+  "piece_names": [
+   "Zombie Commander Boots",
+   "Zombie Commander Chestplate",
+   "Zombie Commander Helmet",
+   "Zombie Commander Leggings"
+  ],
+  "rarities": [
+   "EPIC"
+  ],
+  "dungeon": true,
+  "set_bonus": {
+   "kind": "Full Set Bonus",
+   "name": "Training",
+   "trigger": null,
+   "description": "Every 50 Zombies killed gives the wearer +5 Health while wearing the set. Max 500."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "ZOMBIE_HEART",
+  "name": "Zombie's Heart",
+  "pieces": [
+   "ZOMBIE_HEART"
+  ],
+  "piece_names": [
+   "Zombie's Heart"
+  ],
+  "rarities": [
+   "RARE"
+  ],
+  "dungeon": false,
+  "set_bonus": null,
+  "is_full_set": false
+ },
+ {
+  "set_id": "ZOMBIE_KNIGHT",
+  "name": "Zombie Knight",
+  "pieces": [
+   "ZOMBIE_KNIGHT_BOOTS",
+   "ZOMBIE_KNIGHT_CHESTPLATE",
+   "ZOMBIE_KNIGHT_HELMET",
+   "ZOMBIE_KNIGHT_LEGGINGS"
+  ],
+  "piece_names": [
+   "Zombie Knight Boots",
+   "Zombie Knight Chestplate",
+   "Zombie Knight Helmet",
+   "Zombie Knight Leggings"
+  ],
+  "rarities": [
+   "EPIC"
+  ],
+  "dungeon": true,
+  "set_bonus": {
+   "kind": "Full Set Bonus",
+   "name": "Zombie Knight",
+   "trigger": null,
+   "description": "Gains +50 Defense when used with the Zombie Knight Sword"
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "ZOMBIE_LORD",
+  "name": "Zombie Lord",
+  "pieces": [
+   "ZOMBIE_LORD_BOOTS",
+   "ZOMBIE_LORD_CHESTPLATE",
+   "ZOMBIE_LORD_HELMET",
+   "ZOMBIE_LORD_LEGGINGS"
+  ],
+  "piece_names": [
+   "Zombie Lord Boots",
+   "Zombie Lord Chestplate",
+   "Zombie Lord Helmet",
+   "Zombie Lord Leggings"
+  ],
+  "rarities": [
+   "EPIC"
+  ],
+  "dungeon": true,
+  "set_bonus": {
+   "kind": "Full Set Bonus",
+   "name": "Dungeon Lord",
+   "trigger": null,
+   "description": "Gains +10 Strength and +10 Defense every minute spent in the Dungeon."
+  },
+  "is_full_set": true
+ },
+ {
+  "set_id": "ZOMBIE_SOLDIER",
+  "name": "Zombie Soldier",
+  "pieces": [
+   "ZOMBIE_SOLDIER_BOOTS",
+   "ZOMBIE_SOLDIER_CHESTPLATE",
+   "ZOMBIE_SOLDIER_HELMET",
+   "ZOMBIE_SOLDIER_LEGGINGS"
+  ],
+  "piece_names": [
+   "Zombie Soldier Boots",
+   "Zombie Soldier Chestplate",
+   "Zombie Soldier Helmet",
+   "Zombie Soldier Leggings"
+  ],
+  "rarities": [
+   "EPIC"
+  ],
+  "dungeon": true,
+  "set_bonus": {
+   "kind": "Full Set Bonus",
+   "name": "Shoal",
+   "trigger": null,
+   "description": "Gain +30 Defense for each Zombie Soldier Set within 30 blocks."
+  },
+  "is_full_set": true
+ }
+]

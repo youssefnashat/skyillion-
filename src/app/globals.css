@@ -1,0 +1,771 @@
+:root {
+  --night: #120d18;
+  --panel: rgba(16, 12, 22, 0.88);
+  --text: #ffffff;
+  --muted: #a9a3b8;
+  --gold: #ffd23f;
+  --gold-shadow: #6b4500;
+  --red: #ff6b6b;
+  --tip-bg: #100010f2;
+  --tip-border-a: #5000ff;
+  --tip-border-b: #28007f;
+  --xp: #80ff20;
+  --xp-dark: #3f7f10;
+  --display: var(--font-display), ui-monospace, monospace;
+  --body: var(--font-body), system-ui, sans-serif;
+  /* where the miner's head sits on screen; the world scrolls past it */
+  --head-y: max(71dvh, 520px);
+  --block: 24px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+  background: var(--night);
+  color: var(--text);
+  font-family: var(--body);
+  font-weight: 500;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.muted {
+  color: var(--muted);
+}
+
+/* ---------- the dig scene (background) ---------- */
+.scene {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  background: #3d8fd6;
+}
+.world {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: var(--head-y);
+  height: 0;
+  will-change: transform;
+}
+.sky {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 300vh;
+  background: linear-gradient(#3d8fd6, #6db8ec 70%, #a8dcf7);
+}
+.cloud {
+  position: absolute;
+  height: var(--block);
+  background: #fff;
+  opacity: 0.9;
+  animation: drift 40s linear infinite alternate;
+}
+.cloud::after {
+  content: "";
+  position: absolute;
+  left: var(--block);
+  right: var(--block);
+  bottom: 100%;
+  height: calc(var(--block) * 0.75);
+  background: inherit;
+}
+@keyframes drift {
+  to {
+    translate: 48px 0;
+  }
+}
+.tree {
+  position: absolute;
+  bottom: 0;
+  width: var(--block);
+  margin-left: calc(var(--block) / -2);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.tree .leaves,
+.tree .trunk {
+  display: block;
+  flex: none;
+  background-size: calc(var(--block) * 4);
+  image-rendering: pixelated;
+}
+.tree .trunk {
+  width: var(--block);
+}
+.band {
+  position: absolute;
+  left: 0;
+  right: 0;
+  background-size: calc(var(--block) * 4);
+  image-rendering: pixelated;
+  box-shadow: inset 0 3px 0 rgba(0, 0, 0, 0.4);
+}
+.band .grass {
+  position: absolute;
+  inset: 0 0 auto;
+  height: var(--block);
+  background-size: calc(var(--block) * 4) var(--block);
+  image-rendering: pixelated;
+}
+.layer-tag {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  padding: 3px 7px;
+  font-size: 12px;
+  color: #e8e4f0;
+  background: rgba(0, 0, 0, 0.6);
+}
+.layer-tag b {
+  font-family: var(--display);
+  font-weight: 400;
+  font-size: 1.35em;
+  margin-right: 4px;
+}
+.layer-tag.island {
+  color: var(--gold);
+  font-size: 14px;
+}
+.shaft {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: calc(var(--block) * 2);
+  margin-left: calc(var(--block) * -1);
+  background: rgba(8, 6, 12, 0.66);
+  box-shadow:
+    inset 4px 0 0 rgba(0, 0, 0, 0.45),
+    inset -4px 0 0 rgba(0, 0, 0, 0.45);
+}
+.player {
+  position: absolute;
+  left: 50%;
+  top: calc(var(--head-y) - 45px);
+  width: 40px;
+  height: 45px;
+  margin-left: -20px;
+}
+.scene:not(.ready) .player {
+  visibility: hidden;
+}
+.player .head,
+.player .pick {
+  position: absolute;
+  background-size: 100% 100%;
+  image-rendering: pixelated;
+}
+.player .head {
+  inset: 0;
+  filter: drop-shadow(2px 2px 0 rgba(0, 0, 0, 0.5));
+}
+.player .pick {
+  width: 40px;
+  height: 33px;
+  left: 26px;
+  top: 4px;
+  transform-origin: 10% 90%;
+  transform: rotate(-8deg);
+}
+.player.digging .pick {
+  animation: swing 0.24s steps(3) infinite alternate;
+}
+.player.digging .head {
+  animation: bob 0.2s steps(2) infinite alternate;
+}
+@keyframes swing {
+  from {
+    transform: rotate(-55deg);
+  }
+  to {
+    transform: rotate(25deg);
+  }
+}
+@keyframes bob {
+  to {
+    translate: 0 3px;
+  }
+}
+.fx {
+  position: absolute;
+  left: 50%;
+  top: var(--head-y);
+}
+.crumb {
+  position: absolute;
+  left: -3px;
+  top: -3px;
+  width: 6px;
+  height: 6px;
+}
+
+/* "You broke into the Dwarven Mines!" */
+.dig-banner-wrap {
+  position: fixed;
+  left: 0;
+  right: 0;
+  top: calc(var(--head-y) + 18px);
+  z-index: 3;
+  pointer-events: none;
+  text-align: center;
+  padding: 0 16px;
+}
+.dig-banner {
+  display: inline-block;
+  padding: 8px 14px;
+  background: rgba(0, 0, 0, 0.78);
+  animation: banner-in 0.35s cubic-bezier(0.2, 1.6, 0.4, 1) both;
+}
+.dig-banner-title {
+  font-family: var(--display);
+  font-weight: 400;
+  font-size: 24px;
+  text-shadow: 2px 2px 0 #000;
+}
+.dig-banner.big .dig-banner-title {
+  font-size: clamp(32px, 9vw, 46px);
+  color: var(--gold);
+  text-shadow: 3px 3px 0 var(--gold-shadow);
+  line-height: 1.1;
+}
+.dig-banner-sub {
+  margin-top: 4px;
+  font-size: 15px;
+  color: #e8e4f0;
+}
+@keyframes banner-in {
+  from {
+    opacity: 0;
+    transform: scale(1.4);
+  }
+}
+
+/* ---------- page frame ---------- */
+.app {
+  position: relative;
+  z-index: 1;
+  flex: 1;
+  width: 100%;
+  max-width: 560px;
+  margin: 0 auto;
+  padding: 12px 14px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.hud {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 48px;
+}
+.wordmark {
+  font-family: var(--display);
+  font-weight: 400;
+  font-size: 32px;
+  color: var(--gold);
+  text-shadow: 2px 2px 0 var(--gold-shadow), 0 0 12px rgba(0, 0, 0, 0.35);
+}
+.depth-chip {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 10px 4px 8px;
+  background: var(--panel);
+  border: 2px solid #000;
+}
+.depth-num {
+  font-family: var(--display);
+  font-weight: 400;
+  font-size: 32px;
+  line-height: 1;
+  color: var(--gold);
+}
+.depth-label {
+  font-size: 12px;
+  line-height: 1.2;
+  color: var(--muted);
+}
+
+.footer {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.75);
+  text-shadow: 1px 1px 0 #000;
+  padding: 8px 16px calc(12px + env(safe-area-inset-bottom));
+}
+
+.devnote {
+  font-size: 12px;
+  color: #ffd27a;
+  background: rgba(58, 42, 0, 0.9);
+  padding: 6px 10px;
+}
+.error {
+  margin: 0;
+  padding: 8px 12px;
+  background: rgba(60, 0, 0, 0.9);
+  color: #ffb3b3;
+}
+.loading {
+  font-family: var(--display);
+  font-size: 28px;
+  text-shadow: 2px 2px 0 #000;
+}
+
+/* ---------- Minecraft-style button ---------- */
+.mc-btn {
+  appearance: none;
+  border: 0;
+  cursor: pointer;
+  min-height: 48px;
+  padding: 10px 18px;
+  font-family: var(--display);
+  font-weight: 400;
+  font-size: 25px;
+  color: #fff;
+  text-shadow: 2px 2px 0 #3f3f3f;
+  background: #6f6f6f;
+  box-shadow:
+    inset 2px 2px 0 #a8a8a8,
+    inset -2px -3px 0 #3c3c3c,
+    0 0 0 2px #000;
+}
+.mc-btn:hover {
+  background: #7d86c4;
+  box-shadow:
+    inset 2px 2px 0 #bec6ff,
+    inset -2px -3px 0 #4a5288,
+    0 0 0 2px #000;
+}
+.mc-btn:active {
+  transform: translateY(1px);
+}
+.mc-btn.primary {
+  background: #3b8526;
+  box-shadow:
+    inset 2px 2px 0 #6fca4e,
+    inset -2px -3px 0 #1f4a14,
+    0 0 0 2px #000;
+}
+.mc-btn.primary:hover {
+  background: #47a02e;
+}
+.mc-btn:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+
+/* ---------- home (sits in the sky above the Hub) ---------- */
+.home {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding-top: 4vh;
+}
+.title {
+  letter-spacing: 0.01em;
+  margin: 0;
+  font-family: var(--display);
+  font-weight: 400;
+  font-size: clamp(76px, 24vw, 120px);
+  line-height: 0.95;
+  color: var(--gold);
+  text-shadow:
+    4px 4px 0 var(--gold-shadow),
+    0 0 24px rgba(0, 0, 0, 0.25);
+}
+.lede,
+.rules {
+  margin: 0;
+  max-width: 36ch;
+  text-shadow: 1px 1px 0 rgba(0, 0, 0, 0.6);
+}
+.lede {
+  font-size: 19px;
+  line-height: 1.4;
+}
+.rules {
+  font-size: 15px;
+  line-height: 1.45;
+  color: #eaf6ff;
+}
+.home .actions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 6px;
+  max-width: 360px;
+}
+
+/* ---------- the prompt card ---------- */
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 14px 16px 16px;
+  background: var(--panel);
+  border: 2px solid #000;
+  box-shadow:
+    inset 0 0 0 2px rgba(255, 255, 255, 0.06),
+    0 6px 0 rgba(0, 0, 0, 0.35);
+}
+.card-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 13px;
+  color: var(--muted);
+}
+.prompt-text {
+  margin: 0;
+  font-family: var(--display);
+  font-weight: 400;
+  font-size: clamp(34px, 10vw, 48px);
+  line-height: 1.1;
+  text-shadow: 3px 3px 0 #000;
+  text-wrap: balance;
+}
+
+/* XP-bar timer, seconds shown like the level number */
+.xpbar {
+  position: relative;
+  height: 12px;
+  margin-top: 18px;
+  background: #000;
+  box-shadow: 0 0 0 2px #000;
+}
+.xpbar-fill {
+  height: 100%;
+  background:
+    repeating-linear-gradient(90deg, transparent 0 calc(10% - 2px), #000 calc(10% - 2px) 10%),
+    linear-gradient(180deg, var(--xp) 0 55%, var(--xp-dark) 55% 100%);
+  transform-origin: left center;
+}
+.xpbar-time {
+  position: absolute;
+  left: 50%;
+  top: -22px;
+  transform: translateX(-50%);
+  font-family: var(--display);
+  font-weight: 400;
+  font-size: 26px;
+  color: var(--xp);
+  text-shadow:
+    2px 0 0 #000,
+    -2px 0 0 #000,
+    0 2px 0 #000,
+    0 -2px 0 #000;
+}
+.xpbar.low .xpbar-fill {
+  background:
+    repeating-linear-gradient(90deg, transparent 0 calc(10% - 2px), #000 calc(10% - 2px) 10%),
+    linear-gradient(180deg, #ff6a3d 0 55%, #8a2a10 55% 100%);
+}
+.xpbar.low .xpbar-time {
+  color: #ff8a5c;
+}
+
+.answer-form {
+  display: flex;
+  gap: 8px;
+}
+.answer-input {
+  flex: 1;
+  min-width: 0;
+  height: 52px;
+  padding: 0 12px;
+  font-size: 20px;
+  color: #fff;
+  background: #000;
+  border: 0;
+  border-radius: 0;
+  box-shadow:
+    inset 0 0 0 2px #a0a0a0,
+    0 0 0 2px #000;
+}
+.answer-input.missed {
+  box-shadow:
+    inset 0 0 0 2px #c44,
+    0 0 0 2px #000;
+}
+.answer-input::placeholder {
+  color: #6c6c6c;
+}
+.miss {
+  margin: 0;
+  min-height: 1.35em;
+  font-size: 15px;
+  line-height: 1.35;
+  color: var(--red);
+}
+
+/* ---------- feedback ---------- */
+.feedback {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.feedback p {
+  margin: 0;
+  line-height: 1.4;
+}
+.fb-bad {
+  color: var(--red);
+}
+.fb-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+  font-family: var(--display);
+  font-weight: 400;
+  font-size: 26px;
+}
+.fb-points {
+  color: var(--gold);
+}
+.fb-blocks {
+  color: #d9b483;
+}
+
+/* ---------- SkyBlock tooltip ---------- */
+.tooltip {
+  padding: 10px 12px;
+  background: var(--tip-bg);
+  font-size: 14px;
+  line-height: 1.35;
+  border: 2px solid;
+  border-image: linear-gradient(180deg, var(--tip-border-a), var(--tip-border-b)) 1;
+  box-shadow: 0 0 0 2px #100010;
+}
+.tooltip .tt-name {
+  font-family: var(--display);
+  font-weight: 400;
+  font-size: 27px;
+  text-shadow: 2px 2px 0 rgba(0, 0, 0, 0.6);
+}
+.tooltip .tt-lore {
+  color: #aaaaaa;
+}
+.tooltip .tt-rarity {
+  margin-top: 6px;
+  font-family: var(--display);
+  font-weight: 400;
+  font-size: 20px;
+}
+
+/* rarity tile (icon fallback) */
+.tile {
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  font-family: var(--display);
+  font-weight: 400;
+  font-size: 28px;
+  color: #fff;
+  text-shadow: 2px 2px 0 #000;
+  box-shadow: inset 0 0 0 3px rgba(0, 0, 0, 0.35);
+}
+.tile.small {
+  width: 28px;
+  height: 28px;
+  font-size: 19px;
+  flex: none;
+}
+.tile.empty {
+  background: transparent;
+  box-shadow: none;
+  color: #5b5b5b;
+  text-shadow: none;
+}
+
+/* ---------- end screen ---------- */
+.end-title {
+  margin: 0;
+  font-family: var(--display);
+  font-weight: 400;
+  font-size: clamp(42px, 12vw, 58px);
+  line-height: 1.05;
+  color: var(--gold);
+  text-shadow: 3px 3px 0 var(--gold-shadow);
+}
+.reached {
+  margin: 0;
+  font-size: 17px;
+}
+.end-list {
+  list-style: none;
+  margin: 4px 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.end-item {
+  display: grid;
+  gap: 6px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid rgba(255, 255, 255, 0.08);
+}
+.end-q {
+  font-family: var(--display);
+  font-weight: 400;
+  font-size: 24px;
+}
+.end-you {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 16px;
+}
+.end-meta {
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 1.5;
+}
+.end-meta b {
+  font-weight: 500;
+  color: #e4e0ec;
+}
+.end-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.end-actions .mc-btn {
+  flex: 1 1 160px;
+}
+
+/* auto-advance: fills while the dig plays, then the next prompt opens */
+.advance {
+  height: 4px;
+  background: rgba(255, 255, 255, 0.1);
+}
+.advance span {
+  display: block;
+  height: 100%;
+  background: var(--muted);
+  transform-origin: left center;
+  animation: advance linear both;
+}
+@keyframes advance {
+  from {
+    transform: scaleX(0);
+  }
+}
+
+/* ---------- end screen chart ---------- */
+.chart {
+  margin: 4px 0 6px;
+  padding: 12px 12px 8px;
+  background: rgba(0, 0, 0, 0.3);
+  border: 2px solid rgba(255, 255, 255, 0.06);
+}
+.chart-head {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.chart-big {
+  font-family: var(--display);
+  font-size: 26px;
+  line-height: 1.1;
+}
+.chart-sample {
+  font-size: 12px;
+  color: var(--muted);
+}
+.chart-readout {
+  margin-top: 8px;
+  font-size: 13px;
+  color: #e4e0ec;
+  min-height: 1.4em;
+}
+.chart-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-top: 4px;
+  overflow: visible;
+}
+.chart-svg g {
+  cursor: default;
+  outline: none;
+}
+.chart-svg g:focus-visible rect {
+  stroke: var(--gold);
+  stroke-width: 2;
+}
+.chart-tick {
+  font-size: 9px;
+  fill: var(--muted);
+  font-family: var(--body);
+}
+.chart-you {
+  font-size: 10px;
+  fill: #fff;
+  font-family: var(--body);
+  font-weight: 500;
+}
+.chart-table {
+  margin-top: 6px;
+  font-size: 13px;
+  color: var(--muted);
+}
+.chart-table summary {
+  cursor: pointer;
+}
+.chart-table table {
+  width: 100%;
+  margin-top: 6px;
+  border-collapse: collapse;
+}
+.chart-table th,
+.chart-table td {
+  text-align: left;
+  padding: 2px 4px;
+  font-weight: 500;
+}
+.chart-table tr.you td {
+  color: #fff;
+}

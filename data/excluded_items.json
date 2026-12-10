@@ -1,0 +1,422 @@
+[
+ {
+  "id": "AATROX_PHONE_NUMBER",
+  "name": "Maddox's Phone Number",
+  "reason": "Historical content"
+ },
+ {
+  "id": "ALPHA_PICK",
+  "name": "Pioneer Pickaxe",
+  "reason": "Legacy items"
+ },
+ {
+  "id": "AUGER_ROD",
+  "name": "Auger Rod",
+  "reason": "Legacy items"
+ },
+ {
+  "id": "BAG_OF_CASH",
+  "name": "Bag of Cash",
+  "reason": "Legacy items"
+ },
+ {
+  "id": "BEDROCK",
+  "name": "Bedrock",
+  "reason": "Legacy items"
+ },
+ {
+  "id": "BLAZETEKK_HAM",
+  "name": "Blazetekk™ Ham",
+  "reason": "Legacy items"
+ },
+ {
+  "id": "BLAZE_HAT",
+  "name": "Blaze Hat",
+  "reason": "Legacy items"
+ },
+ {
+  "id": "BOTTLE_OF_JYRRE",
+  "name": "Lost Bottle of Jyrre",
+  "reason": "Legacy items"
+ },
+ {
+  "id": "CAMPAIGN_POSTER",
+  "name": "Campaign Poster",
+  "reason": "Legacy items"
+ },
+ {
+  "id": "CHUM_ROD",
+  "name": "Chum Rod",
+  "reason": "Legacy items"
+ },
+ {
+  "id": "CRYPT_WITHERLORD_SWORD",
+  "name": "Crypt Witherlord Sword",
+  "reason": "Historical content"
+ },
+ {
+  "id": "DANTE_TALISMAN",
+  "name": "Dante's Talisman",
+  "reason": "Legacy items"
+ },
+ {
+  "id": "DIFFICULT_ITEM",
+  "name": "An Extremely Difficult Item For You To Find",
+  "reason": "Legacy items"
+ },
+ {
+  "id": "DYE_AURORA",
+  "name": "Aurora Dye",
+  "reason": "Legacy items"
+ },
+ {
+  "id": "DYE_BLACK_OPAL",
+  "name": "Black Opal Dye",
+  "reason": "Legacy items"
+ },
+ {
+  "id": "DYE_FROG",
+  "name": "Frog Dye",
+  "reason": "Legacy items"
+ },
+ {
+  "id": "DYE_JERRY",
+  "name": "Jerry Dye",
+  "reason": "Legacy items"
+ },
+ {
+  "id": "DYE_LAVA",
+  "name": "Lava Dye",
+  "reason": "Legacy items"
+ },
+ {
+  "id": "DYE_LUCKY",
+  "name": "Lucky Dye",
+  "reason": "Legacy items"
+ },
+ {
+  "id": "DYE_OCEAN",
+  "name": "Ocean Dye",
+  "reason": "Legacy items"
+ },
+ {
+  "id": "DYE_PASTEL_SKY",
+  "name": "Pastel Sky Dye",
+  "reason": "Legacy items"
+ },
+ {
+  "id": "DYE_PORTAL",
+  "name": "Portal Dye",
+  "reason": "Legacy items"
+ },
+ {
+  "id": "DYE_ROSE",
+  "name": "Rose Dye",
+  "reason": "Legacy items"
+ },
+ {
+  "id": "DYE_SUNFLOWER",
+  "name": "Sunflower Dye",
+  "reason": "Legacy items"
+ },
+ {
+  "id": "DYE_WARDEN",
+  "name": "Warden Dye",
+  "reason": "Legacy items"
+ },
+ {
+  "id": "EDITOR_PENCIL",
+  "name": "Editor's Pencil",
+  "reason": "Legacy items"
+ },
+ {
+  "id": "EMBER_FRAGMENT",
+  "name": "Ember Fragment",
+  "reason": "Legacy items"
+ },
+ {
+  "id": "EMBER_ROD",
+  "name": "Ember Rod",
+  "reason": "Legacy items"
+ },
+ {
+  "id": "ENCHANTED_BOOKSHELF",
+  "name": "Enchanted Bookshelf",
+  "reason": "Legacy items"
+ },
+ {
+  "id": "ENCHANTED_CARROT_STICK",
+  "name": "Enchanted Carrot on a Stick",
+  "reason": "Legacy items"
+ },
+ {
+  "id": "ENCHANTED_CLOCK",
+  "name": "Enchanted Clock",
+  "reason": "Admin Only"
+ },
+ {
+  "id": "ENCHANTED_HAY_BALE",
+  "name": "Enchanted Hay Bale",
+  "reason": "Legacy items"
+ },
+ {
+  "id": "ENRAGER",
+  "name": "Enrager",
+  "reason": "Legacy items"
+ },
+ {
+  "id": "FARMER_ROD",
+  "name": "Farmer's Rod",
+  "reason": "Legacy items"
+ },
+ {
+  "id": "FRENCH_BREAD",
+  "name": "French Bread",
+  "reason": "Legacy items"
+ },
+ {
+  "id": "FROSTY_SNOW_BALL",
+  "name": "Frosty Snowball",
+  "reason": "Legacy items"
+ },
+ {
+  "id": "FUDGE_MINT_CORE",
+  "name": "Fudge Mint Core",
+  "reason": "Legacy items"
+ },
+ {
+  "id": "GENERALS_HOPE_OF_THE_RESISTANCE",
+  "name": "Staff of the Rising Sun",
+  "reason": "Legacy items"
+ },
+ {
+  "id": "GHAST_HEAD",
+  "name": "Ghast Head",
+  "reason": "Legacy items"
+ },
+ {
+  "id": "GOD_POTION",
+  "name": "God Potion",
+  "reason": "Legacy items"
+ },
+ {
+  "id": "GOLDEN_COLLAR",
+  "name": "Golden Collar",
+  "reason": "Legacy items"
+ },
+ {
+  "id": "GOLDEN_DANTE_STATUE",
+  "name": "Golden Dante Statue",
+  "reason": "Historical content"
+ },
+ {
+  "id": "HAPPY_MASK",
+  "name": "Happy Mask",
+  "reason": "Legacy items"
+ },
+ {
+  "id": "HOPE_OF_THE_RESISTANCE",
+  "name": "Staff of the Rising Sun",
+  "reason": "Legacy items"
+ },
+ {
+  "id": "ICE_ROD",
+  "name": "Ice Rod",
+  "reason": "Legacy items"
+ },
+ {
+  "id": "JACOBS_PARTICIPATION_MEDAL",
+  "name": "Jacob's Participation Medal",
+  "reason": "Legacy items"
+ },
+ {
+  "id": "JERRY_HELMET",
+  "name": "Jerry Helmet",
+  "reason": "Legacy items"
+ },
+ {
+  "id": "KUUDRA_WASHING_MACHINE",
+  "name": "Kuudra Washing Machine",
+  "reason": "Historical content"
+ },
+ {
+  "id": "LOCKED_BALLOT_BOX",
+  "name": "Locked Ballot Box",
+  "reason": "Legacy items"
+ },
+ {
+  "id": "MAGMA_BOW",
+  "name": "Magma Bow",
+  "reason": "Legacy items"
+ },
+ {
+  "id": "MAGMA_CUBE_HEAD",
+  "name": "Magma Cube Head",
+  "reason": "Legacy items"
+ },
+ {
+  "id": "MOLDY_MUFFIN",
+  "name": "Moldy Muffin",
+  "reason": "Legacy items"
+ },
+ {
+  "id": "NOISY_PEARL",
+  "name": "Noisy Pearl",
+  "reason": "Legacy items"
+ },
+ {
+  "id": "NOVICE_SKULL",
+  "name": "Novice Skull",
+  "reason": "Legacy items"
+ },
+ {
+  "id": "PAINTERS_PALETTE",
+  "name": "Painter's Palette",
+  "reason": "Legacy items"
+ },
+ {
+  "id": "PERSONAL_COMPACTOR_4000",
+  "name": "Personal Compactor 4000",
+  "reason": "Legacy items"
+ },
+ {
+  "id": "PERSONAL_COMPACTOR_5000",
+  "name": "Personal Compactor 5000",
+  "reason": "Legacy items"
+ },
+ {
+  "id": "PERSONAL_COMPACTOR_6000",
+  "name": "Personal Compactor 6000",
+  "reason": "Legacy items"
+ },
+ {
+  "id": "PERSONAL_COMPACTOR_7000",
+  "name": "Personal Compactor 7000",
+  "reason": "Legacy items"
+ },
+ {
+  "id": "PHANTOM_ROD",
+  "name": "Phantom Rod",
+  "reason": "Legacy items"
+ },
+ {
+  "id": "PIG_MASK",
+  "name": "Pig Mask",
+  "reason": "Legacy items"
+ },
+ {
+  "id": "POTATO_BASKET",
+  "name": "Basket of Hope from the Great Potato War",
+  "reason": "Legacy items"
+ },
+ {
+  "id": "POTATO_CROWN",
+  "name": "Potato Crown",
+  "reason": "Legacy items"
+ },
+ {
+  "id": "PRISMARINE_ROD",
+  "name": "Prismarine Rod",
+  "reason": "Legacy items"
+ },
+ {
+  "id": "RAGNA_ROCK",
+  "name": "Ragna Rock",
+  "reason": "Legacy items"
+ },
+ {
+  "id": "RED_BELT",
+  "name": "Red Belt",
+  "reason": "Legacy items"
+ },
+ {
+  "id": "REFORGE_ANVIL",
+  "name": "Reforge Anvil",
+  "reason": "Legacy items"
+ },
+ {
+  "id": "RUSTY_SPOON",
+  "name": "Rusty Spoon",
+  "reason": "Legacy items"
+ },
+ {
+  "id": "SILEX",
+  "name": "Sharp Rock",
+  "reason": "Legacy items"
+ },
+ {
+  "id": "SNOW_UNION",
+  "name": "Snow Union I",
+  "reason": "Legacy items"
+ },
+ {
+  "id": "SPEEDSTER_ROD",
+  "name": "Speedster Rod",
+  "reason": "Legacy items"
+ },
+ {
+  "id": "SPONGE_ROD",
+  "name": "Sponge Rod",
+  "reason": "Legacy items"
+ },
+ {
+  "id": "STINGER_BOW",
+  "name": "Stinger Bow",
+  "reason": "Historical content"
+ },
+ {
+  "id": "SUSPICIOUS_RED_GIFT",
+  "name": "Suspicious Red Gift",
+  "reason": "Legacy items"
+ },
+ {
+  "id": "TALISMAN_ENRICHMENT_SWAPPER",
+  "name": "Accessory Enrichment Swapper",
+  "reason": "Legacy items"
+ },
+ {
+  "id": "THEORETICAL_HOE",
+  "name": "Mathematical Hoe Blueprint",
+  "reason": "Legacy items"
+ },
+ {
+  "id": "THE_SHREDDER",
+  "name": "Shredder",
+  "reason": "Legacy items"
+ },
+ {
+  "id": "TIGHTLY_TIED_HAY_BALE",
+  "name": "Tightly-Tied Hay Bale",
+  "reason": "Legacy items"
+ },
+ {
+  "id": "VITAMIN_LIFE",
+  "name": "Vitamin Life",
+  "reason": "Legacy items"
+ },
+ {
+  "id": "WARDEN_ART",
+  "name": "Warden Art",
+  "reason": "Legacy items"
+ },
+ {
+  "id": "WIKI_JOURNAL",
+  "name": "Wiki Journal",
+  "reason": "Admin Only"
+ },
+ {
+  "id": "WINTER_ROD",
+  "name": "Winter Rod",
+  "reason": "Legacy items"
+ },
+ {
+  "id": "WIZARD_PORTAL_MEMENTO",
+  "name": "Piece of Wizard Portal",
+  "reason": "Legacy items"
+ },
+ {
+  "id": "YETI_ROD",
+  "name": "Yeti Rod",
+  "reason": "Legacy items"
+ }
+]

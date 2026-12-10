@@ -1,0 +1,7461 @@
+[
+ {
+  "id": "ABICASE_BLUE_AQUA",
+  "name": "Lighter Blue™ Abicase",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8,
+   "Fishing Wisdom": 1.5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Lighter_Blue%E2%84%A2_Abicase",
+  "excluded": null,
+  "upgraded_from": "ABICASE_BLUE_RED",
+  "family_base": "ABICASE_BLUE_RED"
+ },
+ {
+  "id": "ABICASE_BLUE_BLUE",
+  "name": "Actually Blue™ Abicase",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8,
+   "Mining Wisdom": 1.5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Actually_Blue%E2%84%A2_Abicase",
+  "excluded": null,
+  "upgraded_from": "ABICASE_BLUE_RED",
+  "family_base": "ABICASE_BLUE_RED"
+ },
+ {
+  "id": "ABICASE_BLUE_GREEN",
+  "name": "Blue™ but Green Abicase",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8,
+   "Foraging Wisdom": 1.5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Blue%E2%84%A2_but_Green_Abicase",
+  "excluded": null,
+  "upgraded_from": "ABICASE_BLUE_RED",
+  "family_base": "ABICASE_BLUE_RED"
+ },
+ {
+  "id": "ABICASE_BLUE_RED",
+  "name": "Blue™ but Red Abicase",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8,
+   "Combat Wisdom": 1.5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Blue%E2%84%A2_but_Red_Abicase",
+  "excluded": null,
+  "family_base": "ABICASE_BLUE_RED"
+ },
+ {
+  "id": "ABICASE_BLUE_YELLOW",
+  "name": "Blue™ but Yellow Abicase",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8,
+   "Farming Wisdom": 1.5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Blue%E2%84%A2_but_Yellow_Abicase",
+  "excluded": null,
+  "upgraded_from": "ABICASE_BLUE_RED",
+  "family_base": "ABICASE_BLUE_RED"
+ },
+ {
+  "id": "ABICASE_REZAR",
+  "name": "Rezar® Abicase",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Rezar%C2%AE_Abicase",
+  "excluded": null,
+  "family_base": "ABICASE_BLUE_RED"
+ },
+ {
+  "id": "ABICASE_SUMSUNG_1",
+  "name": "Sumsung© G3 Abicase",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Sumsung%C2%A9_G3_Abicase",
+  "excluded": null,
+  "family_base": "ABICASE_BLUE_RED"
+ },
+ {
+  "id": "ABICASE_SUMSUNG_2",
+  "name": "Sumsung© GG Abicase",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Sumsung%C2%A9_GG_Abicase",
+  "excluded": null,
+  "upgraded_from": "ABICASE_SUMSUNG_1",
+  "family_base": "ABICASE_BLUE_RED"
+ },
+ {
+  "id": "ACCRETION_ARTIFACT",
+  "name": "Accretion Artifact",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Accretion_Artifact",
+  "excluded": null,
+  "family_base": "ACCRETION_TALISMAN"
+ },
+ {
+  "id": "ACCRETION_RING",
+  "name": "Accretion Ring",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Accretion_Ring",
+  "excluded": null,
+  "upgraded_from": "ACCRETION_ARTIFACT",
+  "family_base": "ACCRETION_TALISMAN"
+ },
+ {
+  "id": "ACCRETION_TALISMAN",
+  "name": "Accretion Talisman",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 3
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Accretion_Talisman",
+  "excluded": null,
+  "upgraded_from": "ACCRETION_ARTIFACT",
+  "family_base": "ACCRETION_TALISMAN"
+ },
+ {
+  "id": "AGARIMOO_ARTIFACT",
+  "name": "Agarimoo Artifact",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8,
+   "Fishing Speed": 3,
+   "Farming Wisdom": 1,
+   "Fishing Wisdom": 1
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Agarimoo_Artifact",
+  "excluded": null,
+  "family_base": "AGARIMOO_TALISMAN"
+ },
+ {
+  "id": "AGARIMOO_RING",
+  "name": "Agarimoo Ring",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5,
+   "Fishing Speed": 2,
+   "Fishing Wisdom": 1
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Agarimoo_Ring",
+  "excluded": null,
+  "upgraded_from": "AGARIMOO_ARTIFACT",
+  "family_base": "AGARIMOO_TALISMAN"
+ },
+ {
+  "id": "AGARIMOO_TALISMAN",
+  "name": "Agarimoo Talisman",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 3,
+   "Fishing Speed": 1
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Agarimoo_Talisman",
+  "excluded": null,
+  "upgraded_from": "AGARIMOO_ARTIFACT",
+  "family_base": "AGARIMOO_TALISMAN"
+ },
+ {
+  "id": "ANGUISH_ARTIFACT",
+  "name": "Anguish Artifact",
+  "rarity": "LEGENDARY",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 16,
+   "True Defense": 1.5,
+   "Magic Find": 1.5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Anguish_Artifact",
+  "excluded": null,
+  "family_base": "ANGUISH_TALISMAN"
+ },
+ {
+  "id": "ANGUISH_RING",
+  "name": "Anguish Ring",
+  "rarity": "EPIC",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 12,
+   "True Defense": 1,
+   "Magic Find": 1
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Anguish_Ring",
+  "excluded": null,
+  "upgraded_from": "ANGUISH_ARTIFACT",
+  "family_base": "ANGUISH_TALISMAN"
+ },
+ {
+  "id": "ANGUISH_TALISMAN",
+  "name": "Anguish Talisman",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8,
+   "True Defense": 0.5,
+   "Magic Find": 0.5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Anguish_Talisman",
+  "excluded": null,
+  "upgraded_from": "ANGUISH_ARTIFACT",
+  "family_base": "ANGUISH_TALISMAN"
+ },
+ {
+  "id": "ANITA_ARTIFACT",
+  "name": "Anita's Artifact",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Anita%27s_Artifact",
+  "excluded": null,
+  "family_base": "ANITA_TALISMAN"
+ },
+ {
+  "id": "ANITA_RING",
+  "name": "Anita's Ring",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Anita%27s_Ring",
+  "excluded": null,
+  "upgraded_from": "ANITA_ARTIFACT",
+  "family_base": "ANITA_TALISMAN"
+ },
+ {
+  "id": "ANITA_TALISMAN",
+  "name": "Anita's Talisman",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 3
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Anita%27s_Talisman",
+  "excluded": null,
+  "upgraded_from": "ANITA_ARTIFACT",
+  "family_base": "ANITA_TALISMAN"
+ },
+ {
+  "id": "APPLICANT_STATEMENT",
+  "name": "Applicant's Statement",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 3,
+   "Trophy Chance": 1
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Novice Frog Collector."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Applicant%27s_Statement",
+  "excluded": null,
+  "upgraded_from": "PHD_GRIMOIRE",
+  "family_base": "APPLICANT_STATEMENT"
+ },
+ {
+  "id": "ARCHAEOLOGIST_COMPASS",
+  "name": "Archaeologist's Compass",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 3,
+   "Relics Found": 28
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Relic Magnet",
+    "trigger": "RIGHT CLICK",
+    "description": "Points towards the nearest Relic while on the Spider's Den."
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Archaeologist%27s_Compass",
+  "excluded": null,
+  "family_base": null
+ },
+ {
+  "id": "ARTIFACT_OF_COINS",
+  "name": "Artifact of Coins",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Artifact_of_Coins",
+  "excluded": null,
+  "upgraded_from": "RELIC_OF_COINS",
+  "family_base": "COIN_TALISMAN"
+ },
+ {
+  "id": "ARTIFACT_OF_CONTROL",
+  "name": "Artifact of Control",
+  "rarity": "LEGENDARY",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 16
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Artifact_of_Control",
+  "excluded": null,
+  "family_base": null
+ },
+ {
+  "id": "ARTIFACT_POTION_AFFINITY",
+  "name": "Potion Affinity Artifact",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Potion_Affinity_Artifact",
+  "excluded": null,
+  "family_base": "POTION_AFFINITY_TALISMAN"
+ },
+ {
+  "id": "ATMOSPHERIC_FILTER",
+  "name": "Atmospheric Filter",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Atmospheric_Filter",
+  "excluded": null,
+  "family_base": null
+ },
+ {
+  "id": "AUTO_RECOMBOBULATOR",
+  "name": "Auto Recombobulator 3000",
+  "rarity": "LEGENDARY",
+  "type": "DUNGEON ACCESSORY",
+  "category": "accessory",
+  "dungeon": true,
+  "stats": {
+   "Accessory Power": 16
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Auto_Recombobulator",
+  "excluded": null,
+  "family_base": null
+ },
+ {
+  "id": "BAIT_RING",
+  "name": "Bait Ring",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Bait_Ring",
+  "excluded": null,
+  "upgraded_from": "SPIKED_ATROCITY",
+  "family_base": "BAIT_RING"
+ },
+ {
+  "id": "BAT_ARTIFACT",
+  "name": "Bat Artifact",
+  "rarity": "LEGENDARY",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 16,
+   "Health": 5,
+   "Intelligence": 3,
+   "Speed": 3
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Bat_Artifact",
+  "excluded": null,
+  "family_base": "BAT_TALISMAN"
+ },
+ {
+  "id": "BAT_PERSON_ARTIFACT",
+  "name": "Bat Person Artifact",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Bat_Person_Artifact",
+  "excluded": null,
+  "family_base": "BAT_PERSON_TALISMAN"
+ },
+ {
+  "id": "BAT_PERSON_RING",
+  "name": "Bat Person Ring",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Bat_Person_Ring",
+  "excluded": null,
+  "upgraded_from": "BAT_PERSON_ARTIFACT",
+  "family_base": "BAT_PERSON_TALISMAN"
+ },
+ {
+  "id": "BAT_PERSON_TALISMAN",
+  "name": "Bat Person Talisman",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 3
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Bat_Person_Talisman",
+  "excluded": null,
+  "upgraded_from": "BAT_PERSON_ARTIFACT",
+  "family_base": "BAT_PERSON_TALISMAN"
+ },
+ {
+  "id": "BAT_RING",
+  "name": "Bat Ring",
+  "rarity": "EPIC",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 12,
+   "Health": 3,
+   "Intelligence": 2,
+   "Speed": 2
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Bat_Ring",
+  "excluded": null,
+  "upgraded_from": "BAT_ARTIFACT",
+  "family_base": "BAT_TALISMAN"
+ },
+ {
+  "id": "BAT_TALISMAN",
+  "name": "Bat Talisman",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8,
+   "Health": 1,
+   "Intelligence": 1,
+   "Speed": 1
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Bat_Talisman",
+  "excluded": null,
+  "upgraded_from": "BAT_ARTIFACT",
+  "family_base": "BAT_TALISMAN"
+ },
+ {
+  "id": "BEASTMASTER_CREST_COMMON",
+  "name": "Beastmaster Crest",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 3,
+   "Your Kills": 0
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Beastmaster_Crest",
+  "excluded": null,
+  "upgraded_from": "BEASTMASTER_CREST_LEGENDARY",
+  "family_base": "BEASTMASTER_CREST_COMMON"
+ },
+ {
+  "id": "BEASTMASTER_CREST_EPIC",
+  "name": "Venerable Beastmaster Crest",
+  "rarity": "EPIC",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 12,
+   "Health": 0.2,
+   "Intelligence": 0.2,
+   "Your Kills": 0
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Venerable_Beastmaster_Crest",
+  "excluded": null,
+  "upgraded_from": "BEASTMASTER_CREST_LEGENDARY",
+  "family_base": "BEASTMASTER_CREST_COMMON"
+ },
+ {
+  "id": "BEASTMASTER_CREST_LEGENDARY",
+  "name": "Exalted Beastmaster Crest",
+  "rarity": "LEGENDARY",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 16,
+   "Health": 0.3,
+   "Intelligence": 0.3,
+   "Your Kills": 0
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Exalted_Beastmaster_Crest",
+  "excluded": null,
+  "family_base": "BEASTMASTER_CREST_COMMON"
+ },
+ {
+  "id": "BEASTMASTER_CREST_RARE",
+  "name": "Stalwart Beastmaster Crest",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8,
+   "Intelligence": 0.2,
+   "Your Kills": 0
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Stalwart_Beastmaster_Crest",
+  "excluded": null,
+  "upgraded_from": "BEASTMASTER_CREST_LEGENDARY",
+  "family_base": "BEASTMASTER_CREST_COMMON"
+ },
+ {
+  "id": "BEASTMASTER_CREST_UNCOMMON",
+  "name": "Blessed Beastmaster Crest",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5,
+   "Intelligence": 0.1,
+   "Your Kills": 0
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Blessed_Beastmaster_Crest",
+  "excluded": null,
+  "upgraded_from": "BEASTMASTER_CREST_LEGENDARY",
+  "family_base": "BEASTMASTER_CREST_COMMON"
+ },
+ {
+  "id": "BEASTSLAYERS_CODEX",
+  "name": "Beastslayer's Codex",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 3,
+   "Strength": 1
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Beastslayer%27s_Codex",
+  "excluded": null,
+  "family_base": null
+ },
+ {
+  "id": "BIG_BRAIN_TALISMAN",
+  "name": "Big Brain Talisman",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Intelligence": 1
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Big_Brain_Talisman",
+  "excluded": null,
+  "family_base": null
+ },
+ {
+  "id": "BINGO_ARTIFACT",
+  "name": "Bingo Artifact",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Bingo_Artifact",
+  "excluded": null,
+  "upgraded_from": "BINGO_RELIC",
+  "family_base": "BINGO_TALISMAN"
+ },
+ {
+  "id": "BINGO_COMBAT_TALISMAN",
+  "name": "Bingo Combat Talisman",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Combat Wisdom": 50
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Bingo_Combat_Talisman",
+  "excluded": null,
+  "family_base": null
+ },
+ {
+  "id": "BINGO_RELIC",
+  "name": "Bingo Relic",
+  "rarity": "EPIC",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 12
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Bingo_Relic",
+  "excluded": null,
+  "family_base": "BINGO_TALISMAN"
+ },
+ {
+  "id": "BINGO_RIFT_TALISMAN",
+  "name": "Bingo Rift Talisman",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {},
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Bingo_Rift_Talisman",
+  "excluded": null,
+  "family_base": null
+ },
+ {
+  "id": "BINGO_RING",
+  "name": "Bingo Ring",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Bingo_Ring",
+  "excluded": null,
+  "upgraded_from": "BINGO_RELIC",
+  "family_base": "BINGO_TALISMAN"
+ },
+ {
+  "id": "BINGO_TALISMAN",
+  "name": "Bingo Talisman",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 3
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Bingo_Talisman",
+  "excluded": null,
+  "upgraded_from": "BINGO_RELIC",
+  "family_base": "BINGO_TALISMAN"
+ },
+ {
+  "id": "BIOANALYSIS_ARTIFACT",
+  "name": "Bioanalysis Artifact",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Bioanalysis_Artifact",
+  "excluded": null,
+  "family_base": "BIOANALYSIS_TALISMAN"
+ },
+ {
+  "id": "BIOANALYSIS_RING",
+  "name": "Bioanalysis Ring",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Bioanalysis_Ring",
+  "excluded": null,
+  "upgraded_from": "BIOANALYSIS_ARTIFACT",
+  "family_base": "BIOANALYSIS_TALISMAN"
+ },
+ {
+  "id": "BIOANALYSIS_TALISMAN",
+  "name": "Bioanalysis Talisman",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 3
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Bioanalysis_Talisman",
+  "excluded": null,
+  "upgraded_from": "BIOANALYSIS_ARTIFACT",
+  "family_base": "BIOANALYSIS_TALISMAN"
+ },
+ {
+  "id": "BITS_TALISMAN",
+  "name": "Bits Talisman",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Bits_Talisman",
+  "excluded": null,
+  "family_base": null
+ },
+ {
+  "id": "BLAZE_TALISMAN",
+  "name": "Blaze Talisman",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8,
+   "True Defense": 3
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Blaze_Talisman",
+  "excluded": null,
+  "family_base": null
+ },
+ {
+  "id": "BLOOD_DONOR_ARTIFACT",
+  "name": "Blood Donor Artifact",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8,
+   "Health Regen": 3
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Blood_Donor_Artifact",
+  "excluded": null,
+  "family_base": "BLOOD_DONOR_TALISMAN"
+ },
+ {
+  "id": "BLOOD_DONOR_RING",
+  "name": "Blood Donor Ring",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5,
+   "Health Regen": 2
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Blood_Donor_Ring",
+  "excluded": null,
+  "upgraded_from": "BLOOD_DONOR_ARTIFACT",
+  "family_base": "BLOOD_DONOR_TALISMAN"
+ },
+ {
+  "id": "BLOOD_DONOR_TALISMAN",
+  "name": "Blood Donor Talisman",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 3,
+   "Health Regen": 1
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Blood_Donor_Talisman",
+  "excluded": null,
+  "upgraded_from": "BLOOD_DONOR_ARTIFACT",
+  "family_base": "BLOOD_DONOR_TALISMAN"
+ },
+ {
+  "id": "BLOOD_GOD_CREST",
+  "name": "Blood God Crest",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 3
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Blood_God_Crest",
+  "excluded": null,
+  "upgraded_from": "BLOOD_GOD_SIGIL",
+  "family_base": "BLOOD_GOD_CREST"
+ },
+ {
+  "id": "BLOOD_GOD_SIGIL",
+  "name": "Blood God Sigil",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Blood_God_Sigil",
+  "excluded": null,
+  "family_base": "BLOOD_GOD_CREST"
+ },
+ {
+  "id": "BLUERTOOTH_RING",
+  "name": "Bluertooth Ring",
+  "rarity": "EPIC",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 12,
+   "Intelligence": -2,
+   "Speed": -3
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Bluertooth_Ring",
+  "excluded": null,
+  "family_base": "BLUETOOTH_RING"
+ },
+ {
+  "id": "BLUETOOTH_RING",
+  "name": "Bluetooth Ring",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8,
+   "Intelligence": -1,
+   "Speed": -2
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Bluetooth_Ring",
+  "excluded": null,
+  "upgraded_from": "BLUERTOOTH_RING",
+  "family_base": "BLUETOOTH_RING"
+ },
+ {
+  "id": "BLUE_GIFT_TALISMAN",
+  "name": "Blue Gift Talisman",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Blue_Gift_Talisman",
+  "excluded": null,
+  "upgraded_from": "GOLD_GIFT_TALISMAN",
+  "family_base": "WHITE_GIFT_TALISMAN"
+ },
+ {
+  "id": "BOOK_OF_PROGRESSION",
+  "name": "Book of Progression",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 3
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Book_of_Progression",
+  "excluded": null,
+  "family_base": null
+ },
+ {
+  "id": "BROKEN_PIGGY_BANK",
+  "name": "Broken Piggy Bank",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Broken_Piggy_Bank",
+  "excluded": null,
+  "upgraded_from": "PIGGY_BANK",
+  "family_base": "BROKEN_PIGGY_BANK"
+ },
+ {
+  "id": "BUCKET_OF_DYE",
+  "name": "Bucket of Dye",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Bucket_of_Dye",
+  "excluded": null,
+  "family_base": null
+ },
+ {
+  "id": "BURNING_KUUDRA_CORE",
+  "name": "Burning Kuudra Core",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8,
+   "Hunting Fortune": 1
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Burning_Kuudra_Core",
+  "excluded": null,
+  "upgraded_from": "INFERNAL_KUUDRA_CORE",
+  "family_base": "BURNING_KUUDRA_CORE"
+ },
+ {
+  "id": "BURSTSTOPPER_ARTIFACT",
+  "name": "Burststopper Artifact",
+  "rarity": "EPIC",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 12,
+   "True Defense": 3,
+   "Strength": 2
+  },
+  "abilities": [],
+  "requirements": [
+   "☠ Requires Blaze Slayer 7."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Burststopper_Artifact",
+  "excluded": null,
+  "family_base": "BURSTSTOPPER_TALISMAN"
+ },
+ {
+  "id": "BURSTSTOPPER_TALISMAN",
+  "name": "Burststopper Talisman",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8,
+   "True Defense": 2,
+   "Strength": 1
+  },
+  "abilities": [],
+  "requirements": [
+   "☠ Requires Blaze Slayer 3."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Burststopper_Talisman",
+  "excluded": null,
+  "upgraded_from": "BURSTSTOPPER_ARTIFACT",
+  "family_base": "BURSTSTOPPER_TALISMAN"
+ },
+ {
+  "id": "CAMPFIRE_TALISMAN_1",
+  "name": "Campfire Initiate Badge I",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 3
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Campfire_Initiate_Badge",
+  "excluded": null,
+  "family_base": "CAMPFIRE_TALISMAN_1"
+ },
+ {
+  "id": "CAMPFIRE_TALISMAN_10",
+  "name": "Campfire Cultist Badge III",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Campfire_Cultist_Badge",
+  "excluded": null,
+  "upgraded_from": "CAMPFIRE_TALISMAN_1",
+  "family_base": "CAMPFIRE_TALISMAN_1"
+ },
+ {
+  "id": "CAMPFIRE_TALISMAN_11",
+  "name": "Campfire Cultist Badge IV",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Campfire_Cultist_Badge",
+  "excluded": null,
+  "upgraded_from": "CAMPFIRE_TALISMAN_1",
+  "family_base": "CAMPFIRE_TALISMAN_1"
+ },
+ {
+  "id": "CAMPFIRE_TALISMAN_12",
+  "name": "Campfire Cultist Badge V",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Campfire_Cultist_Badge",
+  "excluded": null,
+  "upgraded_from": "CAMPFIRE_TALISMAN_1",
+  "family_base": "CAMPFIRE_TALISMAN_1"
+ },
+ {
+  "id": "CAMPFIRE_TALISMAN_13",
+  "name": "Campfire Scion Badge I",
+  "rarity": "EPIC",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 12
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Campfire_Scion_Badge",
+  "excluded": null,
+  "upgraded_from": "CAMPFIRE_TALISMAN_1",
+  "family_base": "CAMPFIRE_TALISMAN_1"
+ },
+ {
+  "id": "CAMPFIRE_TALISMAN_14",
+  "name": "Campfire Scion Badge II",
+  "rarity": "EPIC",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 12
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Campfire_Scion_Badge",
+  "excluded": null,
+  "upgraded_from": "CAMPFIRE_TALISMAN_1",
+  "family_base": "CAMPFIRE_TALISMAN_1"
+ },
+ {
+  "id": "CAMPFIRE_TALISMAN_15",
+  "name": "Campfire Scion Badge III",
+  "rarity": "EPIC",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 12
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Campfire_Scion_Badge",
+  "excluded": null,
+  "upgraded_from": "CAMPFIRE_TALISMAN_1",
+  "family_base": "CAMPFIRE_TALISMAN_1"
+ },
+ {
+  "id": "CAMPFIRE_TALISMAN_16",
+  "name": "Campfire Scion Badge IV",
+  "rarity": "EPIC",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 12
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Campfire_Scion_Badge",
+  "excluded": null,
+  "upgraded_from": "CAMPFIRE_TALISMAN_1",
+  "family_base": "CAMPFIRE_TALISMAN_1"
+ },
+ {
+  "id": "CAMPFIRE_TALISMAN_17",
+  "name": "Campfire Scion Badge V",
+  "rarity": "EPIC",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 12
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Campfire_Scion_Badge",
+  "excluded": null,
+  "upgraded_from": "CAMPFIRE_TALISMAN_1",
+  "family_base": "CAMPFIRE_TALISMAN_1"
+ },
+ {
+  "id": "CAMPFIRE_TALISMAN_18",
+  "name": "Campfire Scion Badge VI",
+  "rarity": "EPIC",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 12
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Campfire_Scion_Badge",
+  "excluded": null,
+  "upgraded_from": "CAMPFIRE_TALISMAN_1",
+  "family_base": "CAMPFIRE_TALISMAN_1"
+ },
+ {
+  "id": "CAMPFIRE_TALISMAN_19",
+  "name": "Campfire Scion Badge VII",
+  "rarity": "EPIC",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 12
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Campfire_Scion_Badge",
+  "excluded": null,
+  "upgraded_from": "CAMPFIRE_TALISMAN_1",
+  "family_base": "CAMPFIRE_TALISMAN_1"
+ },
+ {
+  "id": "CAMPFIRE_TALISMAN_2",
+  "name": "Campfire Initiate Badge II",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 3
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Campfire_Initiate_Badge",
+  "excluded": null,
+  "upgraded_from": "CAMPFIRE_TALISMAN_1",
+  "family_base": "CAMPFIRE_TALISMAN_1"
+ },
+ {
+  "id": "CAMPFIRE_TALISMAN_20",
+  "name": "Campfire Scion Badge VIII",
+  "rarity": "EPIC",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 12
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Campfire_Scion_Badge",
+  "excluded": null,
+  "upgraded_from": "CAMPFIRE_TALISMAN_1",
+  "family_base": "CAMPFIRE_TALISMAN_1"
+ },
+ {
+  "id": "CAMPFIRE_TALISMAN_21",
+  "name": "Campfire God Badge I",
+  "rarity": "LEGENDARY",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 16,
+   "Health Regen": 1
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Campfire_God_Badge",
+  "excluded": null,
+  "upgraded_from": "CAMPFIRE_TALISMAN_1",
+  "family_base": "CAMPFIRE_TALISMAN_1"
+ },
+ {
+  "id": "CAMPFIRE_TALISMAN_22",
+  "name": "Campfire God Badge II",
+  "rarity": "LEGENDARY",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 16,
+   "Health Regen": 1.5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Campfire_God_Badge",
+  "excluded": null,
+  "upgraded_from": "CAMPFIRE_TALISMAN_1",
+  "family_base": "CAMPFIRE_TALISMAN_1"
+ },
+ {
+  "id": "CAMPFIRE_TALISMAN_23",
+  "name": "Campfire God Badge III",
+  "rarity": "LEGENDARY",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 16,
+   "Health Regen": 2
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Campfire_God_Badge",
+  "excluded": null,
+  "upgraded_from": "CAMPFIRE_TALISMAN_1",
+  "family_base": "CAMPFIRE_TALISMAN_1"
+ },
+ {
+  "id": "CAMPFIRE_TALISMAN_24",
+  "name": "Campfire God Badge IV",
+  "rarity": "LEGENDARY",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 16,
+   "Health Regen": 2.5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Campfire_God_Badge",
+  "excluded": null,
+  "upgraded_from": "CAMPFIRE_TALISMAN_1",
+  "family_base": "CAMPFIRE_TALISMAN_1"
+ },
+ {
+  "id": "CAMPFIRE_TALISMAN_25",
+  "name": "Campfire God Badge V",
+  "rarity": "LEGENDARY",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 16,
+   "Health Regen": 3
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Campfire_God_Badge",
+  "excluded": null,
+  "upgraded_from": "CAMPFIRE_TALISMAN_1",
+  "family_base": "CAMPFIRE_TALISMAN_1"
+ },
+ {
+  "id": "CAMPFIRE_TALISMAN_26",
+  "name": "Campfire God Badge VI",
+  "rarity": "LEGENDARY",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 16,
+   "Health Regen": 3.5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Campfire_God_Badge",
+  "excluded": null,
+  "upgraded_from": "CAMPFIRE_TALISMAN_1",
+  "family_base": "CAMPFIRE_TALISMAN_1"
+ },
+ {
+  "id": "CAMPFIRE_TALISMAN_27",
+  "name": "Campfire God Badge VII",
+  "rarity": "LEGENDARY",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 16,
+   "Health Regen": 4
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Campfire_God_Badge",
+  "excluded": null,
+  "upgraded_from": "CAMPFIRE_TALISMAN_1",
+  "family_base": "CAMPFIRE_TALISMAN_1"
+ },
+ {
+  "id": "CAMPFIRE_TALISMAN_28",
+  "name": "Campfire God Badge VIII",
+  "rarity": "LEGENDARY",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 16,
+   "Health Regen": 4.5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Campfire_God_Badge",
+  "excluded": null,
+  "upgraded_from": "CAMPFIRE_TALISMAN_1",
+  "family_base": "CAMPFIRE_TALISMAN_1"
+ },
+ {
+  "id": "CAMPFIRE_TALISMAN_29",
+  "name": "Campfire God Badge IX",
+  "rarity": "LEGENDARY",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 16,
+   "Health Regen": 5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Campfire_God_Badge",
+  "excluded": null,
+  "upgraded_from": "CAMPFIRE_TALISMAN_1",
+  "family_base": "CAMPFIRE_TALISMAN_1"
+ },
+ {
+  "id": "CAMPFIRE_TALISMAN_3",
+  "name": "Campfire Initiate Badge III",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 3
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Campfire_Initiate_Badge",
+  "excluded": null,
+  "upgraded_from": "CAMPFIRE_TALISMAN_1",
+  "family_base": "CAMPFIRE_TALISMAN_1"
+ },
+ {
+  "id": "CAMPFIRE_TALISMAN_4",
+  "name": "Campfire Adept Badge I",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Campfire_Adept_Badge",
+  "excluded": null,
+  "upgraded_from": "CAMPFIRE_TALISMAN_1",
+  "family_base": "CAMPFIRE_TALISMAN_1"
+ },
+ {
+  "id": "CAMPFIRE_TALISMAN_5",
+  "name": "Campfire Adept Badge II",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Campfire_Adept_Badge",
+  "excluded": null,
+  "upgraded_from": "CAMPFIRE_TALISMAN_1",
+  "family_base": "CAMPFIRE_TALISMAN_1"
+ },
+ {
+  "id": "CAMPFIRE_TALISMAN_6",
+  "name": "Campfire Adept Badge III",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Campfire_Adept_Badge",
+  "excluded": null,
+  "upgraded_from": "CAMPFIRE_TALISMAN_1",
+  "family_base": "CAMPFIRE_TALISMAN_1"
+ },
+ {
+  "id": "CAMPFIRE_TALISMAN_7",
+  "name": "Campfire Adept Badge IV",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Campfire_Adept_Badge",
+  "excluded": null,
+  "upgraded_from": "CAMPFIRE_TALISMAN_1",
+  "family_base": "CAMPFIRE_TALISMAN_1"
+ },
+ {
+  "id": "CAMPFIRE_TALISMAN_8",
+  "name": "Campfire Cultist Badge I",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Campfire_Cultist_Badge",
+  "excluded": null,
+  "upgraded_from": "CAMPFIRE_TALISMAN_1",
+  "family_base": "CAMPFIRE_TALISMAN_1"
+ },
+ {
+  "id": "CAMPFIRE_TALISMAN_9",
+  "name": "Campfire Cultist Badge II",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Campfire_Cultist_Badge",
+  "excluded": null,
+  "upgraded_from": "CAMPFIRE_TALISMAN_1",
+  "family_base": "CAMPFIRE_TALISMAN_1"
+ },
+ {
+  "id": "CANDY_ARTIFACT",
+  "name": "Candy Artifact",
+  "rarity": "EPIC",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 12
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Candy_Artifact",
+  "excluded": null,
+  "upgraded_from": "CANDY_RELIC",
+  "family_base": "CANDY_TALISMAN"
+ },
+ {
+  "id": "CANDY_RELIC",
+  "name": "Candy Relic",
+  "rarity": "LEGENDARY",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 16
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Candy_Relic",
+  "excluded": null,
+  "family_base": "CANDY_TALISMAN"
+ },
+ {
+  "id": "CANDY_RING",
+  "name": "Candy Ring",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Candy_Ring",
+  "excluded": null,
+  "upgraded_from": "CANDY_RELIC",
+  "family_base": "CANDY_TALISMAN"
+ },
+ {
+  "id": "CANDY_TALISMAN",
+  "name": "Candy Talisman",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Candy_Talisman",
+  "excluded": null,
+  "upgraded_from": "CANDY_RELIC",
+  "family_base": "CANDY_TALISMAN"
+ },
+ {
+  "id": "CARNIVAL_MASK_BAG",
+  "name": "Carnival Mask Bag",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 3,
+   "Current Bonus": 6
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Carnival_Mask_Bag",
+  "excluded": null,
+  "family_base": null
+ },
+ {
+  "id": "CATACOMBS_EXPERT_RING",
+  "name": "Catacombs Expert Ring",
+  "rarity": "EPIC",
+  "type": "DUNGEON ACCESSORY",
+  "category": "accessory",
+  "dungeon": true,
+  "stats": {
+   "Accessory Power": 12
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Catacombs_Expert_Ring",
+  "excluded": null,
+  "family_base": null
+ },
+ {
+  "id": "CATACOMBS_GOBBLER",
+  "name": "Catacombs Gobbler",
+  "rarity": "EPIC",
+  "type": "DUNGEON ACCESSORY",
+  "category": "accessory",
+  "dungeon": true,
+  "stats": {
+   "Accessory Power": 12
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Catacombs_Gobbler",
+  "excluded": null,
+  "family_base": null
+ },
+ {
+  "id": "CAT_TALISMAN",
+  "name": "Cat Talisman",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5,
+   "Speed": 1
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Cat_Talisman",
+  "excluded": null,
+  "upgraded_from": "CHEETAH_TALISMAN",
+  "family_base": "CAT_TALISMAN"
+ },
+ {
+  "id": "CENTURY_ARTIFACT",
+  "name": "Artifact of the Century",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Artifact_of_the_Century",
+  "excluded": null,
+  "family_base": "CENTURY_TALISMAN"
+ },
+ {
+  "id": "CENTURY_RING",
+  "name": "Ring of the Century",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Ring_of_the_Century",
+  "excluded": null,
+  "upgraded_from": "CENTURY_ARTIFACT",
+  "family_base": "CENTURY_TALISMAN"
+ },
+ {
+  "id": "CENTURY_TALISMAN",
+  "name": "Talisman of the Century",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 3
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Talisman_of_the_Century",
+  "excluded": null,
+  "upgraded_from": "CENTURY_ARTIFACT",
+  "family_base": "CENTURY_TALISMAN"
+ },
+ {
+  "id": "CHEETAH_TALISMAN",
+  "name": "Cheetah Talisman",
+  "rarity": "EPIC",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 12,
+   "Speed": 3
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Cheetah_Talisman",
+  "excluded": null,
+  "family_base": "CAT_TALISMAN"
+ },
+ {
+  "id": "CHUMMING_TALISMAN",
+  "name": "Chumming Talisman",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5,
+   "Fishing Speed": 1,
+   "Fishing Wisdom": 1
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Chumming_Talisman",
+  "excluded": null,
+  "family_base": null
+ },
+ {
+  "id": "COIN_TALISMAN",
+  "name": "Talisman of Coins",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 3
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Talisman_of_Coins",
+  "excluded": null,
+  "upgraded_from": "RELIC_OF_COINS",
+  "family_base": "COIN_TALISMAN"
+ },
+ {
+  "id": "COMBO_MANIA_TALISMAN",
+  "name": "Combo Mania",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {},
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Combo Mania",
+    "trigger": null,
+    "description": "Combos in the Time Chamber take +0.5 seconds to expire."
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Combo_Mania",
+  "excluded": null,
+  "family_base": null
+ },
+ {
+  "id": "COPPER_ARTIFACT",
+  "name": "Copper Artifact",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Copper_Artifact",
+  "excluded": null,
+  "family_base": "COPPER_TALISMAN"
+ },
+ {
+  "id": "COPPER_RING",
+  "name": "Copper Ring",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Copper_Ring",
+  "excluded": null,
+  "upgraded_from": "COPPER_ARTIFACT",
+  "family_base": "COPPER_TALISMAN"
+ },
+ {
+  "id": "COPPER_TALISMAN",
+  "name": "Copper Talisman",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 3
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Copper_Talisman",
+  "excluded": null,
+  "upgraded_from": "COPPER_ARTIFACT",
+  "family_base": "COPPER_TALISMAN"
+ },
+ {
+  "id": "CRACKED_PIGGY_BANK",
+  "name": "Cracked Piggy Bank",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Cracked_Piggy_Bank",
+  "excluded": null,
+  "upgraded_from": "PIGGY_BANK",
+  "family_base": "BROKEN_PIGGY_BANK"
+ },
+ {
+  "id": "CROOKED_ARTIFACT",
+  "name": "Crooked Artifact",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Crooked_Artifact",
+  "excluded": null,
+  "upgraded_from": "SEAL_OF_THE_FAMILY",
+  "family_base": "SHADY_RING"
+ },
+ {
+  "id": "CROPIE_TALISMAN",
+  "name": "Cropie Talisman",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 3,
+   "Wheat Fortune": 10,
+   "Carrot Fortune": 10,
+   "Potato Fortune": 10
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Cropie_Talisman",
+  "excluded": null,
+  "upgraded_from": "HELIANTHUS_RELIC",
+  "family_base": "CROPIE_TALISMAN"
+ },
+ {
+  "id": "CRUX_TALISMAN_1",
+  "name": "Crux Talisman",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Rift Time": 10
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Crux_Talisman",
+  "excluded": null,
+  "upgraded_from": "CRUX_TALISMAN_7",
+  "family_base": null
+ },
+ {
+  "id": "CRUX_TALISMAN_2",
+  "name": "Crux Ring",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Rift Time": 20,
+   "Intelligence": 2
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Crux_Ring",
+  "excluded": null,
+  "upgraded_from": "CRUX_TALISMAN_7",
+  "family_base": null
+ },
+ {
+  "id": "CRUX_TALISMAN_3",
+  "name": "Crux Artifact",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Rift Time": 35,
+   "Intelligence": 5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Crux_Artifact",
+  "excluded": null,
+  "upgraded_from": "CRUX_TALISMAN_7",
+  "family_base": null
+ },
+ {
+  "id": "CRUX_TALISMAN_4",
+  "name": "Crux Relic",
+  "rarity": "EPIC",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Rift Time": 55,
+   "Intelligence": 7
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Crux_Relic",
+  "excluded": null,
+  "upgraded_from": "CRUX_TALISMAN_7",
+  "family_base": null
+ },
+ {
+  "id": "CRUX_TALISMAN_5",
+  "name": "Crux Heirloom",
+  "rarity": "LEGENDARY",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Rift Time": 70,
+   "Intelligence": 10,
+   "Speed": 1
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Crux_Heirloom",
+  "excluded": null,
+  "upgraded_from": "CRUX_TALISMAN_7",
+  "family_base": null
+ },
+ {
+  "id": "CRUX_TALISMAN_6",
+  "name": "Crux Chronomicon",
+  "rarity": "MYTHIC",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Rift Time": 100,
+   "Intelligence": 15,
+   "Speed": 2
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Crux_Chronomicon",
+  "excluded": null,
+  "upgraded_from": "CRUX_TALISMAN_7",
+  "family_base": null
+ },
+ {
+  "id": "CRUX_TALISMAN_7",
+  "name": "Celestial Starstone",
+  "rarity": "DIVINE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Rift Time": 130,
+   "Intelligence": 20,
+   "Speed": 3
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Celestial_Starstone",
+  "excluded": null,
+  "family_base": null
+ },
+ {
+  "id": "DANTE_RING",
+  "name": "Dante's Ring",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 3
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Dante%27s_Ring",
+  "excluded": null,
+  "upgraded_from": "DANTE_TALISMAN",
+  "family_base": "DANTE_TALISMAN"
+ },
+ {
+  "id": "DAY_CRYSTAL",
+  "name": "Day Crystal",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Day_Crystal",
+  "excluded": null,
+  "upgraded_from": "SUNSHINE_CRYSTAL",
+  "family_base": "DAY_CRYSTAL"
+ },
+ {
+  "id": "DEFECTIVE_MONITOR",
+  "name": "Defective Monitor",
+  "rarity": "EPIC",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Rift Time": 60,
+   "Intelligence": 6
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Defective_Monitor",
+  "excluded": null,
+  "family_base": null
+ },
+ {
+  "id": "DEVOUR_RING",
+  "name": "Devour Ring",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8
+  },
+  "abilities": [],
+  "requirements": [
+   "☠ Requires Zombie Slayer 5."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Devour_Ring",
+  "excluded": null,
+  "family_base": null
+ },
+ {
+  "id": "DRACONIC_ARTIFACT",
+  "name": "Draconic Artifact",
+  "rarity": "EPIC",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 12,
+   "Health": 3
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Draconic_Artifact",
+  "excluded": null,
+  "family_base": "DRACONIC_TALISMAN"
+ },
+ {
+  "id": "DRACONIC_RING",
+  "name": "Draconic Ring",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8,
+   "Health": 2
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Draconic_Ring",
+  "excluded": null,
+  "upgraded_from": "DRACONIC_ARTIFACT",
+  "family_base": "DRACONIC_TALISMAN"
+ },
+ {
+  "id": "DRACONIC_TALISMAN",
+  "name": "Draconic Talisman",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5,
+   "Health": 1
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Draconic_Talisman",
+  "excluded": null,
+  "upgraded_from": "DRACONIC_ARTIFACT",
+  "family_base": "DRACONIC_TALISMAN"
+ },
+ {
+  "id": "DULL_SHARK_TOOTH_NECKLACE",
+  "name": "Shark Tooth Ring",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5,
+   "Strength": 4
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Shark_Tooth_Ring",
+  "excluded": null,
+  "upgraded_from": "RAZOR_SHARP_SHARK_TOOTH_NECKLACE",
+  "family_base": "RAGGEDY_SHARK_TOOTH_NECKLACE"
+ },
+ {
+  "id": "DWARVEN_METAL",
+  "name": "Dwarven Metal Talisman",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5,
+   "Dwarven Metal Fortune": 15
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Heart of the Mountain Tier 8."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Dwarven_Metal_Talisman",
+  "excluded": null,
+  "family_base": null
+ },
+ {
+  "id": "EMERALD_ARTIFACT",
+  "name": "Emerald Artifact",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Emerald_Artifact",
+  "excluded": null,
+  "family_base": "EMERALD_RING"
+ },
+ {
+  "id": "EMERALD_RING",
+  "name": "Emerald Ring",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Emerald_Ring",
+  "excluded": null,
+  "upgraded_from": "EMERALD_ARTIFACT",
+  "family_base": "EMERALD_RING"
+ },
+ {
+  "id": "EMPEROR_ARTIFACT",
+  "name": "Emperor's Artifact",
+  "rarity": "EPIC",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 12,
+   "Sea Creature Chance": 1.5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Emperor%27s_Artifact",
+  "excluded": null,
+  "family_base": "EMPEROR_TALISMAN"
+ },
+ {
+  "id": "EMPEROR_RING",
+  "name": "Emperor's Ring",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8,
+   "Sea Creature Chance": 1
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Emperor%27s_Ring",
+  "excluded": null,
+  "upgraded_from": "EMPEROR_ARTIFACT",
+  "family_base": "EMPEROR_TALISMAN"
+ },
+ {
+  "id": "EMPEROR_TALISMAN",
+  "name": "Emperor's Talisman",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5,
+   "Sea Creature Chance": 0.5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Emperor%27s_Talisman",
+  "excluded": null,
+  "upgraded_from": "EMPEROR_ARTIFACT",
+  "family_base": "EMPEROR_TALISMAN"
+ },
+ {
+  "id": "ENDER_ARTIFACT",
+  "name": "Ender Artifact",
+  "rarity": "EPIC",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 12
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Ender_Artifact",
+  "excluded": null,
+  "upgraded_from": "ENDER_RELIC",
+  "family_base": "ENDER_ARTIFACT"
+ },
+ {
+  "id": "ENDER_RELIC",
+  "name": "Ender Relic",
+  "rarity": "LEGENDARY",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 16
+  },
+  "abilities": [],
+  "requirements": [
+   "☠ Requires Enderman Slayer 7."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Ender_Relic",
+  "excluded": null,
+  "family_base": "ENDER_ARTIFACT"
+ },
+ {
+  "id": "ETERNAL_HOOF",
+  "name": "Eternal Hoof",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Eternal_Hoof",
+  "excluded": null,
+  "family_base": "LUCKY_HOOF"
+ },
+ {
+  "id": "EXPERIENCE_ARTIFACT",
+  "name": "Experience Artifact",
+  "rarity": "EPIC",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 12
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Experience_Artifact",
+  "excluded": null,
+  "family_base": null
+ },
+ {
+  "id": "FARMER_ORB",
+  "name": "Farmer Orb",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 3
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Farmer_Orb",
+  "excluded": null,
+  "family_base": null
+ },
+ {
+  "id": "FARMING_TALISMAN",
+  "name": "Farming Talisman",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5,
+   "Farming Fortune": 3
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Farming_Talisman",
+  "excluded": null,
+  "family_base": null
+ },
+ {
+  "id": "FEATHER_ARTIFACT",
+  "name": "Feather Artifact",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Feather_Artifact",
+  "excluded": null,
+  "family_base": "FEATHER_TALISMAN"
+ },
+ {
+  "id": "FEATHER_RING",
+  "name": "Feather Ring",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Feather_Ring",
+  "excluded": null,
+  "upgraded_from": "FEATHER_ARTIFACT",
+  "family_base": "FEATHER_TALISMAN"
+ },
+ {
+  "id": "FEATHER_TALISMAN",
+  "name": "Feather Talisman",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 3
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Feather_Talisman",
+  "excluded": null,
+  "upgraded_from": "FEATHER_ARTIFACT",
+  "family_base": "FEATHER_TALISMAN"
+ },
+ {
+  "id": "FERMENTO_ARTIFACT",
+  "name": "Fermento Artifact",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8,
+   "Wheat Fortune": 30,
+   "Carrot Fortune": 30,
+   "Potato Fortune": 30,
+   "Pumpkin Fortune": 30,
+   "Sugar Cane Fortune": 30,
+   "Melon Slice Fortune": 30,
+   "Cactus Fortune": 30,
+   "Cocoa Beans Fortune": 30,
+   "Mushroom Fortune": 30,
+   "Nether Wart Fortune": 30
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Fermento_Artifact",
+  "excluded": null,
+  "upgraded_from": "HELIANTHUS_RELIC",
+  "family_base": "CROPIE_TALISMAN"
+ },
+ {
+  "id": "FIERY_KUUDRA_CORE",
+  "name": "Fiery Kuudra Core",
+  "rarity": "EPIC",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 12,
+   "Hunting Fortune": 2
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Fiery_Kuudra_Core",
+  "excluded": null,
+  "upgraded_from": "INFERNAL_KUUDRA_CORE",
+  "family_base": "BURNING_KUUDRA_CORE"
+ },
+ {
+  "id": "FIRE_TALISMAN",
+  "name": "Fire Talisman",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 3
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Fire_Talisman",
+  "excluded": null,
+  "family_base": null
+ },
+ {
+  "id": "FISH_AFFINITY_TALISMAN",
+  "name": "Fish Affinity Talisman",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8,
+   "Fishing Speed": 10
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Fish_Affinity_Talisman",
+  "excluded": null,
+  "family_base": null
+ },
+ {
+  "id": "FRESHLY_BAKED_ARTIFACT",
+  "name": "Freshly Baked Artifact",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8,
+   "Overbloom": 3
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Freshly_Baked_Artifact",
+  "excluded": null,
+  "upgraded_from": "FRESHLY_BAKED_HEIRLOOM",
+  "family_base": "FRESHLY_BAKED_TALISMAN"
+ },
+ {
+  "id": "FRESHLY_BAKED_HEIRLOOM",
+  "name": "Freshly Baked Heirloom",
+  "rarity": "LEGENDARY",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 16,
+   "Overbloom": 5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Freshly_Baked_Heirloom",
+  "excluded": null,
+  "family_base": "FRESHLY_BAKED_TALISMAN"
+ },
+ {
+  "id": "FRESHLY_BAKED_RELIC",
+  "name": "Freshly Baked Relic",
+  "rarity": "EPIC",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 12,
+   "Overbloom": 4
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Freshly_Baked_Relic",
+  "excluded": null,
+  "upgraded_from": "FRESHLY_BAKED_HEIRLOOM",
+  "family_base": "FRESHLY_BAKED_TALISMAN"
+ },
+ {
+  "id": "FRESHLY_BAKED_RING",
+  "name": "Freshly Baked Ring",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5,
+   "Overbloom": 2
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Freshly_Baked_Ring",
+  "excluded": null,
+  "upgraded_from": "FRESHLY_BAKED_HEIRLOOM",
+  "family_base": "FRESHLY_BAKED_TALISMAN"
+ },
+ {
+  "id": "FRESHLY_BAKED_TALISMAN",
+  "name": "Freshly Baked Talisman",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 3,
+   "Overbloom": 1
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Freshly_Baked_Talisman",
+  "excluded": null,
+  "upgraded_from": "FRESHLY_BAKED_HEIRLOOM",
+  "family_base": "FRESHLY_BAKED_TALISMAN"
+ },
+ {
+  "id": "FRIED_FROZEN_CHICKEN",
+  "name": "Fried Frozen Chicken",
+  "rarity": "EPIC",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 12,
+   "Speed": 1,
+   "Heat Resistance": 1,
+   "Cold Resistance": 1
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Fried_Frozen_Chicken",
+  "excluded": null,
+  "family_base": "FROZEN_CHICKEN"
+ },
+ {
+  "id": "FROZEN_CHICKEN",
+  "name": "Frozen Chicken",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8,
+   "Speed": 1
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Frozen_Chicken",
+  "excluded": null,
+  "upgraded_from": "FRIED_FROZEN_CHICKEN",
+  "family_base": "FROZEN_CHICKEN"
+ },
+ {
+  "id": "FUTURE_CALORIES",
+  "name": "Future Calories Talisman",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 3,
+   "Tracking": 0.5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Future_Calories_Talisman",
+  "excluded": null,
+  "family_base": null
+ },
+ {
+  "id": "GANACHE_CHOCOLATE_SLAB",
+  "name": "Ganache Chocolate Slab",
+  "rarity": "EPIC",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 12
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Ganache_Chocolate_Slab",
+  "excluded": null,
+  "upgraded_from": "PRESTIGE_CHOCOLATE_REALM",
+  "family_base": "NIBBLE_CHOCOLATE_STICK"
+ },
+ {
+  "id": "GARLIC_FLAVORED_GUMMY_BEAR",
+  "name": "Perma-Jelled Garlic-Flavored Re-Heated Gummy Polar Bear",
+  "rarity": "EPIC",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {},
+  "abilities": [],
+  "requirements": [
+   "☠ Requires Vampire Slayer 3."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Perma-Jelled_Garlic-Flavored_Re-Heated_Gummy_Polar_Bear",
+  "excluded": null,
+  "family_base": null
+ },
+ {
+  "id": "GENERAL_MEDALLION",
+  "name": "General's Medallion",
+  "rarity": "RARE",
+  "type": "DUNGEON ACCESSORY",
+  "category": "accessory",
+  "dungeon": true,
+  "stats": {
+   "Accessory Power": 8
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/General%27s_Medallion",
+  "excluded": null,
+  "family_base": null
+ },
+ {
+  "id": "GLACIAL_ARTIFACT",
+  "name": "Glacial Artifact",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Glacial_Artifact",
+  "excluded": null,
+  "family_base": "GLACIAL_TALISMAN"
+ },
+ {
+  "id": "GLACIAL_RING",
+  "name": "Glacial Ring",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Glacial_Ring",
+  "excluded": null,
+  "upgraded_from": "GLACIAL_ARTIFACT",
+  "family_base": "GLACIAL_TALISMAN"
+ },
+ {
+  "id": "GLACIAL_TALISMAN",
+  "name": "Glacial Talisman",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 3
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Glacial_Talisman",
+  "excluded": null,
+  "upgraded_from": "GLACIAL_ARTIFACT",
+  "family_base": "GLACIAL_TALISMAN"
+ },
+ {
+  "id": "GLOSSY_MINERAL_TALISMAN",
+  "name": "Glossy Mineral Talisman",
+  "rarity": "EPIC",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 12,
+   "Mining Fortune": 6
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Glossy_Mineral_Talisman",
+  "excluded": null,
+  "family_base": "MINERAL_TALISMAN"
+ },
+ {
+  "id": "GOLD_GIFT_TALISMAN",
+  "name": "Gold Gift Talisman",
+  "rarity": "LEGENDARY",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 16
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Gold_Gift_Talisman",
+  "excluded": null,
+  "family_base": "WHITE_GIFT_TALISMAN"
+ },
+ {
+  "id": "GRATITUDE_ARTIFACT",
+  "name": "Gratitude Artifact",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Gratitude_Artifact",
+  "excluded": null,
+  "family_base": "GRATITUDE_TALISMAN"
+ },
+ {
+  "id": "GRATITUDE_RING",
+  "name": "Gratitude Ring",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Gratitude_Ring",
+  "excluded": null,
+  "upgraded_from": "GRATITUDE_ARTIFACT",
+  "family_base": "GRATITUDE_TALISMAN"
+ },
+ {
+  "id": "GRATITUDE_TALISMAN",
+  "name": "Gratitude Talisman",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 3
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Gratitude_Talisman",
+  "excluded": null,
+  "upgraded_from": "GRATITUDE_ARTIFACT",
+  "family_base": "GRATITUDE_TALISMAN"
+ },
+ {
+  "id": "GRAVITY_TALISMAN",
+  "name": "Gravity Talisman",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Gravity_Talisman",
+  "excluded": null,
+  "family_base": null
+ },
+ {
+  "id": "GREAT_SPOOK_ARTIFACT",
+  "name": "Great Spook Artifact",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8,
+   "Fear": 6
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Great_Spook_Artifact",
+  "excluded": null,
+  "family_base": "GREAT_SPOOK_TALISMAN"
+ },
+ {
+  "id": "GREAT_SPOOK_RING",
+  "name": "Great Spook Ring",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5,
+   "Fear": 4
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Great_Spook_Ring",
+  "excluded": null,
+  "upgraded_from": "GREAT_SPOOK_ARTIFACT",
+  "family_base": "GREAT_SPOOK_TALISMAN"
+ },
+ {
+  "id": "GREAT_SPOOK_TALISMAN",
+  "name": "Great Spook Talisman",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 3,
+   "Fear": 2
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Great_Spook_Talisman",
+  "excluded": null,
+  "upgraded_from": "GREAT_SPOOK_ARTIFACT",
+  "family_base": "GREAT_SPOOK_TALISMAN"
+ },
+ {
+  "id": "GREEN_GIFT_TALISMAN",
+  "name": "Green Gift Talisman",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Green_Gift_Talisman",
+  "excluded": null,
+  "upgraded_from": "GOLD_GIFT_TALISMAN",
+  "family_base": "WHITE_GIFT_TALISMAN"
+ },
+ {
+  "id": "HANDY_BLOOD_CHALICE",
+  "name": "Handy Blood Chalice",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 3
+  },
+  "abilities": [],
+  "requirements": [
+   "☠ Requires Enderman Slayer 5."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Handy_Blood_Chalice",
+  "excluded": null,
+  "family_base": null
+ },
+ {
+  "id": "HARMONIOUS_SURGERY_TOOLKIT",
+  "name": "Harmonious Surgery Toolkit",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Rift Time": 10,
+   "Speed": 2
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Harmonious_Surgery_Toolkit",
+  "excluded": null,
+  "family_base": null
+ },
+ {
+  "id": "HASTE_ARTIFACT",
+  "name": "Haste Artifact",
+  "rarity": "EPIC",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 12,
+   "Mining Speed": 25
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Haste_Artifact",
+  "excluded": null,
+  "family_base": "HASTE_RING"
+ },
+ {
+  "id": "HASTE_RING",
+  "name": "Haste Ring",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8,
+   "Mining Speed": 10
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Haste_Ring",
+  "excluded": null,
+  "upgraded_from": "HASTE_ARTIFACT",
+  "family_base": "HASTE_RING"
+ },
+ {
+  "id": "HEALING_RING",
+  "name": "Healing Ring",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5,
+   "Vitality": 4
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Healing_Ring",
+  "excluded": null,
+  "family_base": "HEALING_TALISMAN"
+ },
+ {
+  "id": "HEALING_TALISMAN",
+  "name": "Healing Talisman",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 3,
+   "Vitality": 2
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Healing_Talisman",
+  "excluded": null,
+  "upgraded_from": "HEALING_RING",
+  "family_base": "HEALING_TALISMAN"
+ },
+ {
+  "id": "HEGEMONY_ARTIFACT",
+  "name": "Hegemony Artifact",
+  "rarity": "LEGENDARY",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 32
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Hegemony_Artifact",
+  "excluded": null,
+  "family_base": null
+ },
+ {
+  "id": "HELIANTHUS_RELIC",
+  "name": "Helianthus Relic",
+  "rarity": "EPIC",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 12,
+   "Farming Fortune": 40
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Helianthus_Relic",
+  "excluded": null,
+  "family_base": "CROPIE_TALISMAN"
+ },
+ {
+  "id": "HOCUS_POCUS_CIPHER",
+  "name": "Hocus-Pocus Cipher",
+  "rarity": "EPIC",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 12
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Hocus-Pocus_Cipher",
+  "excluded": null,
+  "family_base": null
+ },
+ {
+  "id": "HONED_SHARK_TOOTH_NECKLACE",
+  "name": "Shark Tooth Artifact",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8,
+   "Strength": 6
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Shark_Tooth_Artifact",
+  "excluded": null,
+  "upgraded_from": "RAZOR_SHARP_SHARK_TOOTH_NECKLACE",
+  "family_base": "RAGGEDY_SHARK_TOOTH_NECKLACE"
+ },
+ {
+  "id": "HONEYCOMB_ARTIFACT",
+  "name": "Honeycomb Artifact",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Honeycomb_Artifact",
+  "excluded": null,
+  "family_base": "HONEYCOMB_TALISMAN"
+ },
+ {
+  "id": "HONEYCOMB_RING",
+  "name": "Honeycomb Ring",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Honeycomb_Ring",
+  "excluded": null,
+  "upgraded_from": "HONEYCOMB_ARTIFACT",
+  "family_base": "HONEYCOMB_TALISMAN"
+ },
+ {
+  "id": "HONEYCOMB_TALISMAN",
+  "name": "Honeycomb Talisman",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 3
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Honeycomb_Talisman",
+  "excluded": null,
+  "upgraded_from": "HONEYCOMB_ARTIFACT",
+  "family_base": "HONEYCOMB_TALISMAN"
+ },
+ {
+  "id": "HOTSPOT_ARTIFACT",
+  "name": "Hotspot Artifact",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Hotspot_Artifact",
+  "excluded": null,
+  "family_base": "HOTSPOT_TALISMAN"
+ },
+ {
+  "id": "HOTSPOT_RING",
+  "name": "Hotspot Ring",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Hotspot_Ring",
+  "excluded": null,
+  "upgraded_from": "HOTSPOT_ARTIFACT",
+  "family_base": "HOTSPOT_TALISMAN"
+ },
+ {
+  "id": "HOTSPOT_TALISMAN",
+  "name": "Hotspot Talisman",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 3
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Hotspot_Talisman",
+  "excluded": null,
+  "upgraded_from": "HOTSPOT_ARTIFACT",
+  "family_base": "HOTSPOT_TALISMAN"
+ },
+ {
+  "id": "HUNTER_RING",
+  "name": "Hunter Ring",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8,
+   "Combat Wisdom": 5
+  },
+  "abilities": [],
+  "requirements": [
+   "☠ Requires Wolf Slayer 7."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Hunter_Ring",
+  "excluded": null,
+  "family_base": "HUNTER_TALISMAN"
+ },
+ {
+  "id": "HUNTER_TALISMAN",
+  "name": "Hunter Talisman",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5,
+   "Combat Wisdom": 2
+  },
+  "abilities": [],
+  "requirements": [
+   "☠ Requires Wolf Slayer 7."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Hunter_Talisman",
+  "excluded": null,
+  "upgraded_from": "HUNTER_RING",
+  "family_base": "HUNTER_TALISMAN"
+ },
+ {
+  "id": "INFERNAL_KUUDRA_CORE",
+  "name": "Infernal Kuudra Core",
+  "rarity": "LEGENDARY",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 16,
+   "Hunting Fortune": 3
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Infernal_Kuudra_Core",
+  "excluded": null,
+  "family_base": "BURNING_KUUDRA_CORE"
+ },
+ {
+  "id": "INFINIPOT",
+  "name": "InfiniPot™",
+  "rarity": "RARE",
+  "type": "DUNGEON ACCESSORY",
+  "category": "accessory",
+  "dungeon": true,
+  "stats": {
+   "Accessory Power": 8
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/InfiniPot%E2%84%A2",
+  "excluded": null,
+  "family_base": null
+ },
+ {
+  "id": "INTIMIDATION_ARTIFACT",
+  "name": "Intimidation Artifact",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Intimidation_Artifact",
+  "excluded": null,
+  "upgraded_from": "INTIMIDATION_RELIC",
+  "family_base": "INTIMIDATION_TALISMAN"
+ },
+ {
+  "id": "INTIMIDATION_RELIC",
+  "name": "Intimidation Relic",
+  "rarity": "EPIC",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 12
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Intimidation_Relic",
+  "excluded": null,
+  "family_base": "INTIMIDATION_TALISMAN"
+ },
+ {
+  "id": "INTIMIDATION_RING",
+  "name": "Intimidation Ring",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Intimidation_Ring",
+  "excluded": null,
+  "upgraded_from": "INTIMIDATION_RELIC",
+  "family_base": "INTIMIDATION_TALISMAN"
+ },
+ {
+  "id": "INTIMIDATION_TALISMAN",
+  "name": "Intimidation Talisman",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 3
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Intimidation_Talisman",
+  "excluded": null,
+  "upgraded_from": "INTIMIDATION_RELIC",
+  "family_base": "INTIMIDATION_TALISMAN"
+ },
+ {
+  "id": "IQ_POINT",
+  "name": "IQ Point",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 3
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/IQ_Point",
+  "excluded": null,
+  "family_base": "IQ_POINT"
+ },
+ {
+  "id": "JACOBUS_REGISTER",
+  "name": "Jacobus Register",
+  "rarity": "LEGENDARY",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 16,
+   "Health": 10,
+   "Pet Luck": 1
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Jacobus_Register",
+  "excluded": null,
+  "family_base": null
+ },
+ {
+  "id": "JAKE_PLUSHIE",
+  "name": "Jake's Plushie",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5,
+   "Health": 2
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Jake%27s_Plushie",
+  "excluded": null,
+  "family_base": null
+ },
+ {
+  "id": "JERRY_TALISMAN_BLUE",
+  "name": "Blue Jerry Talisman",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8,
+   "Intelligence": -2
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Blue_Jerry_Talisman",
+  "excluded": null,
+  "upgraded_from": "JERRY_TALISMAN_GOLDEN",
+  "family_base": "JERRY_TALISMAN_GREEN"
+ },
+ {
+  "id": "JERRY_TALISMAN_GOLDEN",
+  "name": "Golden Jerry Artifact",
+  "rarity": "LEGENDARY",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 16,
+   "Intelligence": -4
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Golden_Jerry_Artifact",
+  "excluded": null,
+  "family_base": "JERRY_TALISMAN_GREEN"
+ },
+ {
+  "id": "JERRY_TALISMAN_GREEN",
+  "name": "Green Jerry Talisman",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5,
+   "Intelligence": -1
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Green_Jerry_Talisman",
+  "excluded": null,
+  "upgraded_from": "JERRY_TALISMAN_GOLDEN",
+  "family_base": "JERRY_TALISMAN_GREEN"
+ },
+ {
+  "id": "JERRY_TALISMAN_PURPLE",
+  "name": "Purple Jerry Talisman",
+  "rarity": "EPIC",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 12,
+   "Intelligence": -3
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Purple_Jerry_Talisman",
+  "excluded": null,
+  "upgraded_from": "JERRY_TALISMAN_GOLDEN",
+  "family_base": "JERRY_TALISMAN_GREEN"
+ },
+ {
+  "id": "JUNGLE_AMULET",
+  "name": "Jungle Amulet",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5,
+   "Gemstone Fortune": 10
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Jungle_Amulet",
+  "excluded": null,
+  "family_base": null
+ },
+ {
+  "id": "JUNK_ARTIFACT",
+  "name": "Junk Artifact",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Junk_Artifact",
+  "excluded": null,
+  "family_base": "JUNK_TALISMAN"
+ },
+ {
+  "id": "JUNK_RING",
+  "name": "Junk Ring",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Junk_Ring",
+  "excluded": null,
+  "upgraded_from": "JUNK_ARTIFACT",
+  "family_base": "JUNK_TALISMAN"
+ },
+ {
+  "id": "JUNK_TALISMAN",
+  "name": "Junk Talisman",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 3
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Junk_Talisman",
+  "excluded": null,
+  "upgraded_from": "JUNK_ARTIFACT",
+  "family_base": "JUNK_TALISMAN"
+ },
+ {
+  "id": "KING_TALISMAN",
+  "name": "King Talisman",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 3
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/King_Talisman",
+  "excluded": null,
+  "family_base": null
+ },
+ {
+  "id": "KUUDRAS_HEART",
+  "name": "Kuudra's Heart",
+  "rarity": "LEGENDARY",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 16
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Kuudra%27s_Heart",
+  "excluded": null,
+  "family_base": "KUUDRAS_KIDNEY"
+ },
+ {
+  "id": "KUUDRAS_KIDNEY",
+  "name": "Kuudra's Kidney",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Kuudra%27s_Kidney",
+  "excluded": null,
+  "upgraded_from": "KUUDRAS_HEART",
+  "family_base": "KUUDRAS_KIDNEY"
+ },
+ {
+  "id": "KUUDRAS_LUNG",
+  "name": "Kuudra's Lung",
+  "rarity": "EPIC",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 12
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Kuudra%27s_Lung",
+  "excluded": null,
+  "upgraded_from": "KUUDRAS_HEART",
+  "family_base": "KUUDRAS_KIDNEY"
+ },
+ {
+  "id": "KUUDRA_FOLLOWER_ARTIFACT",
+  "name": "Kuudra Follower Artifact",
+  "rarity": "EPIC",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {},
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Kuudra_Follower_Artifact",
+  "excluded": null,
+  "upgraded_from": "KUUDRA_FOLLOWER_RELIC",
+  "family_base": "KUUDRA_FOLLOWER_ARTIFACT"
+ },
+ {
+  "id": "KUUDRA_FOLLOWER_RELIC",
+  "name": "Kuudra Follower Relic",
+  "rarity": "LEGENDARY",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 16
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Kuudra_Follower_Relic",
+  "excluded": null,
+  "family_base": "KUUDRA_FOLLOWER_ARTIFACT"
+ },
+ {
+  "id": "LARGE_FISH_BOWL",
+  "name": "Large Fish Bowl",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Large_Fish_Bowl",
+  "excluded": null,
+  "family_base": "SMALL_FISH_BOWL"
+ },
+ {
+  "id": "LAVA_TALISMAN",
+  "name": "Lava Talisman",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Lava_Talisman",
+  "excluded": null,
+  "family_base": null
+ },
+ {
+  "id": "LUCKY_HOOF",
+  "name": "Lucky Hoof",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Lucky_Hoof",
+  "excluded": null,
+  "upgraded_from": "ETERNAL_HOOF",
+  "family_base": "LUCKY_HOOF"
+ },
+ {
+  "id": "LUMBERJACK_ARTIFACT",
+  "name": "Lumberjack Artifact",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Lumberjack_Artifact",
+  "excluded": null,
+  "family_base": "LUMBERJACK_TALISMAN"
+ },
+ {
+  "id": "LUMBERJACK_RING",
+  "name": "Lumberjack Ring",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Lumberjack_Ring",
+  "excluded": null,
+  "upgraded_from": "LUMBERJACK_ARTIFACT",
+  "family_base": "LUMBERJACK_TALISMAN"
+ },
+ {
+  "id": "LUMBERJACK_TALISMAN",
+  "name": "Lumberjack Talisman",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 3
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Lumberjack_Talisman",
+  "excluded": null,
+  "upgraded_from": "LUMBERJACK_ARTIFACT",
+  "family_base": "LUMBERJACK_TALISMAN"
+ },
+ {
+  "id": "LUSH_ARTIFACT",
+  "name": "Lush Artifact",
+  "rarity": "EPIC",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 12,
+   "Health": 5,
+   "Health Regen": 1
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Lush_Artifact",
+  "excluded": null,
+  "family_base": "LUSH_TALISMAN"
+ },
+ {
+  "id": "LUSH_RING",
+  "name": "Lush Ring",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8,
+   "Health": 3
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Lush_Ring",
+  "excluded": null,
+  "upgraded_from": "LUSH_ARTIFACT",
+  "family_base": "LUSH_TALISMAN"
+ },
+ {
+  "id": "LUSH_TALISMAN",
+  "name": "Lush Talisman",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5,
+   "Health": 1
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Lush_Talisman",
+  "excluded": null,
+  "upgraded_from": "LUSH_ARTIFACT",
+  "family_base": "LUSH_TALISMAN"
+ },
+ {
+  "id": "LYNX_TALISMAN",
+  "name": "Lynx Talisman",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8,
+   "Speed": 2
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Lynx_Talisman",
+  "excluded": null,
+  "upgraded_from": "CHEETAH_TALISMAN",
+  "family_base": "CAT_TALISMAN"
+ },
+ {
+  "id": "MAGIC_8_BALL",
+  "name": "Magic 8 Ball",
+  "rarity": "EPIC",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 12,
+   "Farming Fortune": 50,
+   "Farming Wisdom": 1
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Magic_8_Ball",
+  "excluded": null,
+  "family_base": null
+ },
+ {
+  "id": "MAGNETIC_TALISMAN",
+  "name": "Magnetic Talisman",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Magnetic_Talisman",
+  "excluded": null,
+  "family_base": null
+ },
+ {
+  "id": "MASTER_SKULL_TIER_1",
+  "name": "Master Skull - Tier 1",
+  "rarity": "COMMON",
+  "type": "DUNGEON ACCESSORY",
+  "category": "accessory",
+  "dungeon": true,
+  "stats": {
+   "Accessory Power": 3
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Master_Skull_-_Tier_1",
+  "excluded": null,
+  "upgraded_from": "MASTER_SKULL_TIER_7",
+  "family_base": "MASTER_SKULL_TIER_1"
+ },
+ {
+  "id": "MASTER_SKULL_TIER_2",
+  "name": "Master Skull - Tier 2",
+  "rarity": "COMMON",
+  "type": "DUNGEON ACCESSORY",
+  "category": "accessory",
+  "dungeon": true,
+  "stats": {
+   "Accessory Power": 3
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Master_Skull_-_Tier_2",
+  "excluded": null,
+  "upgraded_from": "MASTER_SKULL_TIER_7",
+  "family_base": "MASTER_SKULL_TIER_1"
+ },
+ {
+  "id": "MASTER_SKULL_TIER_3",
+  "name": "Master Skull - Tier 3",
+  "rarity": "UNCOMMON",
+  "type": "DUNGEON ACCESSORY",
+  "category": "accessory",
+  "dungeon": true,
+  "stats": {
+   "Accessory Power": 5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Master_Skull_-_Tier_3",
+  "excluded": null,
+  "upgraded_from": "MASTER_SKULL_TIER_7",
+  "family_base": "MASTER_SKULL_TIER_1"
+ },
+ {
+  "id": "MASTER_SKULL_TIER_4",
+  "name": "Master Skull - Tier 4",
+  "rarity": "UNCOMMON",
+  "type": "DUNGEON ACCESSORY",
+  "category": "accessory",
+  "dungeon": true,
+  "stats": {
+   "Accessory Power": 5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Master_Skull_-_Tier_4",
+  "excluded": null,
+  "upgraded_from": "MASTER_SKULL_TIER_7",
+  "family_base": "MASTER_SKULL_TIER_1"
+ },
+ {
+  "id": "MASTER_SKULL_TIER_5",
+  "name": "Master Skull - Tier 5",
+  "rarity": "RARE",
+  "type": "DUNGEON ACCESSORY",
+  "category": "accessory",
+  "dungeon": true,
+  "stats": {
+   "Accessory Power": 8
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Master_Skull_-_Tier_5",
+  "excluded": null,
+  "upgraded_from": "MASTER_SKULL_TIER_7",
+  "family_base": "MASTER_SKULL_TIER_1"
+ },
+ {
+  "id": "MASTER_SKULL_TIER_6",
+  "name": "Master Skull - Tier 6",
+  "rarity": "EPIC",
+  "type": "DUNGEON ACCESSORY",
+  "category": "accessory",
+  "dungeon": true,
+  "stats": {
+   "Accessory Power": 12
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Master_Skull_-_Tier_6",
+  "excluded": null,
+  "upgraded_from": "MASTER_SKULL_TIER_7",
+  "family_base": "MASTER_SKULL_TIER_1"
+ },
+ {
+  "id": "MASTER_SKULL_TIER_7",
+  "name": "Master Skull - Tier 7",
+  "rarity": "LEGENDARY",
+  "type": "DUNGEON ACCESSORY",
+  "category": "accessory",
+  "dungeon": true,
+  "stats": {
+   "Accessory Power": 16
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Master_Skull_-_Tier_7",
+  "excluded": null,
+  "family_base": "MASTER_SKULL_TIER_1"
+ },
+ {
+  "id": "MASTER_THESIS",
+  "name": "Master's Thesis",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8,
+   "Trophy Chance": 3
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Expert Frog Collector."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Master%27s_Thesis",
+  "excluded": null,
+  "upgraded_from": "PHD_GRIMOIRE",
+  "family_base": "APPLICANT_STATEMENT"
+ },
+ {
+  "id": "MEDIUM_FISH_BOWL",
+  "name": "Medium Fish Bowl",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Medium_Fish_Bowl",
+  "excluded": null,
+  "upgraded_from": "LARGE_FISH_BOWL",
+  "family_base": "SMALL_FISH_BOWL"
+ },
+ {
+  "id": "MELODY_HAIR",
+  "name": "Melody's Hair",
+  "rarity": "EPIC",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 12,
+   "Intelligence": 6
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Melody Harp completion."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Melody%27s_Hair",
+  "excluded": null,
+  "family_base": null
+ },
+ {
+  "id": "MINERAL_TALISMAN",
+  "name": "Mineral Talisman",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8,
+   "Mining Fortune": 3
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Mineral_Talisman",
+  "excluded": null,
+  "upgraded_from": "GLOSSY_MINERAL_TALISMAN",
+  "family_base": "MINERAL_TALISMAN"
+ },
+ {
+  "id": "MINE_TALISMAN",
+  "name": "Mine Affinity Talisman",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 3
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Mine_Affinity_Talisman",
+  "excluded": null,
+  "family_base": null
+ },
+ {
+  "id": "MINIATURIZED_TUBULATOR",
+  "name": "Miniaturized Tubulator",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5,
+   "Health": 1
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Miniaturized_Tubulator",
+  "excluded": null,
+  "family_base": null
+ },
+ {
+  "id": "MOONGLADE_ARTIFACT",
+  "name": "Moonglade Artifact",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8,
+   "Fig Fortune": 15,
+   "Mangrove Fortune": 15
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Moonglade_Artifact",
+  "excluded": null,
+  "family_base": "MOONGLADE_TALISMAN"
+ },
+ {
+  "id": "MOONGLADE_RING",
+  "name": "Moonglade Ring",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5,
+   "Fig Fortune": 10,
+   "Mangrove Fortune": 10
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Moonglade_Ring",
+  "excluded": null,
+  "upgraded_from": "MOONGLADE_ARTIFACT",
+  "family_base": "MOONGLADE_TALISMAN"
+ },
+ {
+  "id": "MOONGLADE_TALISMAN",
+  "name": "Moonglade Talisman",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 3,
+   "Fig Fortune": 5,
+   "Mangrove Fortune": 5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Moonglade_Talisman",
+  "excluded": null,
+  "upgraded_from": "MOONGLADE_ARTIFACT",
+  "family_base": "MOONGLADE_TALISMAN"
+ },
+ {
+  "id": "MOONLIGHT_CRYSTAL",
+  "name": "Moonlight Crystal",
+  "rarity": "EPIC",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 12
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Moonlight_Crystal",
+  "excluded": null,
+  "family_base": "NIGHT_CRYSTAL"
+ },
+ {
+  "id": "NETHERRACK_LOOKING_SUNSHADE",
+  "name": "Netherrack-Looking Sunshade",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 3
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Netherrack-Looking_Sunshade",
+  "excluded": null,
+  "family_base": null
+ },
+ {
+  "id": "NETHER_ARTIFACT",
+  "name": "Nether Artifact",
+  "rarity": "EPIC",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 12
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Nether_Artifact",
+  "excluded": null,
+  "family_base": null
+ },
+ {
+  "id": "NEW_YEAR_CAKE_BAG",
+  "name": "New Year Cake Bag",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5,
+   "Current Bonus": 0
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/New_Year_Cake_Bag",
+  "excluded": null,
+  "family_base": null
+ },
+ {
+  "id": "NIBBLE_CHOCOLATE_STICK",
+  "name": "Nibble Chocolate Stick",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 3
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Nibble_Chocolate_Stick",
+  "excluded": null,
+  "upgraded_from": "PRESTIGE_CHOCOLATE_REALM",
+  "family_base": "NIBBLE_CHOCOLATE_STICK"
+ },
+ {
+  "id": "NIGHT_CRYSTAL",
+  "name": "Night Crystal",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Night_Crystal",
+  "excluded": null,
+  "upgraded_from": "MOONLIGHT_CRYSTAL",
+  "family_base": "NIGHT_CRYSTAL"
+ },
+ {
+  "id": "NIGHT_VISION_CHARM",
+  "name": "Night Vision Charm",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 3
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Night_Vision_Charm",
+  "excluded": null,
+  "family_base": null
+ },
+ {
+  "id": "ODGERS_BRONZE_TOOTH",
+  "name": "Odger's Bronze Tooth",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 3,
+   "Sea Creature Chance": 0.5,
+   "Trophy Chance": 1
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Novice Trophy Fisher."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Odger%27s_Bronze_Tooth",
+  "excluded": null,
+  "upgraded_from": "ODGERS_DIAMOND_TOOTH",
+  "family_base": "ODGERS_BRONZE_TOOTH"
+ },
+ {
+  "id": "ODGERS_DIAMOND_TOOTH",
+  "name": "Odger's Diamond Tooth",
+  "rarity": "EPIC",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 12,
+   "Sea Creature Chance": 2,
+   "Trophy Chance": 4
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Master Trophy Fisher."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Odger%27s_Diamond_Tooth",
+  "excluded": null,
+  "family_base": "ODGERS_BRONZE_TOOTH"
+ },
+ {
+  "id": "ODGERS_GOLD_TOOTH",
+  "name": "Odger's Gold Tooth",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8,
+   "Sea Creature Chance": 1.5,
+   "Trophy Chance": 3
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Expert Trophy Fisher."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Odger%27s_Gold_Tooth",
+  "excluded": null,
+  "upgraded_from": "ODGERS_DIAMOND_TOOTH",
+  "family_base": "ODGERS_BRONZE_TOOTH"
+ },
+ {
+  "id": "ODGERS_SILVER_TOOTH",
+  "name": "Odger's Silver Tooth",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5,
+   "Sea Creature Chance": 1,
+   "Trophy Chance": 2
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Adept Trophy Fisher."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Odger%27s_Silver_Tooth",
+  "excluded": null,
+  "upgraded_from": "ODGERS_DIAMOND_TOOTH",
+  "family_base": "ODGERS_BRONZE_TOOTH"
+ },
+ {
+  "id": "ORGAN_DONOR_ARTIFACT",
+  "name": "Organ Donor Artifact",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8,
+   "Cold Resistance": 1.5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Organ_Donor_Artifact",
+  "excluded": null,
+  "family_base": "ORGAN_DONOR_TALISMAN"
+ },
+ {
+  "id": "ORGAN_DONOR_RING",
+  "name": "Organ Donor Ring",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5,
+   "Cold Resistance": 1
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Organ_Donor_Ring",
+  "excluded": null,
+  "upgraded_from": "ORGAN_DONOR_ARTIFACT",
+  "family_base": "ORGAN_DONOR_TALISMAN"
+ },
+ {
+  "id": "ORGAN_DONOR_TALISMAN",
+  "name": "Organ Donor Talisman",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 3,
+   "Cold Resistance": 0.5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Organ_Donor_Talisman",
+  "excluded": null,
+  "upgraded_from": "ORGAN_DONOR_ARTIFACT",
+  "family_base": "ORGAN_DONOR_TALISMAN"
+ },
+ {
+  "id": "PANDORAS_BOX",
+  "name": "Pandora's Box",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 3,
+   "Completed Challenges": 0
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Pandora%27s_Box",
+  "excluded": null,
+  "family_base": null
+ },
+ {
+  "id": "PERSONAL_COMPACTOR_COMBAT_4000",
+  "name": "Personal Combat Compactor 4000",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 3
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Personal_Combat_Compactor_4000",
+  "excluded": null,
+  "family_base": null
+ },
+ {
+  "id": "PERSONAL_COMPACTOR_FARMING_4000",
+  "name": "Personal Farming Compactor 4000",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 3
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Personal_Farming_Compactor_4000",
+  "excluded": null,
+  "family_base": null
+ },
+ {
+  "id": "PERSONAL_COMPACTOR_FISHING_4000",
+  "name": "Personal Fishing Compactor 4000",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 3
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Personal_Fishing_Compactor_4000",
+  "excluded": null,
+  "family_base": null
+ },
+ {
+  "id": "PERSONAL_COMPACTOR_FORAGING_4000",
+  "name": "Personal Foraging Compactor 4000",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 3
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Personal_Foraging_Compactor_4000",
+  "excluded": null,
+  "family_base": null
+ },
+ {
+  "id": "PERSONAL_COMPACTOR_HUSBANDRY_4000",
+  "name": "Personal Husbandry Compactor 4000",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 3
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Personal_Husbandry_Compactor_4000",
+  "excluded": null,
+  "family_base": null
+ },
+ {
+  "id": "PERSONAL_COMPACTOR_MINING_4000",
+  "name": "Personal Mining Compactor 4000",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 3
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Personal_Mining_Compactor_4000",
+  "excluded": null,
+  "family_base": null
+ },
+ {
+  "id": "PERSONAL_DELETOR_4000",
+  "name": "Personal Deletor 4000",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Personal_Deletor_4000",
+  "excluded": null,
+  "upgraded_from": "PERSONAL_DELETOR_7000",
+  "family_base": "PERSONAL_DELETOR_4000"
+ },
+ {
+  "id": "PERSONAL_DELETOR_5000",
+  "name": "Personal Deletor 5000",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Personal_Deletor_5000",
+  "excluded": null,
+  "upgraded_from": "PERSONAL_DELETOR_7000",
+  "family_base": "PERSONAL_DELETOR_4000"
+ },
+ {
+  "id": "PERSONAL_DELETOR_6000",
+  "name": "Personal Deletor 6000",
+  "rarity": "EPIC",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 12
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Personal_Deletor_6000",
+  "excluded": null,
+  "upgraded_from": "PERSONAL_DELETOR_7000",
+  "family_base": "PERSONAL_DELETOR_4000"
+ },
+ {
+  "id": "PERSONAL_DELETOR_7000",
+  "name": "Personal Deletor 7000",
+  "rarity": "LEGENDARY",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 16
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Personal_Deletor_7000",
+  "excluded": null,
+  "family_base": "PERSONAL_DELETOR_4000"
+ },
+ {
+  "id": "PESTHUNTER_ARTIFACT",
+  "name": "Pesthunter Artifact",
+  "rarity": "EPIC",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 12,
+   "Bonus Pest Chance": 60
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Pesthunter_Artifact",
+  "excluded": null,
+  "upgraded_from": "PESTHUNTER_RELIC",
+  "family_base": "PESTHUNTER_BADGE"
+ },
+ {
+  "id": "PESTHUNTER_BADGE",
+  "name": "Pesthunter Badge",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5,
+   "Bonus Pest Chance": 20
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Pesthunter_Badge",
+  "excluded": null,
+  "upgraded_from": "PESTHUNTER_RELIC",
+  "family_base": "PESTHUNTER_BADGE"
+ },
+ {
+  "id": "PESTHUNTER_RELIC",
+  "name": "Pesthunter Relic",
+  "rarity": "LEGENDARY",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 16,
+   "Bonus Pest Chance": 80
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Pesthunter_Relic",
+  "excluded": null,
+  "family_base": "PESTHUNTER_BADGE"
+ },
+ {
+  "id": "PESTHUNTER_RING",
+  "name": "Pesthunter Ring",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8,
+   "Bonus Pest Chance": 40
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Pesthunter_Ring",
+  "excluded": null,
+  "upgraded_from": "PESTHUNTER_RELIC",
+  "family_base": "PESTHUNTER_BADGE"
+ },
+ {
+  "id": "PHD_GRIMOIRE",
+  "name": "PhD's Grimoire",
+  "rarity": "EPIC",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 12,
+   "Trophy Chance": 4
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Master Frog Collector."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/PhD%27s_Grimoire",
+  "excluded": null,
+  "family_base": "APPLICANT_STATEMENT"
+ },
+ {
+  "id": "PIGGY_BANK",
+  "name": "Piggy Bank",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Piggy_Bank",
+  "excluded": null,
+  "family_base": "BROKEN_PIGGY_BANK"
+ },
+ {
+  "id": "PIGS_FOOT",
+  "name": "Pig's Foot",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8,
+   "Speed": 1
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Pig%27s_Foot",
+  "excluded": null,
+  "family_base": null
+ },
+ {
+  "id": "POCKET_ESPRESSO_MACHINE",
+  "name": "Pocket Espresso Machine",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 3
+  },
+  "abilities": [],
+  "requirements": [
+   "☠ Requires Enderman Slayer 4."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Pocket_Espresso_Machine",
+  "excluded": null,
+  "family_base": null
+ },
+ {
+  "id": "POTATO_RING",
+  "name": "Potato Ring",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5,
+   "Speed": 2
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Potato_Ring",
+  "excluded": null,
+  "family_base": "POTATO_TALISMAN"
+ },
+ {
+  "id": "POTATO_TALISMAN",
+  "name": "Potato Talisman",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 3,
+   "Speed": 1
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Potato_Talisman",
+  "excluded": null,
+  "upgraded_from": "POTATO_RING",
+  "family_base": "POTATO_TALISMAN"
+ },
+ {
+  "id": "POTION_AFFINITY_TALISMAN",
+  "name": "Potion Affinity Talisman",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 3
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Potion_Affinity_Talisman",
+  "excluded": null,
+  "upgraded_from": "ARTIFACT_POTION_AFFINITY",
+  "family_base": "POTION_AFFINITY_TALISMAN"
+ },
+ {
+  "id": "POWDER_OF_ONE",
+  "name": "Powder of One",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 3
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Powder_of_One",
+  "excluded": null,
+  "upgraded_from": "POWDER_OF_THE_PEOPLE",
+  "family_base": "POWDER_OF_ONE"
+ },
+ {
+  "id": "POWDER_OF_THE_FEW",
+  "name": "Powder of the Few",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Powder_of_the_Few",
+  "excluded": null,
+  "upgraded_from": "POWDER_OF_THE_PEOPLE",
+  "family_base": "POWDER_OF_ONE"
+ },
+ {
+  "id": "POWDER_OF_THE_MANY",
+  "name": "Powder of the Many",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Powder_of_the_Many",
+  "excluded": null,
+  "upgraded_from": "POWDER_OF_THE_PEOPLE",
+  "family_base": "POWDER_OF_ONE"
+ },
+ {
+  "id": "POWDER_OF_THE_PEOPLE",
+  "name": "Powder of the People",
+  "rarity": "EPIC",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 12
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Powder_of_the_People",
+  "excluded": null,
+  "family_base": "POWDER_OF_ONE"
+ },
+ {
+  "id": "POWER_ARTIFACT",
+  "name": "Artifact of Power",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Artifact_of_Power",
+  "excluded": null,
+  "upgraded_from": "POWER_RELIC",
+  "family_base": "POWER_TALISMAN"
+ },
+ {
+  "id": "POWER_RELIC",
+  "name": "Relic of Power",
+  "rarity": "EPIC",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 12
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Heart of the Mountain Tier 10."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Relic_of_Power",
+  "excluded": null,
+  "family_base": "POWER_TALISMAN"
+ },
+ {
+  "id": "POWER_RING",
+  "name": "Ring of Power",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Ring_of_Power",
+  "excluded": null,
+  "upgraded_from": "POWER_RELIC",
+  "family_base": "POWER_TALISMAN"
+ },
+ {
+  "id": "POWER_TALISMAN",
+  "name": "Talisman of Power",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 3
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Talisman_of_Power",
+  "excluded": null,
+  "upgraded_from": "POWER_RELIC",
+  "family_base": "POWER_TALISMAN"
+ },
+ {
+  "id": "PRESSURE_ARTIFACT",
+  "name": "Pressure Artifact",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8,
+   "Pressure Resistance": 30
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Pressure_Artifact",
+  "excluded": null,
+  "family_base": "PRESSURE_TALISMAN"
+ },
+ {
+  "id": "PRESSURE_RING",
+  "name": "Pressure Ring",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5,
+   "Pressure Resistance": 20
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Pressure_Ring",
+  "excluded": null,
+  "upgraded_from": "PRESSURE_ARTIFACT",
+  "family_base": "PRESSURE_TALISMAN"
+ },
+ {
+  "id": "PRESSURE_TALISMAN",
+  "name": "Pressure Talisman",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 3,
+   "Pressure Resistance": 10
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Pressure_Talisman",
+  "excluded": null,
+  "upgraded_from": "PRESSURE_ARTIFACT",
+  "family_base": "PRESSURE_TALISMAN"
+ },
+ {
+  "id": "PRESTIGE_CHOCOLATE_REALM",
+  "name": "Prestige Chocolate Realm",
+  "rarity": "LEGENDARY",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 16
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Prestige_Chocolate_Realm",
+  "excluded": null,
+  "family_base": "NIBBLE_CHOCOLATE_STICK"
+ },
+ {
+  "id": "PULSE_RING",
+  "name": "Pulse Ring",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5,
+   "Magic Find": 0.5,
+   "Charge": 0
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Pulse_Ring",
+  "excluded": null,
+  "family_base": null
+ },
+ {
+  "id": "PUNCHCARD_ARTIFACT",
+  "name": "Punchcard Artifact",
+  "rarity": "EPIC",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Rift Time": 30
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Punch in!",
+    "trigger": "LEFT CLICK",
+    "description": "Punch another player while this is in your inventory to both regain +25 Rift Time. Usable once per player per rift visit up to 20 players."
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Punchcard_Artifact",
+  "excluded": null,
+  "family_base": null
+ },
+ {
+  "id": "PURPLE_GIFT_TALISMAN",
+  "name": "Purple Gift Talisman",
+  "rarity": "EPIC",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 12
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Purple_Gift_Talisman",
+  "excluded": null,
+  "upgraded_from": "GOLD_GIFT_TALISMAN",
+  "family_base": "WHITE_GIFT_TALISMAN"
+ },
+ {
+  "id": "RAGGEDY_SHARK_TOOTH_NECKLACE",
+  "name": "Shark Tooth Talisman",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 3,
+   "Strength": 2
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Shark_Tooth_Talisman",
+  "excluded": null,
+  "upgraded_from": "RAZOR_SHARP_SHARK_TOOTH_NECKLACE",
+  "family_base": "RAGGEDY_SHARK_TOOTH_NECKLACE"
+ },
+ {
+  "id": "RAZOR_SHARP_SHARK_TOOTH_NECKLACE",
+  "name": "Shark Tooth Heirloom",
+  "rarity": "LEGENDARY",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 16,
+   "Strength": 10
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Shark_Tooth_Heirloom",
+  "excluded": null,
+  "family_base": "RAGGEDY_SHARK_TOOTH_NECKLACE"
+ },
+ {
+  "id": "REAPER_ORB",
+  "name": "Reaper Orb",
+  "rarity": "LEGENDARY",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 16
+  },
+  "abilities": [],
+  "requirements": [
+   "☠ Requires Zombie Slayer 8."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Reaper_Orb",
+  "excluded": null,
+  "family_base": null
+ },
+ {
+  "id": "RED_CLAW_ARTIFACT",
+  "name": "Red Claw Artifact",
+  "rarity": "EPIC",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 12,
+   "Crit Damage": 5
+  },
+  "abilities": [],
+  "requirements": [
+   "☠ Requires Wolf Slayer 5."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Red_Claw_Artifact",
+  "excluded": null,
+  "family_base": "RED_CLAW_TALISMAN"
+ },
+ {
+  "id": "RED_CLAW_RING",
+  "name": "Red Claw Ring",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8,
+   "Crit Damage": 3
+  },
+  "abilities": [],
+  "requirements": [
+   "☠ Requires Wolf Slayer 5."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Red_Claw_Ring",
+  "excluded": null,
+  "upgraded_from": "RED_CLAW_ARTIFACT",
+  "family_base": "RED_CLAW_TALISMAN"
+ },
+ {
+  "id": "RED_CLAW_TALISMAN",
+  "name": "Red Claw Talisman",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5,
+   "Crit Damage": 1
+  },
+  "abilities": [],
+  "requirements": [
+   "☠ Requires Wolf Slayer 1."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Red_Claw_Talisman",
+  "excluded": null,
+  "upgraded_from": "RED_CLAW_ARTIFACT",
+  "family_base": "RED_CLAW_TALISMAN"
+ },
+ {
+  "id": "RELIC_OF_COINS",
+  "name": "Relic of Coins",
+  "rarity": "EPIC",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 12
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Relic_of_Coins",
+  "excluded": null,
+  "family_base": "COIN_TALISMAN"
+ },
+ {
+  "id": "RESPIRATION_ARTIFACT",
+  "name": "Respiration Artifact",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8,
+   "Respiration": 15
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Respiration_Artifact",
+  "excluded": null,
+  "family_base": "RESPIRATION_TALISMAN"
+ },
+ {
+  "id": "RESPIRATION_RING",
+  "name": "Respiration Ring",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5,
+   "Respiration": 10
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Respiration_Ring",
+  "excluded": null,
+  "upgraded_from": "RESPIRATION_ARTIFACT",
+  "family_base": "RESPIRATION_TALISMAN"
+ },
+ {
+  "id": "RESPIRATION_TALISMAN",
+  "name": "Respiration Talisman",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 3,
+   "Respiration": 5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Respiration_Talisman",
+  "excluded": null,
+  "upgraded_from": "RESPIRATION_ARTIFACT",
+  "family_base": "RESPIRATION_TALISMAN"
+ },
+ {
+  "id": "RICH_CHOCOLATE_CHUNK",
+  "name": "Rich Chocolate Chunk",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Rich_Chocolate_Chunk",
+  "excluded": null,
+  "upgraded_from": "PRESTIGE_CHOCOLATE_REALM",
+  "family_base": "NIBBLE_CHOCOLATE_STICK"
+ },
+ {
+  "id": "RIFT_PRISM",
+  "name": "Rift Prism",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Rift_Prism",
+  "excluded": null,
+  "family_base": null
+ },
+ {
+  "id": "RING_OF_BROKEN_LOVE",
+  "name": "Ring of Broken Love",
+  "rarity": "LEGENDARY",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Rift Time": 80
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Ring_of_Broken_Love",
+  "excluded": null,
+  "family_base": null
+ },
+ {
+  "id": "RING_OF_COINS",
+  "name": "Ring of Coins",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Ring_of_Coins",
+  "excluded": null,
+  "upgraded_from": "RELIC_OF_COINS",
+  "family_base": "COIN_TALISMAN"
+ },
+ {
+  "id": "RING_OF_ETERNAL_LOVE",
+  "name": "Ring of Eternal Love",
+  "rarity": "LEGENDARY",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Rift Time": 80
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Ring_of_Eternal_Love",
+  "excluded": null,
+  "family_base": null
+ },
+ {
+  "id": "RING_POTION_AFFINITY",
+  "name": "Potion Affinity Ring",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Potion_Affinity_Ring",
+  "excluded": null,
+  "upgraded_from": "ARTIFACT_POTION_AFFINITY",
+  "family_base": "POTION_AFFINITY_TALISMAN"
+ },
+ {
+  "id": "RUNEBLADE_ARTIFACT",
+  "name": "Runeblade Artifact",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Runeblade_Artifact",
+  "excluded": null,
+  "family_base": "RUNEBLADE_TALISMAN"
+ },
+ {
+  "id": "RUNEBLADE_RING",
+  "name": "Runeblade Ring",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Runeblade_Ring",
+  "excluded": null,
+  "upgraded_from": "RUNEBLADE_ARTIFACT",
+  "family_base": "RUNEBLADE_TALISMAN"
+ },
+ {
+  "id": "RUNEBLADE_TALISMAN",
+  "name": "Runeblade Talisman",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 3
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Runeblade_Talisman",
+  "excluded": null,
+  "upgraded_from": "RUNEBLADE_ARTIFACT",
+  "family_base": "RUNEBLADE_TALISMAN"
+ },
+ {
+  "id": "RUNEBOOK",
+  "name": "Runebook",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 3
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Runebook",
+  "excluded": null,
+  "family_base": null
+ },
+ {
+  "id": "SAFETY_BADGE",
+  "name": "Safety Badge",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 3,
+   "Defense": 3,
+   "Intelligence": 1
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Safety_Badge",
+  "excluded": null,
+  "family_base": null
+ },
+ {
+  "id": "SATELITE",
+  "name": "Satelite",
+  "rarity": "LEGENDARY",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {},
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Bullet Time",
+    "trigger": null,
+    "description": "Slow down the loss of Rift Time by 20% in elevated areas."
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Satelite",
+  "excluded": null,
+  "family_base": null
+ },
+ {
+  "id": "SCARF_GRIMOIRE",
+  "name": "Scarf's Grimoire",
+  "rarity": "LEGENDARY",
+  "type": "DUNGEON ACCESSORY",
+  "category": "accessory",
+  "dungeon": true,
+  "stats": {
+   "Accessory Power": 16
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Scarf%27s_Grimoire",
+  "excluded": null,
+  "family_base": "SCARF_STUDIES"
+ },
+ {
+  "id": "SCARF_STUDIES",
+  "name": "Scarf's Studies",
+  "rarity": "RARE",
+  "type": "DUNGEON ACCESSORY",
+  "category": "accessory",
+  "dungeon": true,
+  "stats": {
+   "Accessory Power": 8
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Scarf%27s_Studies",
+  "excluded": null,
+  "upgraded_from": "SCARF_GRIMOIRE",
+  "family_base": "SCARF_STUDIES"
+ },
+ {
+  "id": "SCARF_THESIS",
+  "name": "Scarf's Thesis",
+  "rarity": "EPIC",
+  "type": "DUNGEON ACCESSORY",
+  "category": "accessory",
+  "dungeon": true,
+  "stats": {
+   "Accessory Power": 12
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Scarf%27s_Thesis",
+  "excluded": null,
+  "upgraded_from": "SCARF_GRIMOIRE",
+  "family_base": "SCARF_STUDIES"
+ },
+ {
+  "id": "SCAVENGER_ARTIFACT",
+  "name": "Scavenger Artifact",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Scavenger_Artifact",
+  "excluded": null,
+  "family_base": "SCAVENGER_TALISMAN"
+ },
+ {
+  "id": "SCAVENGER_RING",
+  "name": "Scavenger Ring",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Scavenger_Ring",
+  "excluded": null,
+  "upgraded_from": "SCAVENGER_ARTIFACT",
+  "family_base": "SCAVENGER_TALISMAN"
+ },
+ {
+  "id": "SCAVENGER_TALISMAN",
+  "name": "Scavenger Talisman",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 3
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Scavenger_Talisman",
+  "excluded": null,
+  "upgraded_from": "SCAVENGER_ARTIFACT",
+  "family_base": "SCAVENGER_TALISMAN"
+ },
+ {
+  "id": "SEAL_OF_THE_FAMILY",
+  "name": "Seal of the Family",
+  "rarity": "EPIC",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 12
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Seal_of_the_Family",
+  "excluded": null,
+  "family_base": "SHADY_RING"
+ },
+ {
+  "id": "SEAL_RING",
+  "name": "Seal Ring",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8,
+   "Sea Creature Chance": 1,
+   "Treasure Chance": 0.2
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Seal_Ring",
+  "excluded": null,
+  "family_base": "SEAL_TALISMAN"
+ },
+ {
+  "id": "SEAL_TALISMAN",
+  "name": "Seal Talisman",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5,
+   "Sea Creature Chance": 0.5,
+   "Treasure Chance": 0.1
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Seal_Talisman",
+  "excluded": null,
+  "upgraded_from": "SEAL_RING",
+  "family_base": "SEAL_TALISMAN"
+ },
+ {
+  "id": "SEA_CREATURE_ARTIFACT",
+  "name": "Sea Creature Artifact",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8,
+   "Sea Creature Chance": 0.3
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Sea_Creature_Artifact",
+  "excluded": null,
+  "family_base": "SEA_CREATURE_TALISMAN"
+ },
+ {
+  "id": "SEA_CREATURE_RING",
+  "name": "Sea Creature Ring",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5,
+   "Sea Creature Chance": 0.2
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Sea_Creature_Ring",
+  "excluded": null,
+  "upgraded_from": "SEA_CREATURE_ARTIFACT",
+  "family_base": "SEA_CREATURE_TALISMAN"
+ },
+ {
+  "id": "SEA_CREATURE_TALISMAN",
+  "name": "Sea Creature Talisman",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 3,
+   "Sea Creature Chance": 0.1
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Sea_Creature_Talisman",
+  "excluded": null,
+  "upgraded_from": "SEA_CREATURE_ARTIFACT",
+  "family_base": "SEA_CREATURE_TALISMAN"
+ },
+ {
+  "id": "SHADY_RING",
+  "name": "Shady Ring",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Shady_Ring",
+  "excluded": null,
+  "upgraded_from": "SEAL_OF_THE_FAMILY",
+  "family_base": "SHADY_RING"
+ },
+ {
+  "id": "SHARP_SHARK_TOOTH_NECKLACE",
+  "name": "Shark Tooth Relic",
+  "rarity": "EPIC",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 12,
+   "Strength": 8
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Shark_Tooth_Relic",
+  "excluded": null,
+  "upgraded_from": "RAZOR_SHARP_SHARK_TOOTH_NECKLACE",
+  "family_base": "RAGGEDY_SHARK_TOOTH_NECKLACE"
+ },
+ {
+  "id": "SHENS_REGALIA",
+  "name": "Shen's Regalia",
+  "rarity": "LEGENDARY",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 16
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Shen%27s_Regalia",
+  "excluded": null,
+  "family_base": null
+ },
+ {
+  "id": "SKELETON_TALISMAN",
+  "name": "Skeleton Talisman",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 3
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Skeleton_Talisman",
+  "excluded": null,
+  "family_base": null
+ },
+ {
+  "id": "SMALL_FISH_BOWL",
+  "name": "Small Fish Bowl",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 3
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Small_Fish_Bowl",
+  "excluded": null,
+  "upgraded_from": "LARGE_FISH_BOWL",
+  "family_base": "SMALL_FISH_BOWL"
+ },
+ {
+  "id": "SMOOTH_CHOCOLATE_BAR",
+  "name": "Smooth Chocolate Bar",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Smooth_Chocolate_Bar",
+  "excluded": null,
+  "upgraded_from": "PRESTIGE_CHOCOLATE_REALM",
+  "family_base": "NIBBLE_CHOCOLATE_STICK"
+ },
+ {
+  "id": "SOULFLOW_BATTERY",
+  "name": "Soulflow Battery",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8,
+   "Internalized": 0
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Overflow Mana",
+    "trigger": null,
+    "description": "When leaving combat, convert up to 4⸎ Soulflow into 400 Overflow Mana."
+   }
+  ],
+  "requirements": [
+   "☠ Requires Enderman Slayer 5."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Soulflow_Battery",
+  "excluded": null,
+  "upgraded_from": "SOULFLOW_SUPERCELL",
+  "family_base": "SOULFLOW_PILE"
+ },
+ {
+  "id": "SOULFLOW_PILE",
+  "name": "Soulflow Pile",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5,
+   "Internalized": 0
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Overflow Mana",
+    "trigger": null,
+    "description": "When leaving combat, convert up to 5⸎ Soulflow into 200 Overflow Mana."
+   }
+  ],
+  "requirements": [
+   "☠ Requires Enderman Slayer 2."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Soulflow_Pile",
+  "excluded": null,
+  "upgraded_from": "SOULFLOW_SUPERCELL",
+  "family_base": "SOULFLOW_PILE"
+ },
+ {
+  "id": "SOULFLOW_SUPERCELL",
+  "name": "Soulflow Supercell",
+  "rarity": "EPIC",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 12,
+   "Internalized": 0
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Overflow Mana",
+    "trigger": null,
+    "description": "When leaving combat, convert up to 4⸎ Soulflow into 600 Overflow Mana."
+   }
+  ],
+  "requirements": [
+   "☠ Requires Enderman Slayer 7."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Soulflow_Supercell",
+  "excluded": null,
+  "family_base": "SOULFLOW_PILE"
+ },
+ {
+  "id": "SOUL_CAMPFIRE_TALISMAN_1",
+  "name": "Soul Campfire Initiate Badge I",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 3
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Soul_Campfire_Badge",
+  "excluded": null,
+  "upgraded_from": "SOUL_CAMPFIRE_TALISMAN_29",
+  "family_base": "SOUL_CAMPFIRE_TALISMAN_1"
+ },
+ {
+  "id": "SOUL_CAMPFIRE_TALISMAN_10",
+  "name": "Soul Campfire Cultist Badge III",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Soul_Campfire_Badge",
+  "excluded": null,
+  "upgraded_from": "SOUL_CAMPFIRE_TALISMAN_29",
+  "family_base": "SOUL_CAMPFIRE_TALISMAN_1"
+ },
+ {
+  "id": "SOUL_CAMPFIRE_TALISMAN_11",
+  "name": "Soul Campfire Cultist Badge IV",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Soul_Campfire_Badge",
+  "excluded": null,
+  "upgraded_from": "SOUL_CAMPFIRE_TALISMAN_29",
+  "family_base": "SOUL_CAMPFIRE_TALISMAN_1"
+ },
+ {
+  "id": "SOUL_CAMPFIRE_TALISMAN_12",
+  "name": "Soul Campfire Cultist Badge V",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Soul_Campfire_Badge",
+  "excluded": null,
+  "upgraded_from": "SOUL_CAMPFIRE_TALISMAN_29",
+  "family_base": "SOUL_CAMPFIRE_TALISMAN_1"
+ },
+ {
+  "id": "SOUL_CAMPFIRE_TALISMAN_13",
+  "name": "Soul Campfire Scion Badge I",
+  "rarity": "EPIC",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 12
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Soul_Campfire_Badge",
+  "excluded": null,
+  "upgraded_from": "SOUL_CAMPFIRE_TALISMAN_29",
+  "family_base": "SOUL_CAMPFIRE_TALISMAN_1"
+ },
+ {
+  "id": "SOUL_CAMPFIRE_TALISMAN_14",
+  "name": "Soul Campfire Scion Badge II",
+  "rarity": "EPIC",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 12
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Soul_Campfire_Badge",
+  "excluded": null,
+  "upgraded_from": "SOUL_CAMPFIRE_TALISMAN_29",
+  "family_base": "SOUL_CAMPFIRE_TALISMAN_1"
+ },
+ {
+  "id": "SOUL_CAMPFIRE_TALISMAN_15",
+  "name": "Soul Campfire Scion Badge III",
+  "rarity": "EPIC",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 12
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Soul_Campfire_Badge",
+  "excluded": null,
+  "upgraded_from": "SOUL_CAMPFIRE_TALISMAN_29",
+  "family_base": "SOUL_CAMPFIRE_TALISMAN_1"
+ },
+ {
+  "id": "SOUL_CAMPFIRE_TALISMAN_16",
+  "name": "Soul Campfire Scion Badge IV",
+  "rarity": "EPIC",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 12
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Soul_Campfire_Badge",
+  "excluded": null,
+  "upgraded_from": "SOUL_CAMPFIRE_TALISMAN_29",
+  "family_base": "SOUL_CAMPFIRE_TALISMAN_1"
+ },
+ {
+  "id": "SOUL_CAMPFIRE_TALISMAN_17",
+  "name": "Soul Campfire Scion Badge V",
+  "rarity": "EPIC",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 12
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Soul_Campfire_Badge",
+  "excluded": null,
+  "upgraded_from": "SOUL_CAMPFIRE_TALISMAN_29",
+  "family_base": "SOUL_CAMPFIRE_TALISMAN_1"
+ },
+ {
+  "id": "SOUL_CAMPFIRE_TALISMAN_18",
+  "name": "Soul Campfire Scion Badge VI",
+  "rarity": "EPIC",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 12
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Soul_Campfire_Badge",
+  "excluded": null,
+  "upgraded_from": "SOUL_CAMPFIRE_TALISMAN_29",
+  "family_base": "SOUL_CAMPFIRE_TALISMAN_1"
+ },
+ {
+  "id": "SOUL_CAMPFIRE_TALISMAN_19",
+  "name": "Soul Campfire Scion Badge VII",
+  "rarity": "EPIC",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 12
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Soul_Campfire_Badge",
+  "excluded": null,
+  "upgraded_from": "SOUL_CAMPFIRE_TALISMAN_29",
+  "family_base": "SOUL_CAMPFIRE_TALISMAN_1"
+ },
+ {
+  "id": "SOUL_CAMPFIRE_TALISMAN_2",
+  "name": "Soul Campfire Initiate Badge II",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 3
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Soul_Campfire_Badge",
+  "excluded": null,
+  "upgraded_from": "SOUL_CAMPFIRE_TALISMAN_29",
+  "family_base": "SOUL_CAMPFIRE_TALISMAN_1"
+ },
+ {
+  "id": "SOUL_CAMPFIRE_TALISMAN_20",
+  "name": "Soul Campfire Scion Badge VIII",
+  "rarity": "EPIC",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 12
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Soul_Campfire_Badge",
+  "excluded": null,
+  "upgraded_from": "SOUL_CAMPFIRE_TALISMAN_29",
+  "family_base": "SOUL_CAMPFIRE_TALISMAN_1"
+ },
+ {
+  "id": "SOUL_CAMPFIRE_TALISMAN_21",
+  "name": "Soul Campfire God Badge I",
+  "rarity": "LEGENDARY",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 16,
+   "Mending": 2
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Soul_Campfire_Badge",
+  "excluded": null,
+  "upgraded_from": "SOUL_CAMPFIRE_TALISMAN_29",
+  "family_base": "SOUL_CAMPFIRE_TALISMAN_1"
+ },
+ {
+  "id": "SOUL_CAMPFIRE_TALISMAN_22",
+  "name": "Soul Campfire God Badge II",
+  "rarity": "LEGENDARY",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 16,
+   "Mending": 3
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Soul_Campfire_Badge",
+  "excluded": null,
+  "upgraded_from": "SOUL_CAMPFIRE_TALISMAN_29",
+  "family_base": "SOUL_CAMPFIRE_TALISMAN_1"
+ },
+ {
+  "id": "SOUL_CAMPFIRE_TALISMAN_23",
+  "name": "Soul Campfire God Badge III",
+  "rarity": "LEGENDARY",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 16,
+   "Mending": 4
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Soul_Campfire_Badge",
+  "excluded": null,
+  "upgraded_from": "SOUL_CAMPFIRE_TALISMAN_29",
+  "family_base": "SOUL_CAMPFIRE_TALISMAN_1"
+ },
+ {
+  "id": "SOUL_CAMPFIRE_TALISMAN_24",
+  "name": "Soul Campfire God Badge IV",
+  "rarity": "LEGENDARY",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 16,
+   "Mending": 5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Soul_Campfire_Badge",
+  "excluded": null,
+  "upgraded_from": "SOUL_CAMPFIRE_TALISMAN_29",
+  "family_base": "SOUL_CAMPFIRE_TALISMAN_1"
+ },
+ {
+  "id": "SOUL_CAMPFIRE_TALISMAN_25",
+  "name": "Soul Campfire God Badge V",
+  "rarity": "LEGENDARY",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 16,
+   "Mending": 6
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Soul_Campfire_Badge",
+  "excluded": null,
+  "upgraded_from": "SOUL_CAMPFIRE_TALISMAN_29",
+  "family_base": "SOUL_CAMPFIRE_TALISMAN_1"
+ },
+ {
+  "id": "SOUL_CAMPFIRE_TALISMAN_26",
+  "name": "Soul Campfire God Badge VI",
+  "rarity": "LEGENDARY",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 16,
+   "Mending": 7
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Soul_Campfire_Badge",
+  "excluded": null,
+  "upgraded_from": "SOUL_CAMPFIRE_TALISMAN_29",
+  "family_base": "SOUL_CAMPFIRE_TALISMAN_1"
+ },
+ {
+  "id": "SOUL_CAMPFIRE_TALISMAN_27",
+  "name": "Soul Campfire God Badge VII",
+  "rarity": "LEGENDARY",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 16,
+   "Mending": 8
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Soul_Campfire_Badge",
+  "excluded": null,
+  "upgraded_from": "SOUL_CAMPFIRE_TALISMAN_29",
+  "family_base": "SOUL_CAMPFIRE_TALISMAN_1"
+ },
+ {
+  "id": "SOUL_CAMPFIRE_TALISMAN_28",
+  "name": "Soul Campfire God Badge VIII",
+  "rarity": "LEGENDARY",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 16,
+   "Mending": 9
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Soul_Campfire_Badge",
+  "excluded": null,
+  "upgraded_from": "SOUL_CAMPFIRE_TALISMAN_29",
+  "family_base": "SOUL_CAMPFIRE_TALISMAN_1"
+ },
+ {
+  "id": "SOUL_CAMPFIRE_TALISMAN_29",
+  "name": "Soul Campfire God Badge IX",
+  "rarity": "LEGENDARY",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 16,
+   "Mending": 10
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Soul_Campfire_Badge",
+  "excluded": null,
+  "family_base": "SOUL_CAMPFIRE_TALISMAN_1"
+ },
+ {
+  "id": "SOUL_CAMPFIRE_TALISMAN_3",
+  "name": "Soul Campfire Initiate Badge III",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 3
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Soul_Campfire_Badge",
+  "excluded": null,
+  "upgraded_from": "SOUL_CAMPFIRE_TALISMAN_29",
+  "family_base": "SOUL_CAMPFIRE_TALISMAN_1"
+ },
+ {
+  "id": "SOUL_CAMPFIRE_TALISMAN_4",
+  "name": "Soul Campfire Adept Badge I",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Soul_Campfire_Badge",
+  "excluded": null,
+  "upgraded_from": "SOUL_CAMPFIRE_TALISMAN_29",
+  "family_base": "SOUL_CAMPFIRE_TALISMAN_1"
+ },
+ {
+  "id": "SOUL_CAMPFIRE_TALISMAN_5",
+  "name": "Soul Campfire Adept Badge II",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Soul_Campfire_Badge",
+  "excluded": null,
+  "upgraded_from": "SOUL_CAMPFIRE_TALISMAN_29",
+  "family_base": "SOUL_CAMPFIRE_TALISMAN_1"
+ },
+ {
+  "id": "SOUL_CAMPFIRE_TALISMAN_6",
+  "name": "Soul Campfire Adept Badge III",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Soul_Campfire_Badge",
+  "excluded": null,
+  "upgraded_from": "SOUL_CAMPFIRE_TALISMAN_29",
+  "family_base": "SOUL_CAMPFIRE_TALISMAN_1"
+ },
+ {
+  "id": "SOUL_CAMPFIRE_TALISMAN_7",
+  "name": "Soul Campfire Adept Badge IV",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Soul_Campfire_Badge",
+  "excluded": null,
+  "upgraded_from": "SOUL_CAMPFIRE_TALISMAN_29",
+  "family_base": "SOUL_CAMPFIRE_TALISMAN_1"
+ },
+ {
+  "id": "SOUL_CAMPFIRE_TALISMAN_8",
+  "name": "Soul Campfire Cultist Badge I",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Soul_Campfire_Badge",
+  "excluded": null,
+  "upgraded_from": "SOUL_CAMPFIRE_TALISMAN_29",
+  "family_base": "SOUL_CAMPFIRE_TALISMAN_1"
+ },
+ {
+  "id": "SOUL_CAMPFIRE_TALISMAN_9",
+  "name": "Soul Campfire Cultist Badge II",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Soul_Campfire_Badge",
+  "excluded": null,
+  "upgraded_from": "SOUL_CAMPFIRE_TALISMAN_29",
+  "family_base": "SOUL_CAMPFIRE_TALISMAN_1"
+ },
+ {
+  "id": "SPEED_ARTIFACT",
+  "name": "Speed Artifact",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8,
+   "Speed": 5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Speed_Artifact",
+  "excluded": null,
+  "upgraded_from": "SPEED_RELIC",
+  "family_base": "SPEED_TALISMAN"
+ },
+ {
+  "id": "SPEED_RELIC",
+  "name": "Speed Relic",
+  "rarity": "EPIC",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 12,
+   "Attack Speed": 1,
+   "Fishing Speed": 1,
+   "Mining Speed": 1,
+   "Speed": 7
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Speed_Relic",
+  "excluded": null,
+  "family_base": "SPEED_TALISMAN"
+ },
+ {
+  "id": "SPEED_RING",
+  "name": "Speed Ring",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5,
+   "Speed": 3
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Speed_Ring",
+  "excluded": null,
+  "upgraded_from": "SPEED_RELIC",
+  "family_base": "SPEED_TALISMAN"
+ },
+ {
+  "id": "SPEED_TALISMAN",
+  "name": "Speed Talisman",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 3,
+   "Speed": 1
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Speed_Talisman",
+  "excluded": null,
+  "upgraded_from": "SPEED_RELIC",
+  "family_base": "SPEED_TALISMAN"
+ },
+ {
+  "id": "SPIDER_ARTIFACT",
+  "name": "Spider Artifact",
+  "rarity": "EPIC",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 12
+  },
+  "abilities": [],
+  "requirements": [
+   "☠ Requires Spider Slayer 6."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Spider_Artifact",
+  "excluded": null,
+  "family_base": "SPIDER_TALISMAN"
+ },
+ {
+  "id": "SPIDER_RING",
+  "name": "Spider Ring",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8
+  },
+  "abilities": [],
+  "requirements": [
+   "☠ Requires Spider Slayer 1."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Spider_Ring",
+  "excluded": null,
+  "upgraded_from": "SPIDER_ARTIFACT",
+  "family_base": "SPIDER_TALISMAN"
+ },
+ {
+  "id": "SPIDER_TALISMAN",
+  "name": "Spider Talisman",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Spider_Talisman",
+  "excluded": null,
+  "upgraded_from": "SPIDER_ARTIFACT",
+  "family_base": "SPIDER_TALISMAN"
+ },
+ {
+  "id": "SPIKED_ATROCITY",
+  "name": "Spiked Atrocity",
+  "rarity": "EPIC",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 12
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Spiked_Atrocity",
+  "excluded": null,
+  "family_base": "BAIT_RING"
+ },
+ {
+  "id": "SQUASH_RING",
+  "name": "Squash Ring",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5,
+   "Wheat Fortune": 20,
+   "Carrot Fortune": 20,
+   "Potato Fortune": 20,
+   "Pumpkin Fortune": 20,
+   "Melon Slice Fortune": 20,
+   "Cocoa Beans Fortune": 20
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Squash_Ring",
+  "excluded": null,
+  "upgraded_from": "HELIANTHUS_RELIC",
+  "family_base": "CROPIE_TALISMAN"
+ },
+ {
+  "id": "STUDENT_STUDIES",
+  "name": "Student's Studies",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5,
+   "Trophy Chance": 2
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Adept Frog Collector."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Student%27s_Studies",
+  "excluded": null,
+  "upgraded_from": "PHD_GRIMOIRE",
+  "family_base": "APPLICANT_STATEMENT"
+ },
+ {
+  "id": "SUNSHINE_CRYSTAL",
+  "name": "Sunshine Crystal",
+  "rarity": "EPIC",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 12
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Sunshine_Crystal",
+  "excluded": null,
+  "family_base": "DAY_CRYSTAL"
+ },
+ {
+  "id": "SURVIVOR_CUBE",
+  "name": "Survivor Cube",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8,
+   "Vitality": 3
+  },
+  "abilities": [],
+  "requirements": [
+   "☠ Requires Spider Slayer 7."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Survivor_Cube",
+  "excluded": null,
+  "family_base": null
+ },
+ {
+  "id": "TARANTULA_RING",
+  "name": "Tarantula Ring",
+  "rarity": "LEGENDARY",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 16
+  },
+  "abilities": [],
+  "requirements": [
+   "☠ Requires Spider Slayer 7."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Tarantula_Ring",
+  "excluded": null,
+  "family_base": "TARANTULA_TALISMAN"
+ },
+ {
+  "id": "TARANTULA_TALISMAN",
+  "name": "Tarantula Talisman",
+  "rarity": "EPIC",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 12
+  },
+  "abilities": [],
+  "requirements": [
+   "☠ Requires Spider Slayer 6."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Tarantula_Talisman",
+  "excluded": null,
+  "upgraded_from": "TARANTULA_RING",
+  "family_base": "TARANTULA_TALISMAN"
+ },
+ {
+  "id": "TEST_BUCKET_PLEASE_IGNORE",
+  "name": "Test Bucket Please Ignore",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "True Defense": 0.5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Test_Bucket_Please_Ignore",
+  "excluded": null,
+  "family_base": null
+ },
+ {
+  "id": "TINY_DANCER",
+  "name": "Tiny Dancer",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Crit Damage": 1
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Tiny_Dancer",
+  "excluded": null,
+  "family_base": null
+ },
+ {
+  "id": "TITANIUM_ARTIFACT",
+  "name": "Titanium Artifact",
+  "rarity": "EPIC",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 12,
+   "Mining Speed": 45
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Heart of the Mountain Tier 4."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Titanium_Artifact",
+  "excluded": null,
+  "upgraded_from": "TITANIUM_RELIC",
+  "family_base": "TITANIUM_TALISMAN"
+ },
+ {
+  "id": "TITANIUM_RELIC",
+  "name": "Titanium Relic",
+  "rarity": "LEGENDARY",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 16,
+   "Mining Speed": 60
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Heart of the Mountain Tier 5."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Titanium_Relic",
+  "excluded": null,
+  "family_base": "TITANIUM_TALISMAN"
+ },
+ {
+  "id": "TITANIUM_RING",
+  "name": "Titanium Ring",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8,
+   "Mining Speed": 30
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Heart of the Mountain Tier 3."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Titanium_Ring",
+  "excluded": null,
+  "upgraded_from": "TITANIUM_RELIC",
+  "family_base": "TITANIUM_TALISMAN"
+ },
+ {
+  "id": "TITANIUM_TALISMAN",
+  "name": "Titanium Talisman",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5,
+   "Mining Speed": 15
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Heart of the Mountain Tier 2."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Titanium_Talisman",
+  "excluded": null,
+  "upgraded_from": "TITANIUM_RELIC",
+  "family_base": "TITANIUM_TALISMAN"
+ },
+ {
+  "id": "TORRHUS_ARTIFACT",
+  "name": "Torrhus Artifact",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8,
+   "Helix Fortune": 15
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Torrhus_Artifact",
+  "excluded": null,
+  "family_base": "TORRHUS_TALISMAN"
+ },
+ {
+  "id": "TORRHUS_RING",
+  "name": "Torrhus Ring",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5,
+   "Helix Fortune": 10
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Torrhus_Ring",
+  "excluded": null,
+  "upgraded_from": "TORRHUS_ARTIFACT",
+  "family_base": "TORRHUS_TALISMAN"
+ },
+ {
+  "id": "TORRHUS_TALISMAN",
+  "name": "Torrhus Talisman",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 3,
+   "Helix Fortune": 5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Torrhus_Talisman",
+  "excluded": null,
+  "upgraded_from": "TORRHUS_ARTIFACT",
+  "family_base": "TORRHUS_TALISMAN"
+ },
+ {
+  "id": "TRAPPER_CREST",
+  "name": "Trapper Crest",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 3,
+   "Collected": 0
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Trapper_Crest",
+  "excluded": null,
+  "family_base": null
+ },
+ {
+  "id": "TREASURE_ARTIFACT",
+  "name": "Treasure Artifact",
+  "rarity": "LEGENDARY",
+  "type": "DUNGEON ACCESSORY",
+  "category": "accessory",
+  "dungeon": true,
+  "stats": {
+   "Accessory Power": 16
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Treasure_Artifact",
+  "excluded": null,
+  "family_base": "TREASURE_TALISMAN"
+ },
+ {
+  "id": "TREASURE_RING",
+  "name": "Treasure Ring",
+  "rarity": "EPIC",
+  "type": "DUNGEON ACCESSORY",
+  "category": "accessory",
+  "dungeon": true,
+  "stats": {
+   "Accessory Power": 12
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Treasure_Ring",
+  "excluded": null,
+  "upgraded_from": "TREASURE_ARTIFACT",
+  "family_base": "TREASURE_TALISMAN"
+ },
+ {
+  "id": "TREASURE_TALISMAN",
+  "name": "Treasure Talisman",
+  "rarity": "RARE",
+  "type": "DUNGEON ACCESSORY",
+  "category": "accessory",
+  "dungeon": true,
+  "stats": {
+   "Accessory Power": 8
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Treasure_Talisman",
+  "excluded": null,
+  "upgraded_from": "TREASURE_ARTIFACT",
+  "family_base": "TREASURE_TALISMAN"
+ },
+ {
+  "id": "TWO_IQ_POINT",
+  "name": "Two IQ Points",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Two_IQ_Points",
+  "excluded": null,
+  "family_base": "IQ_POINT"
+ },
+ {
+  "id": "VACCINE_ARTIFACT",
+  "name": "Vaccine Artifact",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Vaccine_Artifact",
+  "excluded": null,
+  "family_base": "VACCINE_TALISMAN"
+ },
+ {
+  "id": "VACCINE_RING",
+  "name": "Vaccine Ring",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Vaccine_Ring",
+  "excluded": null,
+  "upgraded_from": "VACCINE_ARTIFACT",
+  "family_base": "VACCINE_TALISMAN"
+ },
+ {
+  "id": "VACCINE_TALISMAN",
+  "name": "Vaccine Talisman",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 3
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Vaccine_Talisman",
+  "excluded": null,
+  "upgraded_from": "VACCINE_ARTIFACT",
+  "family_base": "VACCINE_TALISMAN"
+ },
+ {
+  "id": "VAMPIRE_DENTIST_RELIC",
+  "name": "Vampire Dentist Relic",
+  "rarity": "LEGENDARY",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 16,
+   "Health Regen": 5,
+   "Vitality": 1
+  },
+  "abilities": [],
+  "requirements": [
+   "☠ Requires Vampire Slayer 5."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Vampire_Dentist_Relic",
+  "excluded": null,
+  "family_base": null
+ },
+ {
+  "id": "VILLAGE_TALISMAN",
+  "name": "Village Affinity Talisman",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 3
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Village_Affinity_Talisman",
+  "excluded": null,
+  "family_base": null
+ },
+ {
+  "id": "VOTER_BADGE",
+  "name": "Voter's Badge",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 3
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Voter%27s_Badge",
+  "excluded": null,
+  "upgraded_from": "VOTER_BADGE_SUPREME",
+  "family_base": "VOTER_BADGE"
+ },
+ {
+  "id": "VOTER_BADGE_ELITE",
+  "name": "Elite Voter's Badge",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Elite_Voter%27s_Badge",
+  "excluded": null,
+  "upgraded_from": "VOTER_BADGE_SUPREME",
+  "family_base": "VOTER_BADGE"
+ },
+ {
+  "id": "VOTER_BADGE_SUPREME",
+  "name": "Supreme Voter's Badge",
+  "rarity": "EPIC",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 12
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Supreme_Voter%27s_Badge",
+  "excluded": null,
+  "family_base": "VOTER_BADGE"
+ },
+ {
+  "id": "VOTER_BADGE_VIP",
+  "name": "VIP Voter's Badge",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/VIP_Voter%27s_Badge",
+  "excluded": null,
+  "upgraded_from": "VOTER_BADGE_SUPREME",
+  "family_base": "VOTER_BADGE"
+ },
+ {
+  "id": "WARDING_TRINKET",
+  "name": "Warding Trinket",
+  "rarity": "EPIC",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Rift Time": 40,
+   "Intelligence": 5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Warding_Trinket",
+  "excluded": null,
+  "family_base": null
+ },
+ {
+  "id": "WEDDING_RING_0",
+  "name": "Shiny Yellow Rock",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 3
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires quest progress!"
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Shiny_Yellow_Rock",
+  "excluded": null,
+  "upgraded_from": "WEDDING_RING_9",
+  "family_base": "WEDDING_RING_0"
+ },
+ {
+  "id": "WEDDING_RING_1",
+  "name": "Yellow Rock of Love",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 3
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires quest progress!"
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Yellow_Rock_of_Love",
+  "excluded": null,
+  "upgraded_from": "WEDDING_RING_9",
+  "family_base": "WEDDING_RING_0"
+ },
+ {
+  "id": "WEDDING_RING_2",
+  "name": "Mediocre Ring of Love",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires quest progress!"
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Mediocre_Ring_of_Love",
+  "excluded": null,
+  "upgraded_from": "WEDDING_RING_9",
+  "family_base": "WEDDING_RING_0"
+ },
+ {
+  "id": "WEDDING_RING_3",
+  "name": "Rubbish Ring of Love",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires quest progress!"
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Rubbish_Ring_of_Love",
+  "excluded": null,
+  "upgraded_from": "WEDDING_RING_9",
+  "family_base": "WEDDING_RING_0"
+ },
+ {
+  "id": "WEDDING_RING_4",
+  "name": "Modest Ring of Love",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires quest progress!"
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Modest_Ring_of_Love",
+  "excluded": null,
+  "upgraded_from": "WEDDING_RING_9",
+  "family_base": "WEDDING_RING_0"
+ },
+ {
+  "id": "WEDDING_RING_5",
+  "name": "Refined Ring of Love",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires quest progress!"
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Refined_Ring_of_Love",
+  "excluded": null,
+  "upgraded_from": "WEDDING_RING_9",
+  "family_base": "WEDDING_RING_0"
+ },
+ {
+  "id": "WEDDING_RING_6",
+  "name": "Classy Ring of Love",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires quest progress!"
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Classy_Ring_of_Love",
+  "excluded": null,
+  "upgraded_from": "WEDDING_RING_9",
+  "family_base": "WEDDING_RING_0"
+ },
+ {
+  "id": "WEDDING_RING_7",
+  "name": "Exquisite Ring of Love",
+  "rarity": "EPIC",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 12
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires quest progress!"
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Exquisite_Ring_of_Love",
+  "excluded": null,
+  "upgraded_from": "WEDDING_RING_9",
+  "family_base": "WEDDING_RING_0"
+ },
+ {
+  "id": "WEDDING_RING_8",
+  "name": "Invaluable Ring of Love",
+  "rarity": "EPIC",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 12
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires quest progress!"
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Invaluable_Ring_of_Love",
+  "excluded": null,
+  "upgraded_from": "WEDDING_RING_9",
+  "family_base": "WEDDING_RING_0"
+ },
+ {
+  "id": "WEDDING_RING_9",
+  "name": "Legendary Ring of Love",
+  "rarity": "LEGENDARY",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 16
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Legendary_Ring_of_Love",
+  "excluded": null,
+  "family_base": "WEDDING_RING_0"
+ },
+ {
+  "id": "WHITE_GIFT_TALISMAN",
+  "name": "White Gift Talisman",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 3
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/White_Gift_Talisman",
+  "excluded": null,
+  "upgraded_from": "GOLD_GIFT_TALISMAN",
+  "family_base": "WHITE_GIFT_TALISMAN"
+ },
+ {
+  "id": "WITCH_ARTIFACT",
+  "name": "Witch's Artifact",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8,
+   "Alchemy Wisdom": 1.5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Witch%27s_Artifact",
+  "excluded": null,
+  "family_base": "WITCH_TALISMAN"
+ },
+ {
+  "id": "WITCH_RING",
+  "name": "Witch's Ring",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5,
+   "Alchemy Wisdom": 1
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Witch%27s_Ring",
+  "excluded": null,
+  "upgraded_from": "WITCH_ARTIFACT",
+  "family_base": "WITCH_TALISMAN"
+ },
+ {
+  "id": "WITCH_TALISMAN",
+  "name": "Witch's Talisman",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 3,
+   "Alchemy Wisdom": 0.5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Witch%27s_Talisman",
+  "excluded": null,
+  "upgraded_from": "WITCH_ARTIFACT",
+  "family_base": "WITCH_TALISMAN"
+ },
+ {
+  "id": "WITHER_ARTIFACT",
+  "name": "Wither Artifact",
+  "rarity": "EPIC",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 12
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Wither_Artifact",
+  "excluded": null,
+  "upgraded_from": "WITHER_RELIC",
+  "family_base": "WITHER_ARTIFACT"
+ },
+ {
+  "id": "WITHER_RELIC",
+  "name": "Wither Relic",
+  "rarity": "LEGENDARY",
+  "type": "DUNGEON ACCESSORY",
+  "category": "accessory",
+  "dungeon": true,
+  "stats": {
+   "Accessory Power": 16
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Wither_Relic",
+  "excluded": null,
+  "family_base": "WITHER_ARTIFACT"
+ },
+ {
+  "id": "WOLF_PAW",
+  "name": "Wolf Paw",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5,
+   "Speed": 1
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Wolf_Paw",
+  "excluded": null,
+  "family_base": null
+ },
+ {
+  "id": "WOLF_RING",
+  "name": "Wolf Ring",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Wolf_Ring",
+  "excluded": null,
+  "family_base": "WOLF_TALISMAN"
+ },
+ {
+  "id": "WOLF_TALISMAN",
+  "name": "Wolf Talisman",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Wolf_Talisman",
+  "excluded": null,
+  "upgraded_from": "WOLF_RING",
+  "family_base": "WOLF_TALISMAN"
+ },
+ {
+  "id": "WOOD_TALISMAN",
+  "name": "Wood Affinity Talisman",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Wood_Affinity_Talisman",
+  "excluded": null,
+  "family_base": null
+ },
+ {
+  "id": "ZOMBIE_ARTIFACT",
+  "name": "Zombie Artifact",
+  "rarity": "RARE",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 8
+  },
+  "abilities": [],
+  "requirements": [
+   "☠ Requires Zombie Slayer 7."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Zombie_Artifact",
+  "excluded": null,
+  "family_base": "ZOMBIE_TALISMAN"
+ },
+ {
+  "id": "ZOMBIE_RING",
+  "name": "Zombie Ring",
+  "rarity": "UNCOMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 5
+  },
+  "abilities": [],
+  "requirements": [
+   "☠ Requires Zombie Slayer 2."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Zombie_Ring",
+  "excluded": null,
+  "upgraded_from": "ZOMBIE_ARTIFACT",
+  "family_base": "ZOMBIE_TALISMAN"
+ },
+ {
+  "id": "ZOMBIE_TALISMAN",
+  "name": "Zombie Talisman",
+  "rarity": "COMMON",
+  "type": "ACCESSORY",
+  "category": "accessory",
+  "dungeon": false,
+  "stats": {
+   "Accessory Power": 3
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Zombie_Talisman",
+  "excluded": null,
+  "upgraded_from": "ZOMBIE_ARTIFACT",
+  "family_base": "ZOMBIE_TALISMAN"
+ }
+]

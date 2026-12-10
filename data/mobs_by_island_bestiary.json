@@ -1,0 +1,354 @@
+{
+ "dynamic": {
+  "island": "Private Island",
+  "mobs": [
+   "Bat",
+   "Creeper",
+   "Enderman",
+   "Skeleton",
+   "Slime",
+   "Spider",
+   "Witch",
+   "Zombie"
+  ]
+ },
+ "hub": {
+  "island": "Hub",
+  "mobs": [
+   "Crypt Ghoul",
+   "Golden Ghoul",
+   "Graveyard Zombie",
+   "Old Wolf",
+   "Shiny Pig",
+   "Wolf",
+   "Zombie Villager"
+  ]
+ },
+ "farming_1": {
+  "island": "The Farming Islands",
+  "mobs": [
+   "Chicken",
+   "Cow",
+   "Mushroom Cow",
+   "Pig",
+   "Rabbit",
+   "Sheep"
+  ]
+ },
+ "combat_1": {
+  "island": "Spider's Den",
+  "mobs": [
+   "Arachne",
+   "Arachne's Brood",
+   "Arachne's Keeper",
+   "Broodmother",
+   "Dasher Spider",
+   "Flint Skeleton",
+   "Rain Slime",
+   "Silverfish",
+   "Spider Jockey",
+   "Splitter Spider",
+   "Voracious Spider",
+   "Weaver Spider"
+  ]
+ },
+ "combat_3": {
+  "island": "The End",
+  "mobs": [
+   "Dragon",
+   "Enderman",
+   "Endermite",
+   "End Stone Protector",
+   "Obsidian Defender",
+   "Voidling Extremist",
+   "Voidling Fanatic",
+   "Seer",
+   "Zealot"
+  ]
+ },
+ "crimson_isle": {
+  "island": "Crimson Isle",
+  "mobs": [
+   "Ashfang",
+   "Barbarian Duke X",
+   "Bladesoul",
+   "Blaze",
+   "Flaming Spider",
+   "Flare",
+   "Ghast",
+   "Kada Knight",
+   "Mage Outlaw",
+   "Magma Boss",
+   "Magma Cube",
+   "Magma Cube Rider",
+   "Matcho",
+   "Millennia-Aged Blaze",
+   "Mushroom Bull",
+   "Smoldering Blaze",
+   "Tentacle",
+   "Vanquisher",
+   "Wither Skeleton",
+   "Wither Spectre"
+  ]
+ },
+ "mining_2": {
+  "island": "Deep Caverns",
+  "mobs": [
+   "Emerald Slime",
+   "Lapis Zombie",
+   "Miner Skeleton",
+   "Miner Zombie",
+   "Redstone Pigman",
+   "Sneaky Creeper"
+  ]
+ },
+ "mining_3": {
+  "island": "Dwarven Mines",
+  "mobs": [
+   "Diamond Goblin",
+   "Ghost",
+   "Glacite Bowman",
+   "Glacite Caver",
+   "Glacite Mage",
+   "Glacite Mutt",
+   "Glacite Walker",
+   "Goblin",
+   "Goblin Raiders",
+   "Golden Goblin",
+   "Littlefoot",
+   "Powder Ghast",
+   "Star Sentry",
+   "Treasure Hoarder"
+  ]
+ },
+ "crystal_hollows": {
+  "island": "Crystal Hollows",
+  "mobs": [
+   "Automaton",
+   "Bal",
+   "Boss Corleone",
+   "Butterfly",
+   "Grunt",
+   "Key Guardian",
+   "Sludge",
+   "Thyst",
+   "Stoneworm",
+   "Yog"
+  ]
+ },
+ "foraging_1": {
+  "island": "The Park",
+  "mobs": [
+   "Howling Spirit",
+   "Pack Spirit",
+   "Soul of the Alpha"
+  ]
+ },
+ "foraging_2": {
+  "island": "Moonglade Marsh",
+  "mobs": [
+   "Azure",
+   "Bambuleaf",
+   "Birries",
+   "Bogged",
+   "Chill",
+   "Cod",
+   "Coralot",
+   "Dreadwing",
+   "Ent",
+   "Hewver",
+   "Hideonleaf",
+   "Honeyhog",
+   "Honeymite",
+   "Invisibug",
+   "Joydive",
+   "Lumisquid",
+   "Mochibear",
+   "Mossybit",
+   "Murkbat",
+   "Nessie",
+   "Phanflare",
+   "Phanpyre",
+   "Salmon",
+   "Shellwise",
+   "Spike",
+   "Stag Beetle",
+   "Stridersurfer",
+   "Tadgang",
+   "The Loch Emperor",
+   "Tidetot",
+   "Verdant",
+   "Wetwing",
+   "Woodlouse"
+  ]
+ },
+ "spooky_festival": {
+  "island": "Spooky Festival",
+  "mobs": [
+   "Crazy Witch",
+   "Headless Horseman",
+   "Phantom Spirit",
+   "Scary Jerry",
+   "Trick or Treater",
+   "Wither Gourd",
+   "Wraith"
+  ]
+ },
+ "mythological_creatures": {
+  "island": "Mythological Creatures",
+  "mobs": [
+   "Gaia Construct",
+   "Minos Champion",
+   "Minos Hunter",
+   "Minos Inquisitor",
+   "Minotaur",
+   "Siamese Lynx",
+   "Cretan Bull",
+   "Harpy",
+   "King Minos",
+   "Manticore",
+   "Sphinx",
+   "Stranded Nymph"
+  ]
+ },
+ "jerry": {
+  "island": "Jerry",
+  "mobs": [
+   "Blue Jerry",
+   "Golden Jerry",
+   "Green Jerry",
+   "Purple Jerry"
+  ]
+ },
+ "kuudra": {
+  "island": "Kuudra",
+  "mobs": [
+   "Blazing Golem",
+   "Blight",
+   "Dropship",
+   "Explosive Imp",
+   "Inferno Magma Cube",
+   "Kuudra Berserker",
+   "Kuudra Follower",
+   "Kuudra Knocker",
+   "Kuudra Landmine",
+   "Kuudra Slasher",
+   "Magma Follower",
+   "Wandering Blaze",
+   "Wither Sentry"
+  ]
+ },
+ "catacombs": {
+  "island": "Catacombs",
+  "mobs": [
+   "Angry Archaeologist",
+   "Bat",
+   "Cellar Spider",
+   "Lonely Spider",
+   "Crypt Dreadlord",
+   "Crypt Lurker",
+   "Crypt Souleater",
+   "Fels",
+   "Golem",
+   "King Midas",
+   "Lost Adventurer",
+   "Mimic",
+   "Scared Skeleton",
+   "Shadow Assassin",
+   "Skeleton Grunt",
+   "Skeleton Lord",
+   "Skeleton Master",
+   "Skeleton Soldier",
+   "Skeletor",
+   "Sniper",
+   "Super Archer",
+   "Super Tank Zombie",
+   "Tank Zombie",
+   "Terracotta",
+   "Undead",
+   "Undead Skeleton",
+   "Wither Guard",
+   "Wither Husk",
+   "Wither Miner",
+   "Withermancer",
+   "Zombie Commander",
+   "Zombie Grunt",
+   "Zombie Knight",
+   "Zombie Lord",
+   "Zombie Soldier"
+  ]
+ },
+ "garden": {
+  "island": "Garden",
+  "mobs": [
+   "Beetle",
+   "Cricket",
+   "Earthworm",
+   "Dragonfly",
+   "Field Mouse",
+   "Fly",
+   "Locust",
+   "Lunar Moth",
+   "Mite",
+   "Mosquito",
+   "Moth",
+   "Praying Mantis",
+   "Firefly",
+   "Rat",
+   "Slug",
+   "Timestalk Clone",
+   "Zombuddy"
+  ]
+ },
+ "lotus_atoll": {
+  "island": "Lotus Atoll",
+  "mobs": [
+   "Atoll Croaker",
+   "Drowned Captain",
+   "Flipflopper",
+   "Frog Prince",
+   "Lotum",
+   "Lotus Guardian",
+   "Lotusfish",
+   "Puddle Jumper",
+   "Seashine",
+   "Tewtil",
+   "gorF"
+  ]
+ },
+ "foraging_3": {
+  "island": "Torrhus Canyon",
+  "mobs": [
+   "Ant",
+   "Beeheemoth",
+   "Blue Jay",
+   "Brineling",
+   "Bunbun",
+   "Drybark",
+   "Dustybit",
+   "Ember",
+   "Firefox",
+   "Giant Isopod",
+   "Grizzly Bear",
+   "Groundhog",
+   "Haggard",
+   "Hideonsun",
+   "Hivethief",
+   "Honeybuzz",
+   "Mountain Goat",
+   "Pangolin",
+   "Parched",
+   "Pollendart",
+   "Puck",
+   "Queen Ant",
+   "Sepialot",
+   "Silkbreeze",
+   "Solar",
+   "Sprawl",
+   "Tiki",
+   "Timil",
+   "Torrid",
+   "Water Snake"
+  ]
+ }
+}

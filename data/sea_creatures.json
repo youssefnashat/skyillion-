@@ -1,0 +1,722 @@
+[
+ {
+  "name": "Night Squid",
+  "water_type": "PARK",
+  "rarity": "COMMON",
+  "fishing_xp": 270,
+  "rare": false,
+  "catch_message": "Pitch darkness reveals a Night Squid."
+ },
+ {
+  "name": "Agarimoo",
+  "water_type": "CHUMCAP",
+  "rarity": "RARE",
+  "fishing_xp": 80,
+  "rare": false,
+  "catch_message": "Your Chumcap Bucket trembles, it's an Agarimoo."
+ },
+ {
+  "name": "Carrot King",
+  "water_type": "CARROT",
+  "rarity": "RARE",
+  "fishing_xp": 810,
+  "rare": true,
+  "catch_message": "Is this even a fish? It's the Carrot King!"
+ },
+ {
+  "name": "Squid",
+  "water_type": "WATER",
+  "rarity": "COMMON",
+  "fishing_xp": 41,
+  "rare": false,
+  "catch_message": "A Squid appeared."
+ },
+ {
+  "name": "Sea Walker",
+  "water_type": "WATER",
+  "rarity": "COMMON",
+  "fishing_xp": 68,
+  "rare": false,
+  "catch_message": "You caught a Sea Walker."
+ },
+ {
+  "name": "Sea Guardian",
+  "water_type": "WATER",
+  "rarity": "COMMON",
+  "fishing_xp": 101,
+  "rare": false,
+  "catch_message": "You stumbled upon a Sea Guardian."
+ },
+ {
+  "name": "Sea Archer",
+  "water_type": "WATER",
+  "rarity": "UNCOMMON",
+  "fishing_xp": 169,
+  "rare": false,
+  "catch_message": "You reeled in a Sea Archer."
+ },
+ {
+  "name": "Rider of the Deep",
+  "water_type": "WATER",
+  "rarity": "UNCOMMON",
+  "fishing_xp": 270,
+  "rare": false,
+  "catch_message": "The Rider of the Deep has emerged."
+ },
+ {
+  "name": "Sea Witch",
+  "water_type": "WATER",
+  "rarity": "UNCOMMON",
+  "fishing_xp": null,
+  "rare": false,
+  "catch_message": "It looks like you've disrupted the Sea Witch's brewing session. Watch out, she's furious!"
+ },
+ {
+  "name": "Catfish",
+  "water_type": "WATER",
+  "rarity": "RARE",
+  "fishing_xp": 405,
+  "rare": false,
+  "catch_message": "Huh? A Catfish!"
+ },
+ {
+  "name": "Sea Leech",
+  "water_type": "WATER",
+  "rarity": "RARE",
+  "fishing_xp": 675,
+  "rare": false,
+  "catch_message": "Gross! A Sea Leech!"
+ },
+ {
+  "name": "Guardian Defender",
+  "water_type": "WATER",
+  "rarity": "EPIC",
+  "fishing_xp": 1013,
+  "rare": false,
+  "catch_message": "You've discovered a Guardian Defender of the sea."
+ },
+ {
+  "name": "Deep Sea Protector",
+  "water_type": "WATER",
+  "rarity": "EPIC",
+  "fishing_xp": 2721,
+  "rare": false,
+  "catch_message": "You have awoken the Deep Sea Protector, prepare for a battle!"
+ },
+ {
+  "name": "Water Hydra",
+  "water_type": "WATER",
+  "rarity": "LEGENDARY",
+  "fishing_xp": 4050,
+  "rare": true,
+  "catch_message": "The Water Hydra has come to test your strength."
+ },
+ {
+  "name": "Frozen Steve",
+  "water_type": "WINTER_ISLAND",
+  "rarity": "COMMON",
+  "fishing_xp": 101,
+  "rare": false,
+  "catch_message": "Frozen Steve fell into the pond long ago, never to resurface...until now!"
+ },
+ {
+  "name": "Frosty",
+  "water_type": "WINTER_ISLAND",
+  "rarity": "COMMON",
+  "fishing_xp": 203,
+  "rare": false,
+  "catch_message": "It's a snowman! He looks harmless."
+ },
+ {
+  "name": "Grinch",
+  "water_type": "WINTER_ISLAND",
+  "rarity": "UNCOMMON",
+  "fishing_xp": 405,
+  "rare": false,
+  "catch_message": "The Grinch stole Jerry's Gifts...get them back!"
+ },
+ {
+  "name": "Nutcracker",
+  "water_type": "WINTER_ISLAND",
+  "rarity": "EPIC",
+  "fishing_xp": 950,
+  "rare": false,
+  "catch_message": "You found a forgotten Nutcracker laying beneath the ice."
+ },
+ {
+  "name": "Yeti",
+  "water_type": "WINTER_ISLAND",
+  "rarity": "LEGENDARY",
+  "fishing_xp": 4050,
+  "rare": true,
+  "catch_message": "What is this creature!?"
+ },
+ {
+  "name": "Reindrake",
+  "water_type": "WINTER_ISLAND",
+  "rarity": "MYTHIC",
+  "fishing_xp": 0,
+  "rare": true,
+  "catch_message": "A Reindrake forms from the depths."
+ },
+ {
+  "name": "Scarecrow",
+  "water_type": "SPOOKY",
+  "rarity": "COMMON",
+  "fishing_xp": 420,
+  "rare": false,
+  "catch_message": "Phew! It's only a Scarecrow."
+ },
+ {
+  "name": "Nightmare",
+  "water_type": "SPOOKY",
+  "rarity": "RARE",
+  "fishing_xp": 820,
+  "rare": false,
+  "catch_message": "You hear trotting from beneath the waves, you caught a Nightmare."
+ },
+ {
+  "name": "Werewolf",
+  "water_type": "SPOOKY",
+  "rarity": "EPIC",
+  "fishing_xp": 1235,
+  "rare": false,
+  "catch_message": "It must be a full moon, a Werewolf appears."
+ },
+ {
+  "name": "Phantom Fisher",
+  "water_type": "SPOOKY",
+  "rarity": "LEGENDARY",
+  "fishing_xp": 2525,
+  "rare": true,
+  "catch_message": "The spirit of a long lost Phantom Fisher has come to haunt you."
+ },
+ {
+  "name": "Grim Reaper",
+  "water_type": "SPOOKY",
+  "rarity": "LEGENDARY",
+  "fishing_xp": 3950,
+  "rare": true,
+  "catch_message": "This can't be! The manifestation of death himself!"
+ },
+ {
+  "name": "Jumpin' Jack",
+  "water_type": "SPOOKY",
+  "rarity": "COMMON",
+  "fishing_xp": 210,
+  "rare": false,
+  "catch_message": "Watch out! It's Jumpin' Jack."
+ },
+ {
+  "name": "Nurse Shark",
+  "water_type": "SHARK",
+  "rarity": "COMMON",
+  "fishing_xp": 405,
+  "rare": false,
+  "catch_message": "A tiny fin emerges from the water, you've caught a Nurse Shark."
+ },
+ {
+  "name": "Blue Shark",
+  "water_type": "SHARK",
+  "rarity": "UNCOMMON",
+  "fishing_xp": 810,
+  "rare": false,
+  "catch_message": "You spot a fin as blue as the water it came from, it's a Blue Shark."
+ },
+ {
+  "name": "Tiger Shark",
+  "water_type": "SHARK",
+  "rarity": "EPIC",
+  "fishing_xp": 1013,
+  "rare": false,
+  "catch_message": "A striped beast bounds from the depths, the wild Tiger Shark!"
+ },
+ {
+  "name": "Great White Shark",
+  "water_type": "SHARK",
+  "rarity": "LEGENDARY",
+  "fishing_xp": 2025,
+  "rare": true,
+  "catch_message": "Hide no longer, a Great White Shark has tracked your scent and thirsts for your blood!"
+ },
+ {
+  "name": "Oasis Sheep",
+  "water_type": "OASIS",
+  "rarity": "UNCOMMON",
+  "fishing_xp": 0,
+  "rare": false,
+  "catch_message": "An Oasis Sheep appears from the water."
+ },
+ {
+  "name": "Oasis Rabbit",
+  "water_type": "OASIS",
+  "rarity": "UNCOMMON",
+  "fishing_xp": 0,
+  "rare": false,
+  "catch_message": "An Oasis Rabbit appears from the water."
+ },
+ {
+  "name": "Small Mithril Grubber",
+  "water_type": "ABANDONED_QUARRY",
+  "rarity": "UNCOMMON",
+  "fishing_xp": 245,
+  "rare": false,
+  "catch_message": "A leech of the mines surfaces... you've caught a Mithril Grubber."
+ },
+ {
+  "name": "Medium Mithril Grubber",
+  "water_type": "ABANDONED_QUARRY",
+  "rarity": "UNCOMMON",
+  "fishing_xp": 245,
+  "rare": false,
+  "catch_message": "A leech of the mines surfaces... you've caught a Medium Mithril Grubber."
+ },
+ {
+  "name": "Large Mithril Grubber",
+  "water_type": "ABANDONED_QUARRY",
+  "rarity": "UNCOMMON",
+  "fishing_xp": 245,
+  "rare": false,
+  "catch_message": "A leech of the mines surfaces... you've caught a Large Mithril Grubber."
+ },
+ {
+  "name": "Bloated Mithril Grubber",
+  "water_type": "ABANDONED_QUARRY",
+  "rarity": "UNCOMMON",
+  "fishing_xp": 245,
+  "rare": false,
+  "catch_message": "A leech of the mines surfaces... you've caught a Bloated Mithril Grubber."
+ },
+ {
+  "name": "Lava Blaze",
+  "water_type": "MAGMA_FIELDS",
+  "rarity": "RARE",
+  "fishing_xp": 548,
+  "rare": false,
+  "catch_message": "A Lava Blaze has surfaced from the depths!"
+ },
+ {
+  "name": "Lava Pigman",
+  "water_type": "MAGMA_FIELDS",
+  "rarity": "RARE",
+  "fishing_xp": 568,
+  "rare": false,
+  "catch_message": "A Lava Pigman arose from the depths!"
+ },
+ {
+  "name": "Flaming Worm",
+  "water_type": "LAVA_PRECURSOR",
+  "rarity": "RARE",
+  "fishing_xp": 240,
+  "rare": false,
+  "catch_message": "A Flaming Worm surfaces from the depths!"
+ },
+ {
+  "name": "Water Worm",
+  "water_type": "GOBLIN_BURROWS",
+  "rarity": "RARE",
+  "fishing_xp": 240,
+  "rare": false,
+  "catch_message": "A Water Worm surfaces!"
+ },
+ {
+  "name": "Poisoned Water Worm",
+  "water_type": "GOBLIN_BURROWS",
+  "rarity": "RARE",
+  "fishing_xp": 270,
+  "rare": false,
+  "catch_message": "A Poisoned Water Worm surfaces!"
+ },
+ {
+  "name": "Abyssal Miner",
+  "water_type": "WATER_CRYSTAL_HOLLOWS",
+  "rarity": "LEGENDARY",
+  "fishing_xp": 770,
+  "rare": true,
+  "catch_message": "An Abyssal Miner breaks out of the water!"
+ },
+ {
+  "name": "Moogma",
+  "water_type": "LAVA_CRIMSON_ISLE",
+  "rarity": "RARE",
+  "fishing_xp": 950,
+  "rare": false,
+  "catch_message": "You hear a faint Moo from the lava... A Moogma appears."
+ },
+ {
+  "name": "Magma Slug",
+  "water_type": "LAVA_CRIMSON_ISLE",
+  "rarity": "RARE",
+  "fishing_xp": 730,
+  "rare": false,
+  "catch_message": "From beneath the lava appears a Magma Slug."
+ },
+ {
+  "name": "Baby Magma Slug",
+  "water_type": "LAVA_CRIMSON_ISLE",
+  "rarity": "RARE",
+  "fishing_xp": 730,
+  "rare": false,
+  "catch_message": null
+ },
+ {
+  "name": "Pyroclastic Worm",
+  "water_type": "LAVA_CRIMSON_ISLE",
+  "rarity": "RARE",
+  "fishing_xp": 1100,
+  "rare": false,
+  "catch_message": "You feel the heat radiating as a Pyroclastic Worm surfaces."
+ },
+ {
+  "name": "Lava Flame",
+  "water_type": "LAVA_CRIMSON_ISLE",
+  "rarity": "RARE",
+  "fishing_xp": 2100,
+  "rare": false,
+  "catch_message": "A Lava Flame flies out from beneath the lava."
+ },
+ {
+  "name": "Fire Eel",
+  "water_type": "LAVA_CRIMSON_ISLE",
+  "rarity": "RARE",
+  "fishing_xp": 2200,
+  "rare": false,
+  "catch_message": "A Fire Eel slithers out from the depths."
+ },
+ {
+  "name": "Lava Leech",
+  "water_type": "LAVA_CRIMSON_ISLE",
+  "rarity": "RARE",
+  "fishing_xp": 1400,
+  "rare": false,
+  "catch_message": "A small but fearsome Lava Leech emerges."
+ },
+ {
+  "name": "Taurus",
+  "water_type": "LAVA_CRIMSON_ISLE",
+  "rarity": "RARE",
+  "fishing_xp": 4300,
+  "rare": false,
+  "catch_message": "Taurus and his steed emerge."
+ },
+ {
+  "name": "Thunder",
+  "water_type": "LAVA_CRIMSON_ISLE",
+  "rarity": "MYTHIC",
+  "fishing_xp": 12000,
+  "rare": true,
+  "catch_message": "You hear a massive rumble as Thunder emerges."
+ },
+ {
+  "name": "Lord Jawbus",
+  "water_type": "LAVA_CRIMSON_ISLE",
+  "rarity": "MYTHIC",
+  "fishing_xp": 40000,
+  "rare": true,
+  "catch_message": "You have angered a legendary creature... Lord Jawbus has arrived."
+ },
+ {
+  "name": "Plhlegblast",
+  "water_type": "PLHLEGBLAST",
+  "rarity": "MYTHIC",
+  "fishing_xp": 5000,
+  "rare": true,
+  "catch_message": "WOAH! A Plhlegblast appeared."
+ },
+ {
+  "name": "Trash Gobbler",
+  "water_type": "BACKWATER_BAYOU",
+  "rarity": "COMMON",
+  "fishing_xp": 175,
+  "rare": false,
+  "catch_message": "The Trash Gobbler is hungry for you!"
+ },
+ {
+  "name": "Banshee",
+  "water_type": "BACKWATER_BAYOU",
+  "rarity": "RARE",
+  "fishing_xp": 1000,
+  "rare": false,
+  "catch_message": "The desolate wail of a Banshee breaks the silence."
+ },
+ {
+  "name": "Alligator",
+  "water_type": "BACKWATER_BAYOU",
+  "rarity": "LEGENDARY",
+  "fishing_xp": 1250,
+  "rare": true,
+  "catch_message": "A long snout breaks the surface of the water. It's an Alligator!"
+ },
+ {
+  "name": "Dumpster Diver",
+  "water_type": "BACKWATER_BAYOU",
+  "rarity": "UNCOMMON",
+  "fishing_xp": 250,
+  "rare": false,
+  "catch_message": "A Dumpster Diver has emerged from the swamp!"
+ },
+ {
+  "name": "Bayou Sludge",
+  "water_type": "BACKWATER_BAYOU",
+  "rarity": "EPIC",
+  "fishing_xp": 1000,
+  "rare": false,
+  "catch_message": "A swampy mass of slime emerges, the Bayou Sludge!"
+ },
+ {
+  "name": "Titanoboa",
+  "water_type": "BACKWATER_BAYOU",
+  "rarity": "MYTHIC",
+  "fishing_xp": 4500,
+  "rare": true,
+  "catch_message": "A massive Titanoboa surfaces. Its body stretches as far as the eye can see."
+ },
+ {
+  "name": "Ragnarok",
+  "water_type": "LAVA_HOTSPOT",
+  "rarity": "MYTHIC",
+  "fishing_xp": 20000,
+  "rare": true,
+  "catch_message": "The sky darkens and the air thickens. The end times are upon us: Ragnarok is here."
+ },
+ {
+  "name": "Volcanic Snail",
+  "water_type": "LAVA_HOTSPOT",
+  "rarity": "UNCOMMON",
+  "fishing_xp": 0,
+  "rare": false,
+  "catch_message": "You feel a burning sensation as you reel in a Volcanic Snail!"
+ },
+ {
+  "name": "Fireproof Witch",
+  "water_type": "LAVA_HOTSPOT",
+  "rarity": "RARE",
+  "fishing_xp": 1250,
+  "rare": false,
+  "catch_message": "Trouble's brewing, it's a Fireproof Witch!"
+ },
+ {
+  "name": "Fried Chicken",
+  "water_type": "LAVA_HOTSPOT",
+  "rarity": "COMMON",
+  "fishing_xp": 400,
+  "rare": false,
+  "catch_message": "Smells of burning. Must be a Fried Chicken."
+ },
+ {
+  "name": "Magma Pillar",
+  "water_type": "LAVA_HOTSPOT",
+  "rarity": "EPIC",
+  "fishing_xp": 0,
+  "rare": false,
+  "catch_message": "A Magma Pillar rises from the lava."
+ },
+ {
+  "name": "Fiery Scuttler",
+  "water_type": "LAVA_HOTSPOT",
+  "rarity": "LEGENDARY",
+  "fishing_xp": 15000,
+  "rare": true,
+  "catch_message": "A Fiery Scuttler inconspicuously waddles up to you, friends in tow."
+ },
+ {
+  "name": "Wiki Tiki",
+  "water_type": "WATER_HOTSPOT",
+  "rarity": "MYTHIC",
+  "fishing_xp": 7500,
+  "rare": true,
+  "catch_message": "The water bubbles and froths. A massive form emerges- you have disturbed the Wiki Tiki! You shall pay the price."
+ },
+ {
+  "name": "Blue Ringed Octopus",
+  "water_type": "WATER_HOTSPOT",
+  "rarity": "LEGENDARY",
+  "fishing_xp": 5000,
+  "rare": true,
+  "catch_message": "A garish set of tentacles arise. It's a Blue Ringed Octopus!"
+ },
+ {
+  "name": "Snapping Turtle",
+  "water_type": "WATER_HOTSPOT",
+  "rarity": "RARE",
+  "fishing_xp": 500,
+  "rare": false,
+  "catch_message": "A Snapping Turtle is coming your way, and it's ANGRY!"
+ },
+ {
+  "name": "Frog Man",
+  "water_type": "WATER_HOTSPOT",
+  "rarity": "COMMON",
+  "fishing_xp": 200,
+  "rare": false,
+  "catch_message": "Is it a frog? Is it a man? Well, yes, sorta, IT'S FROG MAN!!!!!!"
+ },
+ {
+  "name": "Inkling",
+  "water_type": "WATER_HOTSPOT",
+  "rarity": "UNCOMMON",
+  "fishing_xp": 0,
+  "rare": false,
+  "catch_message": "You get an inkling that you've caught... an Inkling!"
+ },
+ {
+  "name": "Manta Ray",
+  "water_type": "WATER_HOTSPOT",
+  "rarity": "EPIC",
+  "fishing_xp": 0,
+  "rare": false,
+  "catch_message": "A majestic creature rises from the water. It's a Manta Ray."
+ },
+ {
+  "name": "Wetwing",
+  "water_type": "MOONGLADE_MARSH",
+  "rarity": "UNCOMMON",
+  "fishing_xp": 0,
+  "rare": false,
+  "catch_message": "Look! A Wetwing emerges!"
+ },
+ {
+  "name": "Ent",
+  "water_type": "MOONGLADE_MARSH",
+  "rarity": "EPIC",
+  "fishing_xp": 0,
+  "rare": false,
+  "catch_message": "You've hooked an Ent, as ancient as the forest itself."
+ },
+ {
+  "name": "Tadgang",
+  "water_type": "MOONGLADE_MARSH",
+  "rarity": "RARE",
+  "fishing_xp": 0,
+  "rare": false,
+  "catch_message": "A gang of Liltads!"
+ },
+ {
+  "name": "Bogged",
+  "water_type": "MOONGLADE_MARSH",
+  "rarity": "COMMON",
+  "fishing_xp": 225,
+  "rare": false,
+  "catch_message": "You've hooked a Bogged!"
+ },
+ {
+  "name": "Stridersurfer",
+  "water_type": "MOONGLADE_MARSH",
+  "rarity": "RARE",
+  "fishing_xp": 0,
+  "rare": false,
+  "catch_message": "You caught a Stridersurfer."
+ },
+ {
+  "name": "The Loch Emperor",
+  "water_type": "MOONGLADE_MARSH",
+  "rarity": "LEGENDARY",
+  "fishing_xp": 3375,
+  "rare": true,
+  "catch_message": "The Loch Emperor arises from the depths."
+ },
+ {
+  "name": "Nessie",
+  "water_type": "MOONGLADE_MARSH",
+  "rarity": "MYTHIC",
+  "fishing_xp": 7500,
+  "rare": true,
+  "catch_message": "You've caused a disturbance in the loch. Could it be... Nessie?"
+ },
+ {
+  "name": "Atoll Croaker",
+  "water_type": "LOTUS_ATOLL",
+  "rarity": "COMMON",
+  "fishing_xp": 0,
+  "rare": false,
+  "catch_message": "An inquisitive Atoll Croaker takes the bait!"
+ },
+ {
+  "name": "Lotus Guardian",
+  "water_type": "LOTUS_ATOLL",
+  "rarity": "UNCOMMON",
+  "fishing_xp": 0,
+  "rare": false,
+  "catch_message": "A Lotus Guardian emerges, ready to protect the Atoll."
+ },
+ {
+  "name": "gorF",
+  "water_type": "LOTUS_ATOLL",
+  "rarity": "RARE",
+  "fishing_xp": 0,
+  "rare": false,
+  "catch_message": "What even is that?! A... gorF?"
+ },
+ {
+  "name": "Drowned Captain",
+  "water_type": "LOTUS_ATOLL",
+  "rarity": "EPIC",
+  "fishing_xp": 0,
+  "rare": false,
+  "catch_message": "A Drowned Captain takes hold of your bobber!"
+ },
+ {
+  "name": "Puddle Jumper",
+  "water_type": "LOTUS_ATOLL",
+  "rarity": "LEGENDARY",
+  "fishing_xp": 0,
+  "rare": true,
+  "catch_message": "A Puddle Jumper is preparing for liftoff—cast your rod into it and hold on tight!"
+ },
+ {
+  "name": "Frog Prince",
+  "water_type": "LOTUS_ATOLL",
+  "rarity": "MYTHIC",
+  "fishing_xp": 0,
+  "rare": true,
+  "catch_message": "Bow down before the Frog Prince... or pay the hefty price!"
+ },
+ {
+  "name": "Haggard",
+  "water_type": "TORRHUS_CANYON",
+  "rarity": "COMMON",
+  "fishing_xp": 0,
+  "rare": false,
+  "catch_message": "A Haggard stumbles to the shore, ready for a fight!"
+ },
+ {
+  "name": "Brineling",
+  "water_type": "TORRHUS_CANYON",
+  "rarity": "UNCOMMON",
+  "fishing_xp": 0,
+  "rare": false,
+  "catch_message": "A Brineling interrupts you with a stream of bubbles!"
+ },
+ {
+  "name": "Sprawl",
+  "water_type": "TORRHUS_CANYON",
+  "rarity": "RARE",
+  "fishing_xp": 0,
+  "rare": false,
+  "catch_message": "A Sprawl emerges from the blue, and it's looking for you!"
+ },
+ {
+  "name": "Torrid",
+  "water_type": "TORRHUS_CANYON",
+  "rarity": "EPIC",
+  "fishing_xp": 0,
+  "rare": false,
+  "catch_message": "The laughter of a Torrid echoes through the air."
+ },
+ {
+  "name": "Silkbreeze",
+  "water_type": "TORRHUS_CANYON",
+  "rarity": "LEGENDARY",
+  "fishing_xp": 0,
+  "rare": true,
+  "catch_message": "Something zips through the air - it's a Silkbreeze!"
+ },
+ {
+  "name": "Giant Isopod",
+  "water_type": "TORRHUS_CANYON",
+  "rarity": "MYTHIC",
+  "fishing_xp": 0,
+  "rare": true,
+  "catch_message": "A Giant Isopod was dredged up from the depths!"
+ }
+]

@@ -1,0 +1,374 @@
+[
+ {
+  "id": "AATROX_MAYOR_MONSTER",
+  "name": "Aatrox",
+  "special": false,
+  "perks": [
+   {
+    "name": "Slayer XP Buff",
+    "description": "Earn 25% more Slayer XP."
+   },
+   {
+    "name": "Pathfinder",
+    "description": "Gain +20 Magic Find, doubled on Slayer Bosses."
+   },
+   {
+    "name": "SLASHED Pricing",
+    "description": "Starting slayer quests is half price."
+   }
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Aatrox",
+  "status": "regular candidate",
+  "note": "Aatrox (Mayor)"
+ },
+ {
+  "id": "BARRY_MAYOR_MONSTER",
+  "name": "Barry",
+  "special": false,
+  "perks": [
+   {
+    "name": "Magic XP Boost",
+    "description": "Gain 15% more Enchanting and Alchemy XP."
+   },
+   {
+    "name": "Arcane Catalyst",
+    "description": "Spells deal 15% increased ❁damage."
+   },
+   {
+    "name": "Astral Negotiator",
+    "description": "Enchanting and anvils costs -15% less experience."
+   },
+   {
+    "name": "Secret Bonus",
+    "description": "Gain +2 Clicks in Superpairs Experiments"
+   },
+   {
+    "name": "Secret Bonus",
+    "description": "All abilities cost 15% less ✎Mana"
+   },
+   {
+    "name": "Secret Bonus",
+    "description": "Gain 1✯Magic Find for every year that Barry has not been elected (max 20)"
+   }
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Barry_the_Wizard",
+  "status": "Historical content (Candidate Barry)",
+  "note": "Barry (Retired Mayor)"
+ },
+ {
+  "id": "COLE_MAYOR_MONSTER",
+  "name": "Cole",
+  "special": false,
+  "perks": [
+   {
+    "name": "Prospection",
+    "description": "Mining minions work 25% faster."
+   },
+   {
+    "name": "Mining XP Buff",
+    "description": "Get +60☯ Mining Wisdom on public islands."
+   },
+   {
+    "name": "Mining Fiesta",
+    "description": "Gain +25☯ Mining Wisdom, +25% Mining Fortune, and collect Refined Minerals and Glossy Gemstones from mining!"
+   },
+   {
+    "name": "Molten Forge",
+    "description": "Decrease the time it takes to forge items by 25%."
+   }
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Cole_the_Miner",
+  "status": "regular candidate",
+  "note": "Cole (Mayor)"
+ },
+ {
+  "id": "DANTE_SPECIAL_MAYOR_MONSTER",
+  "name": "Dante",
+  "special": true,
+  "perks": [
+   {
+    "name": "Special Candidate",
+    "description": ""
+   },
+   {
+    "name": "Order",
+    "description": "Establish order."
+   },
+   {
+    "name": "Security",
+    "description": "Strengthen security."
+   },
+   {
+    "name": "Freedom",
+    "description": "Freedom from fear."
+   },
+   {
+    "name": "This is a SPECIAL candidate!",
+    "description": "It probably never appears again!"
+   }
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Dante",
+  "status": "Historical content (The Uprising event mayor)",
+  "note": "Dante (Mayor)"
+ },
+ {
+  "id": "DERPY_SPECIAL_MAYOR_MONSTER",
+  "name": "Derpy",
+  "special": true,
+  "perks": [
+   {
+    "name": "Special Candidate",
+    "description": ""
+   },
+   {
+    "name": "QUAD TAXES!!!",
+    "description": "Pay 4x the normal amount of taxes!"
+   },
+   {
+    "name": "TURBO MINIONS!!!",
+    "description": "Minions have double the output!"
+   },
+   {
+    "name": "DOUBLE MOBS HP!!!",
+    "description": "ALL monsters have double ❤Health!"
+   },
+   {
+    "name": "MOAR SKILLZ!!!",
+    "description": "Gain +50% more skill experience!"
+   },
+   {
+    "name": "This is a SPECIAL candidate!",
+    "description": "It rarely appears!"
+   }
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Derpy",
+  "status": "special mayor (elected only in special years)",
+  "note": "Derpy (Mayor)"
+ },
+ {
+  "id": "DIANA_MAYOR_MONSTER",
+  "name": "Diana",
+  "special": false,
+  "perks": [
+   {
+    "name": "Huntress' Intuition",
+    "description": "Gain +10❃ Tracking."
+   },
+   {
+    "name": "Mythological Ritual",
+    "description": "Mayor Diana will sell the Griffin Pet, which lets you find Mythological Creatures and tons of unique items."
+   },
+   {
+    "name": "Pet XP Buff",
+    "description": "Gain 35% more pet XP."
+   },
+   {
+    "name": "Sharing is Caring",
+    "description": "Unlocks 2 more Exp Share slots in your pets menu and increases the Exp Share rate by +10%!"
+   }
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Diana",
+  "status": "regular candidate",
+  "note": "Diana (Mayor)"
+ },
+ {
+  "id": "DIAZ_MAYOR_MONSTER",
+  "name": "Diaz",
+  "special": false,
+  "perks": [
+   {
+    "name": "Stock Exchange",
+    "description": "Participate in the Stonks Auction for a chance to win Stock of Stonks! Trade them for extravagant items at the Trade Center."
+   },
+   {
+    "name": "Volume Trading",
+    "description": "The available item quantity per Shen's Auction has been doubled, and two additional Shen's Special auctions will be available if Diaz is Mayor"
+   },
+   {
+    "name": "Long Term Investment",
+    "description": "The elected minister will appear as a candidate with all of their perks in the next election cycle."
+   },
+   {
+    "name": "Shopping Spree",
+    "description": "Increase daily NPC buy limits by 10x."
+   }
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Diaz",
+  "status": "regular candidate",
+  "note": "Diaz (Mayor)"
+ },
+ {
+  "id": "FACTION_RABBIT_MAYOR",
+  "name": "Mayor",
+  "special": false,
+  "perks": [
+   {
+    "name": "This is a City Faction Rabbit!",
+    "description": ""
+   },
+   {
+    "name": "Grants +0.02x Chocolate per second",
+    "description": "to your Chocolate Factory."
+   },
+   {
+    "name": "Right click to add to your Factory!",
+    "description": ""
+   },
+   {
+    "name": "LEGENDARY RABBIT",
+    "description": ""
+   }
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Faction_Rabbits",
+  "status": "Hoppity rabbit faction mayor (event)",
+  "note": "Mayor"
+ },
+ {
+  "id": "FINNEGAN_MAYOR_MONSTER",
+  "name": "Finnegan",
+  "special": false,
+  "perks": [
+   {
+    "name": "Pest Eradicator",
+    "description": "The duration of Pesthunter Phillip's ☘ Farming Fortune bonus is now 60m. Decreases the spawn cooldown of Pests by 20%."
+   },
+   {
+    "name": "Grand Feast",
+    "description": "Finnegan upgrades the Harvest Feast into the Grand Feast, making it last a full SkyBlock year. Also opens the Grand Bakery, where Kernels can be spent on more exclusive items."
+   },
+   {
+    "name": "GOATed",
+    "description": "Jacob's Farming Contest brackets include 10% more players each."
+   },
+   {
+    "name": "Blooming Business",
+    "description": "All Garden Visitors reward Fine Flour and +10% Copper for accepting offers. Invites 5 unique visitors to your Garden and makes higher rarity visitors 20% more likely to show up."
+   }
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Finnegan",
+  "status": "regular candidate",
+  "note": "Finnegan (Mayor)"
+ },
+ {
+  "id": "FOXY_MAYOR_MONSTER",
+  "name": "Foxy",
+  "special": false,
+  "perks": [
+   {
+    "name": "A Time for Giving",
+    "description": "Spawn Party Chests by killing mobs during the Spooky Festival and collect Party Gifts from Jerry's Workshop."
+   },
+   {
+    "name": "Chivalrous Carnival",
+    "description": "Schedules a Carnival in the hub, active throughout the entire year."
+   },
+   {
+    "name": "Sweet Benevolence",
+    "description": "Earn +30% more Candy, Gifts and Chocolate from duplicate Rabbits during their respective events."
+   },
+   {
+    "name": "Extra Event",
+    "description": "Schedules an extra Fishing Festival, Mining Fiesta or Spooky Festival event during the year."
+   }
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Foxy",
+  "status": "regular candidate",
+  "note": "Foxy (Mayor)"
+ },
+ {
+  "id": "JERRY_SPECIAL_MAYOR_MONSTER",
+  "name": "Jerry",
+  "special": true,
+  "perks": [
+   {
+    "name": "Special Candidate",
+    "description": ""
+   },
+   {
+    "name": "Perkpocalypse",
+    "description": "Activates all perks of another mayor every 18 Skyblock Days (6 hours)."
+   },
+   {
+    "name": "Jerrypocalypse",
+    "description": "Reveal Hidden Jerries from logging, farming, mining and killing mobs."
+   },
+   {
+    "name": "Statspocalypse",
+    "description": "Increases all Combat and Miscellaneous stats by 10%."
+   },
+   {
+    "name": "This is a SPECIAL candidate!",
+    "description": "It rarely appears!"
+   }
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Candidate_Jerry",
+  "status": "special mayor (elected only in special years)",
+  "note": "Jerry (Mayor)"
+ },
+ {
+  "id": "MARINA_MAYOR_MONSTER",
+  "name": "Marina",
+  "special": false,
+  "perks": [
+   {
+    "name": "Luck of the Sea 2.0",
+    "description": "Gain 15 Sea Creature Chance."
+   },
+   {
+    "name": "Fishing XP Buff",
+    "description": "Gain +50☯ Fishing Wisdom on public islands."
+   },
+   {
+    "name": "Fishing Festival",
+    "description": "Start a special fishing event the first 3 days of each month!"
+   },
+   {
+    "name": "Fish and fight dangerous",
+    "description": "Sharks and earn unique Shark loot."
+   },
+   {
+    "name": "Double Trouble",
+    "description": "For every 1 Sea Creature Chance, gain +0.1 Double Hook Chance."
+   }
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Marina_the_Fisherwoman",
+  "status": "regular candidate",
+  "note": "Marina (Mayor)"
+ },
+ {
+  "id": "PAUL_MAYOR_MONSTER",
+  "name": "Paul",
+  "special": false,
+  "perks": [
+   {
+    "name": "EZPZ",
+    "description": "Gain 10 bonus score on dungeon runs."
+   },
+   {
+    "name": "Marauder",
+    "description": "Dungeons reward chests are 20% cheaper."
+   },
+   {
+    "name": "Benediction",
+    "description": "Blessings are 25% stronger."
+   }
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Paul",
+  "status": "regular candidate",
+  "note": "Paul (Mayor)"
+ },
+ {
+  "id": "SCORPIUS_SPECIAL_MAYOR_MONSTER",
+  "name": "Scorpius",
+  "special": true,
+  "perks": [
+   {
+    "name": "Currently on trial for:",
+    "description": "- Bribery of Public Officials - Bribery of Players - Bribery of Pets - Embezzlement of Community Center Funds - Excessive Distribution of Contact Details - Voter Fraud - Operation of Illegal Auctions - Unnecessary Withholding of Various Assets - General Untidiness of the Colosseum, now removed."
+   }
+  ],
+  "wiki": null,
+  "status": "special mayor (elected only in special years)",
+  "note": "Scorpius (Disgraced Special Mayor)"
+ }
+]

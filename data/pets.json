@@ -1,0 +1,2949 @@
+[
+ {
+  "id": "AMMONITE",
+  "name": "Ammonite",
+  "skill": "FISHING",
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "max_rarity_shown": "LEGENDARY",
+  "stats_at_lvl100": {
+   "Sea Creature Chance": "+6"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "Heart of the Sea",
+    "description": "Grants +1.0 Sea Creature Chance to your pet for each Heart of the Mountain level."
+   },
+   {
+    "name": "Expert Cave Fisher",
+    "description": "Grants +0.5 Double Hook Chance for each Heart of the Mountain level while in the Crystal Hollows."
+   },
+   {
+    "name": "Gift of the Ammonite",
+    "description": "Each Mining and Fishing level grants +0.5 Fishing Speed, +2 Speed and +2 Defense."
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "ANKYLOSAURUS",
+  "name": "Ankylosaurus",
+  "skill": "Combat",
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "max_rarity_shown": "LEGENDARY",
+  "stats_at_lvl100": {
+   "Health": "+150",
+   "Defense": "+50",
+   "True Defense": "+15"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "Armored Tank",
+    "description": "Gain 50% of your Defense as Strength. (Max +500)"
+   },
+   {
+    "name": "Unyielding",
+    "description": "Increase the effectiveness of Last Stand and Lifeline by 50%."
+   },
+   {
+    "name": "Clubbed Tail",
+    "description": "Every 5th hit deals 50% of your final damage to enemies within 5 blocks. Enemies hit deal 10% less damage for 10s."
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "ARMADILLO",
+  "name": "Armadillo",
+  "skill": "MINING",
+  "rarities": [
+   "COMMON",
+   "UNCOMMON",
+   "RARE",
+   "EPIC",
+   "LEGENDARY",
+   "MYTHIC"
+  ],
+  "max_rarity_shown": "MYTHIC",
+  "stats_at_lvl100": {
+   "Defense": "+200"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "Ridable",
+    "description": "Right-click your summoned pet to ride it! Moves faster based on your Speed."
+   },
+   {
+    "name": "Tunneller",
+    "description": "While in the Crystal Hollows, this Pet breaks all blocks in its path using your held item."
+   },
+   {
+    "name": "Rolling Miner",
+    "description": "Every 20.0 seconds, the next Gemstone you mine gives 2x drops"
+   },
+   {
+    "name": "Long Claws",
+    "description": "Grants +300 Mining Spread while mining Hard Stone."
+   },
+   {
+    "name": "Well-Worked",
+    "description": "Consumes 10% less energy when tunneling."
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "BABY_YETI",
+  "name": "Baby Yeti",
+  "skill": "FISHING",
+  "rarities": [
+   "COMMON",
+   "UNCOMMON",
+   "RARE",
+   "EPIC",
+   "LEGENDARY",
+   "MYTHIC"
+  ],
+  "max_rarity_shown": "MYTHIC",
+  "stats_at_lvl100": {
+   "Strength": "+75",
+   "Fishing Speed": "+50",
+   "Sea Creature Chance": "+5%",
+   "Cold Resistance": "+10"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "Yeti Fury",
+    "description": "Buffs the Yeti Sword by 100 Damage and Intelligence and reduces its cooldown by 50%."
+   },
+   {
+    "name": "Cold Breeze",
+    "description": "Increases Combat Stats and Fishing Stats by 20% while on Jerry's Workshop."
+   },
+   {
+    "name": "Frosty Familiarity",
+    "description": "Grants +10 Magic Find against Winter Sea Creatures."
+   },
+   {
+    "name": "Family Gathering",
+    "description": "Grants 10 Tracking while on Jerry's Workshop."
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "BAL",
+  "name": "Bal",
+  "skill": "MINING",
+  "rarities": [
+   "EPIC",
+   "LEGENDARY"
+  ],
+  "max_rarity_shown": "LEGENDARY",
+  "stats_at_lvl100": {
+   "Heat Resistance": "+150",
+   "Mining Fortune": "+100"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "Furnace",
+    "description": "Grants +3 Pristine while in the Magma Fields."
+   },
+   {
+    "name": "Dispersion",
+    "description": "While in the Crystal Hollows, killing mobs reduces your Heat by 4."
+   },
+   {
+    "name": "Cannibal",
+    "description": "Increases damage dealt to Bal by 100%."
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "BAT",
+  "name": "Bat",
+  "skill": "FISHING",
+  "rarities": [
+   "COMMON",
+   "UNCOMMON",
+   "RARE",
+   "EPIC",
+   "LEGENDARY",
+   "MYTHIC"
+  ],
+  "max_rarity_shown": "MYTHIC",
+  "stats_at_lvl100": {
+   "Speed": "+40",
+   "Fishing Speed": "+40",
+   "Sea Creature Chance": "+5%"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "Fruity Diet",
+    "description": "Increases the base stats of this pet by 100% while on Farming Islands."
+   },
+   {
+    "name": "Candied Claws",
+    "description": "Sea Creatures have a 25% chance to drop Green Candy during Spooky Festivals."
+   },
+   {
+    "name": "Sonar",
+    "description": "Find Spooky Sea Creatures 20% more often during Spooky Festivals."
+   },
+   {
+    "name": "Twin Fangs",
+    "description": "Grants +5 Double Hook Chance towards Spooky Sea Creatures."
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "BEE",
+  "name": "Bee",
+  "skill": "FARMING",
+  "rarities": [
+   "COMMON",
+   "UNCOMMON",
+   "RARE",
+   "EPIC",
+   "LEGENDARY",
+   "MYTHIC"
+  ],
+  "max_rarity_shown": "MYTHIC",
+  "stats_at_lvl100": {
+   "Strength": "+30.0",
+   "Intelligence": "+50.0",
+   "Speed": "+10.0",
+   "Mining Fortune": "+40",
+   "Foraging Fortune": "+40",
+   "Farming Fortune": "+40"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "Hive",
+    "description": "For each player within 25 blocks: +10 Intelligence +8 Strength +5 Defense Max 15 players"
+   },
+   {
+    "name": "Busy Buzz Buzz",
+    "description": "Grants +40 of each to your pet: Farming Fortune Foraging Fortune Mining Fortune"
+   },
+   {
+    "name": "Honey Harvester",
+    "description": "You have a 0.02% chance to find a Honey Jar when farming crops."
+   },
+   {
+    "name": "Powered by Pollen",
+    "description": "Grants +160 Sunflower, Moonflower, and Wild Rose Fortune while in The Garden."
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "BINGO",
+  "name": "Bingo",
+  "skill": "ALL",
+  "rarities": [
+   "COMMON",
+   "UNCOMMON",
+   "RARE",
+   "EPIC",
+   "LEGENDARY",
+   "MYTHIC"
+  ],
+  "max_rarity_shown": "MYTHIC",
+  "stats_at_lvl100": {
+   "Health": "+100.0",
+   "Strength": "+35.0",
+   "Speed": "+75.0"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "Lucky Looting",
+    "description": "Gain 25% more collection items from any source!"
+   },
+   {
+    "name": "Climber",
+    "description": "Gain 250% more HOTM and HOTF XP."
+   },
+   {
+    "name": "Fast Learner",
+    "description": "Gain 15% more Skill Experience and Slayer Experience"
+   },
+   {
+    "name": "Chimera",
+    "description": "Increases the base stats of your active pet by 40%."
+   },
+   {
+    "name": "Scavenger",
+    "description": "Gain 1 more coins per monster level on kill"
+   },
+   {
+    "name": "Consumer",
+    "description": "Potion effects you obtain will have 50% more time"
+   },
+   {
+    "name": "Power Of Completion",
+    "description": "Gain +2 Strength, +1 Crit Chance, and +5 Health per completed Personal Bingo Goal in the current Bingo Event"
+   },
+   {
+    "name": "This pet's perks are active even",
+    "description": "when the pet is not summoned!"
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "BLACK_CAT",
+  "name": "Black Cat",
+  "skill": "COMBAT",
+  "rarities": [
+   "LEGENDARY",
+   "MYTHIC"
+  ],
+  "max_rarity_shown": "MYTHIC",
+  "stats_at_lvl100": {
+   "Attack Speed": "+40%",
+   "Speed": "+75"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "Candy Lover",
+    "description": "Mobs drop Candy 20% more often during Spooky Festivals."
+   },
+   {
+    "name": "Long Claws",
+    "description": "Grants a 100% chance to deal +1 Damage to Spooky mobs."
+   },
+   {
+    "name": "Hunter",
+    "description": "Grants +100 Speed Cap."
+   },
+   {
+    "name": "Looting",
+    "description": "Mobs drop 15% more collection items."
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "BLAZE",
+  "name": "Blaze",
+  "skill": "COMBAT",
+  "rarities": [
+   "COMMON",
+   "UNCOMMON",
+   "RARE",
+   "EPIC",
+   "LEGENDARY"
+  ],
+  "max_rarity_shown": "LEGENDARY",
+  "stats_at_lvl100": {
+   "Defense": "+30.0",
+   "Intelligence": "+100.0"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "Nether Embodiment",
+    "description": "Increases Combat stats by 10% while on the Crimson Isle."
+   },
+   {
+    "name": "Bling Armor",
+    "description": "Upgrades Blaze Armor stats and ability by 40%."
+   },
+   {
+    "name": "Fusion-Style Potato",
+    "description": "Double effects of hot potato books"
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "BLUE_WHALE",
+  "name": "Blue Whale",
+  "skill": "FISHING",
+  "rarities": [
+   "COMMON",
+   "UNCOMMON",
+   "RARE",
+   "EPIC",
+   "LEGENDARY"
+  ],
+  "max_rarity_shown": "LEGENDARY",
+  "stats_at_lvl100": {
+   "Health": "+200.0"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "Ingest",
+    "description": "If you have any absorption active, gain +5% Damage Reduction."
+   },
+   {
+    "name": "Bulk",
+    "description": "Gain 1 Defense per 20 Max Health."
+   },
+   {
+    "name": "Archimedes",
+    "description": "Gain +20% Max Health."
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "CHICKEN",
+  "name": "Chicken",
+  "skill": "FARMING",
+  "rarities": [
+   "COMMON",
+   "UNCOMMON",
+   "RARE",
+   "EPIC",
+   "LEGENDARY"
+  ],
+  "max_rarity_shown": "LEGENDARY",
+  "stats_at_lvl100": {
+   "Speed": "+50",
+   "Farming Fortune": "+50"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "Free Range",
+    "description": "Grants +100 Farming Fortune while on Public Islands."
+   },
+   {
+    "name": "Eggstra Loot",
+    "description": "Chickens always drop an Egg when killed. Grants a 100% chance for animals to drop an additional item."
+   },
+   {
+    "name": "Light Feet",
+    "description": "Reduces fall damage by 100%."
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "CROW",
+  "name": "Crow",
+  "skill": "COMBAT",
+  "rarities": [
+   "COMMON",
+   "UNCOMMON",
+   "RARE",
+   "EPIC",
+   "LEGENDARY"
+  ],
+  "max_rarity_shown": "LEGENDARY",
+  "stats_at_lvl100": {
+   "Intelligence": "+150.0",
+   "Ability Damage": "+20.0%"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "Quick Hands",
+    "description": "Lowers the cooldown of your Weapon abilities by 15%."
+   },
+   {
+    "name": "Camouflage",
+    "description": "After casting an ability, increase your Defense by +20 for 20 seconds. Capped at 500 Defense"
+   },
+   {
+    "name": "Insightful",
+    "description": "Gives a 15% chance to not consume Mana when using an ability."
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "DOLPHIN",
+  "name": "Dolphin",
+  "skill": "FISHING",
+  "rarities": [
+   "COMMON",
+   "UNCOMMON",
+   "RARE",
+   "EPIC",
+   "LEGENDARY"
+  ],
+  "max_rarity_shown": "LEGENDARY",
+  "stats_at_lvl100": {
+   "Intelligence": "+100.0",
+   "Sea Creature Chance": "+5.0%"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "Pod Tactics",
+    "description": "Grants +10 Fishing Speed for each player within 30 blocks, up to 5 players."
+   },
+   {
+    "name": "Echolocation",
+    "description": "Grants +10 Sea Creature Chance."
+   },
+   {
+    "name": "Splash Surprise",
+    "description": "Stun Sea Creatures for 5s after fishing them up."
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "DROPLET_WISP",
+  "name": "Droplet Wisp",
+  "skill": "Gabagool, feed to gain XP",
+  "rarities": [
+   "UNCOMMON"
+  ],
+  "max_rarity_shown": "UNCOMMON",
+  "stats_at_lvl100": {
+   "Health": "+100.0",
+   "Damage": "+10.0"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "Drophammer",
+    "description": "Lets you break fire pillars 2x faster, healing you for 15% of your max ❤ over 3s."
+   },
+   {
+    "name": "Bulwark",
+    "description": "Kill Blazes to gain defense against them and demons. Bonus: +0 & +0 Next Upgrade: +30 & +3 (0/100)"
+   },
+   {
+    "name": "Blaze Slayer",
+    "description": "Gain +30☯ Combat Wisdom towards Blazes."
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "EAGLE",
+  "name": "Eagle",
+  "skill": "Hunting",
+  "rarities": [
+   "COMMON",
+   "UNCOMMON",
+   "RARE",
+   "EPIC",
+   "LEGENDARY"
+  ],
+  "max_rarity_shown": "LEGENDARY",
+  "stats_at_lvl100": {
+   "Health": "+25",
+   "Speed": "+50",
+   "Hunting Wisdom": "+30"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "Critter Capturer",
+    "description": "Your Critter Capsules are 50% more likely to catch Critters."
+   },
+   {
+    "name": "Seer of the Skies",
+    "description": "Grants +30☯ Hunting Wisdom while in the Critter Safari."
+   },
+   {
+    "name": "Flock Mentality",
+    "description": "Grants +2.5 Hunting Fortune for every Eagle Pet in the Critter Safari."
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "EERIE",
+  "name": "Eerie",
+  "skill": "COMBAT",
+  "rarities": [
+   "COMMON",
+   "RARE",
+   "LEGENDARY"
+  ],
+  "max_rarity_shown": "LEGENDARY",
+  "stats_at_lvl100": {
+   "Intelligence": "+50",
+   "Speed": "+10"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "Fearnesy",
+    "description": "Fear from Great Spook Armor in your wardrobe applies to you, even if you aren't wearing it."
+   },
+   {
+    "name": "Fearama",
+    "description": "Increases damage dealt to Primal Fears and Spooky Mobs by 0.4% for every Fear you have."
+   },
+   {
+    "name": "Fearcreasing",
+    "description": "Gives +1 Fear for every 10 Primal Fears killed, up to 150 Primal Fears. Primal Fear Kills: (111/150)"
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "ELEPHANT",
+  "name": "Elephant",
+  "skill": "FARMING",
+  "rarities": [
+   "COMMON",
+   "UNCOMMON",
+   "RARE",
+   "EPIC",
+   "LEGENDARY",
+   "MYTHIC"
+  ],
+  "max_rarity_shown": "MYTHIC",
+  "stats_at_lvl100": {
+   "Health": "+100.0",
+   "Intelligence": "+75.0",
+   "Farming Fortune": "+50.0"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "Stomp",
+    "description": "Gain 20 Defense for every 100 Speed."
+   },
+   {
+    "name": "Walking Fortress",
+    "description": "Gain 1 Health for every 10 Defense."
+   },
+   {
+    "name": "Trunk Efficiency",
+    "description": "Grants +150 Farming Fortune, which increases your chance for multiple drops."
+   },
+   {
+    "name": "Abundant Harvest",
+    "description": "Earn +20% Sowdust while farming."
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "ENDERMAN",
+  "name": "Enderman",
+  "skill": "COMBAT",
+  "rarities": [
+   "COMMON",
+   "UNCOMMON",
+   "RARE",
+   "EPIC",
+   "LEGENDARY",
+   "MYTHIC"
+  ],
+  "max_rarity_shown": "MYTHIC",
+  "stats_at_lvl100": {
+   "Crit Damage": "+75.0%"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "Enderian",
+    "description": "Take 30% less damage from Ender mobs"
+   },
+   {
+    "name": "Teleport Savvy",
+    "description": "Buffs Transmission abilities, granting 50 weapon damage for 5s on use"
+   },
+   {
+    "name": "Zealot Madness",
+    "description": "Increases your odds to find a special Zealot by 25%."
+   },
+   {
+    "name": "Enderman Slayer",
+    "description": "Gain +50☯ Combat Wisdom towards Endermen."
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "ENDERMITE",
+  "name": "Endermite",
+  "skill": "MINING",
+  "rarities": [
+   "COMMON",
+   "UNCOMMON",
+   "RARE",
+   "EPIC",
+   "LEGENDARY",
+   "MYTHIC"
+  ],
+  "max_rarity_shown": "MYTHIC",
+  "stats_at_lvl100": {
+   "Intelligence": "+150.0",
+   "Pet Luck": "+10"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "More Stonks",
+    "description": "Gain more exp orbs for breaking end stone and gain a +100% chance to get an extra block dropped"
+   },
+   {
+    "name": "Daily Commuter",
+    "description": "Transmission Abilities cost 40% less mana"
+   },
+   {
+    "name": "Mite Bait",
+    "description": "Gain a 3% chance to dig up a bonus Nest Endermite per +1 Pet Luck (Stacks above 100%)"
+   },
+   {
+    "name": "Sacrificer",
+    "description": "Increases the odds of rolling for bonus items in the Draconic Altar by 10%."
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "ENDER_DRAGON",
+  "name": "Ender Dragon",
+  "skill": "COMBAT",
+  "rarities": [
+   "EPIC",
+   "LEGENDARY"
+  ],
+  "max_rarity_shown": "LEGENDARY",
+  "stats_at_lvl100": {
+   "Strength": "+50.0",
+   "Crit Damage": "+50.0%",
+   "Crit Chance": "+10.0%"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "End Strike",
+    "description": "Deal 200% more damage to Ender mobs."
+   },
+   {
+    "name": "One With The Dragon",
+    "description": "Buffs the Aspect of the Dragons sword by 50 Damage and 30 Strength."
+   },
+   {
+    "name": "Superior",
+    "description": "Increases all Combat Stats by 10%."
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "FLYING_FISH",
+  "name": "Flying Fish",
+  "skill": "FISHING",
+  "rarities": [
+   "RARE",
+   "EPIC",
+   "LEGENDARY",
+   "MYTHIC"
+  ],
+  "max_rarity_shown": "MYTHIC",
+  "stats_at_lvl100": {
+   "Defense": "+50.0",
+   "Strength": "+50.0"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "Quick Reel",
+    "description": "Grants +80 Fishing Speed."
+   },
+   {
+    "name": "Lava Bender",
+    "description": "Gives 100 Strength and Defense when near water or lava"
+   },
+   {
+    "name": "Magmatic Diver",
+    "description": "Increases the stats of Diver Armor, Magma Lord Armor, and Abyssal Armor by 20%."
+   },
+   {
+    "name": "Rapid Decay",
+    "description": "Increases the chance to activate the Flash Enchantment by 50%."
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "FRACTURED_MONTEZUMA_SOUL",
+  "name": "Montezuma",
+  "skill": "Fractured Soul",
+  "rarities": [
+   "RARE",
+   "EPIC"
+  ],
+  "max_rarity_shown": "EPIC",
+  "stats_at_lvl100": {
+   "Found": "6",
+   "Rift Time": "+100",
+   "Mana Regen": "+12%"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "Nine Lives",
+    "description": "Gain +15 Rift Time per soul piece."
+   },
+   {
+    "name": "Trickery",
+    "description": "Gain +2 Mana Regen per soul piece found."
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "FROG",
+  "name": "Frog",
+  "skill": "FORAGING",
+  "rarities": [
+   "COMMON",
+   "UNCOMMON",
+   "RARE",
+   "EPIC",
+   "LEGENDARY",
+   "MYTHIC"
+  ],
+  "max_rarity_shown": "MYTHIC",
+  "stats_at_lvl100": {
+   "Speed": "+50",
+   "Fishing Speed": "+40",
+   "Trophy Chance": "+5%",
+   "Respiration": "+10",
+   "Sweep": "+10"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "Hop",
+    "description": "Grants 80 Foraging Fortune for 20s every time you jump. Gain Jump Boost IV while on Foraging Islands."
+   },
+   {
+    "name": "Froggy Frenzy",
+    "description": "Grants 10 Foraging Fortune and 2 Fishing Speed for every other Frog Pet on the island, up to 10 frogs."
+   },
+   {
+    "name": "Hunting Enjoyer",
+    "description": "Increases your chance of fishing up Water Shards by 50% while on Foraging Islands."
+   },
+   {
+    "name": "Home Sweet Home",
+    "description": "Increases your chance of catching GOLD and DIAMOND Trophy Frogs by 10%."
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "FROST_WISP",
+  "name": "Frost Wisp",
+  "skill": "Gabagool, feed to gain XP",
+  "rarities": [
+   "RARE"
+  ],
+  "max_rarity_shown": "RARE",
+  "stats_at_lvl100": {
+   "Health": "+250.0",
+   "True Defense": "+15",
+   "Damage": "+15.0",
+   "Intelligence": "+50"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "Icehammer",
+    "description": "Lets you break fire pillars 2x faster, healing you for 25% of your max ❤ over 3s."
+   },
+   {
+    "name": "Bulwark",
+    "description": "Kill Blazes to gain defense against them and demons. Bonus: +0 & +0 Next Upgrade: +30 & +3 (0/100)"
+   },
+   {
+    "name": "Blaze Slayer",
+    "description": "Gain +40☯ Combat Wisdom towards Blazes."
+   },
+   {
+    "name": "Extinguish",
+    "description": "While in combat on the Crimson Isle, spawn a pool every 8s. Bathing in it heals 15%❤ now and 4%❤/s for 8s."
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "GHOUL",
+  "name": "Ghoul",
+  "skill": "COMBAT",
+  "rarities": [
+   "EPIC",
+   "LEGENDARY"
+  ],
+  "max_rarity_shown": "LEGENDARY",
+  "stats_at_lvl100": {
+   "Health": "+100.0",
+   "Ferocity": "+5.0",
+   "Intelligence": "+75.0",
+   "Vitality": "+15",
+   "Mending": "+25"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "Undead Slayer",
+    "description": "Gain +50☯ Combat Wisdom towards Zombies."
+   },
+   {
+    "name": "Army of the Dead",
+    "description": "Increases the amount of souls you can store by 2 and the chance of getting a mob's soul by 20%."
+   },
+   {
+    "name": "Reaper Soul",
+    "description": "Reduces the summoning cost of mobs by 30% and increases their damage output by 20%. Increases the health of all summoned mobs by 100%."
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "GIRAFFE",
+  "name": "Giraffe",
+  "skill": "FORAGING",
+  "rarities": [
+   "COMMON",
+   "UNCOMMON",
+   "RARE",
+   "EPIC",
+   "LEGENDARY"
+  ],
+  "max_rarity_shown": "LEGENDARY",
+  "stats_at_lvl100": {
+   "Health": "+100.0",
+   "Crit Chance": "+5.0%",
+   "Swing Range": "+1.0"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "Good Heart",
+    "description": "Grants +200 Health Regen"
+   },
+   {
+    "name": "Higher Ground",
+    "description": "Increases your Crit Damage and Strength by 0.15% for every 0.1 Swing Range over 3 (up to 6)"
+   },
+   {
+    "name": "Long Neck",
+    "description": "Increases your melee damage by 100% if you are more than 3 blocks away from the target"
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "GLACIAL_WISP",
+  "name": "Glacial Wisp",
+  "skill": "Gabagool, feed to gain XP",
+  "rarities": [
+   "EPIC"
+  ],
+  "max_rarity_shown": "EPIC",
+  "stats_at_lvl100": {
+   "Health": "+400.0",
+   "Damage": "+20.0",
+   "True Defense": "+30",
+   "Intelligence": "+125"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "Icehammer",
+    "description": "Lets you break fire pillars, which heals you for 40% of your max ❤ over 3s."
+   },
+   {
+    "name": "Bulwark",
+    "description": "Kill Blazes to gain defense against them and demons. Bonus: +0 & +0 Next Upgrade: +30 & +3 (0/100)"
+   },
+   {
+    "name": "Blaze Slayer",
+    "description": "Gain +45☯ Combat Wisdom towards Blazes."
+   },
+   {
+    "name": "Extinguish",
+    "description": "While in combat on the Crimson Isle, spawn a pool every 8s. Bathing in it heals 20%❤ now and 7%❤/s for 8s."
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "GLACITE_GOLEM",
+  "name": "Glacite Golem",
+  "skill": "MINING",
+  "rarities": [
+   "COMMON",
+   "UNCOMMON",
+   "RARE",
+   "EPIC",
+   "LEGENDARY"
+  ],
+  "max_rarity_shown": "LEGENDARY",
+  "stats_at_lvl100": {
+   "Cold Resistance": "+10",
+   "Mining Speed": "+125"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "Powder-powered",
+    "description": "Gain 20% more Glacite Powder from most sources."
+   },
+   {
+    "name": "Iceborn",
+    "description": "Gain +100 Mining Fortune while in the Glacite Mineshafts."
+   },
+   {
+    "name": "Frozen Perfection",
+    "description": "Gain +1 Pristine for every Frozen Corpse you've looted in the current Glacite Mineshaft."
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "GOBLIN",
+  "name": "Goblin",
+  "skill": "Mining",
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "max_rarity_shown": "LEGENDARY",
+  "stats_at_lvl100": {
+   "Ore Fortune": "+100"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "Grunt Work",
+    "description": "Gain +250 Mining Speed when mining Ores."
+   },
+   {
+    "name": "Fetid Thief",
+    "description": "Gain +100 Mining Spread while in the Mines of Divan."
+   },
+   {
+    "name": "Free-range Eggs",
+    "description": "Increases the chance of finding rare goblin eggs by 50%."
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "GOLDEN_DRAGON",
+  "name": "Golden Dragon",
+  "skill": "COMBAT",
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "max_rarity_shown": "LEGENDARY",
+  "stats_at_lvl100": {
+   "Strength": "+50.0",
+   "Attack Speed": "+50.0%"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "Gold's Power",
+    "description": "Increase the potency of Midas' Sword and Midas Staff's Greed Ability by 10%."
+   },
+   {
+    "name": "Shining Scales",
+    "description": "Grants +15 Strength to your pet for each digit in your Gold Collection. (Max 100M collection)"
+   },
+   {
+    "name": "Dragon's Greed",
+    "description": "Grants +0.5% Strength per 5 Magic Find. (Max +5.0%)"
+   },
+   {
+    "name": "Legendary Treasure",
+    "description": "Gain 0.25% damage for every million coins in your bank. (Max 250%)"
+   },
+   {
+    "name": "Symbiosis",
+    "description": "If you own a level 200 Golden Dragon, gain +5 coins per monster kill for every other unique maxed Combat Pet that you own."
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "GOLEM",
+  "name": "Golem",
+  "skill": "COMBAT",
+  "rarities": [
+   "EPIC",
+   "LEGENDARY"
+  ],
+  "max_rarity_shown": "LEGENDARY",
+  "stats_at_lvl100": {
+   "Health": "+150.0",
+   "Strength": "+50.0",
+   "Swing Range": "+1"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "Last Stand",
+    "description": "While at less than 20% HP, reduce incoming damage by 20%. Additionally, gain a temporary shield equal to 40% of your maximum health and deal 40% more damage. (Lasts 12s, 60s cooldown)"
+   },
+   {
+    "name": "Ricochet",
+    "description": "Your iron plating causes 25% of attacks to ricochet and hit the attacker"
+   },
+   {
+    "name": "Toss",
+    "description": "Every 5 hits, throw the enemy up into the air and deal 5x damage (5s cooldown)"
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "GRANDMA_WOLF",
+  "name": "Grandma Wolf",
+  "skill": "COMBAT",
+  "rarities": [
+   "COMMON",
+   "UNCOMMON",
+   "RARE",
+   "EPIC",
+   "LEGENDARY"
+  ],
+  "max_rarity_shown": "LEGENDARY",
+  "stats_at_lvl100": {
+   "Health": "+100",
+   "Strength": "+25"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "Kill Combo",
+    "description": "Gain buffs for combo kills. Effects stack as you increase your combo. Grants +1☯ Combat Wisdom for each active Kill Combo tier."
+   },
+   {
+    "name": "5 Combo (lasts 10s)",
+    "description": "+5☯ Combat Wisdom 10 Combo (lasts 8s) +10 coins per kill 15 Combo (lasts 6s) +5☯ Combat Wisdom 20 Combo (lasts 5s) +10 coins per kill 25 Combo (lasts 4s) +5☯ Combat Wisdom 30 Combo (lasts 3s) +10 coins per kill"
+   },
+   {
+    "name": "This pet's perks are active even",
+    "description": "when the pet is not summoned!"
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "GRIFFIN",
+  "name": "Griffin",
+  "skill": "COMBAT",
+  "rarities": [
+   "COMMON",
+   "UNCOMMON",
+   "RARE",
+   "EPIC",
+   "LEGENDARY",
+   "MYTHIC"
+  ],
+  "max_rarity_shown": "MYTHIC",
+  "stats_at_lvl100": {
+   "Strength": "+50",
+   "Crit Chance": "+10%",
+   "Crit Damage": "+50%",
+   "Attack Speed": "+25%"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "Odyssey",
+    "description": "12 types of Mythological mobs can spawn from Griffin Burrows. Their stats scale with your Griffin’s rarity."
+   },
+   {
+    "name": "Sacred Strength",
+    "description": "Gain +15% Strength when above 85% Health."
+   },
+   {
+    "name": "King of Kings",
+    "description": "Grants +10 Magic Find on Mythological mobs."
+   },
+   {
+    "name": "Ancient Earth",
+    "description": "Grants +1 Tracking on Griffin Burrows for each burrow excavated in your current chain."
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "GUARDIAN",
+  "name": "Guardian",
+  "skill": "ENCHANTING",
+  "rarities": [
+   "COMMON",
+   "UNCOMMON",
+   "RARE",
+   "EPIC",
+   "LEGENDARY",
+   "MYTHIC"
+  ],
+  "max_rarity_shown": "MYTHIC",
+  "stats_at_lvl100": {
+   "Defense": "+50.0",
+   "Intelligence": "+100.0"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "Laserbeam",
+    "description": "Zaps your enemies for 120x your Intelligence every 3s."
+   },
+   {
+    "name": "Enchanting Wisdom Boost",
+    "description": "Grants +30☯ Enchanting Wisdom."
+   },
+   {
+    "name": "Mana Pool",
+    "description": "Regenerate 30% extra mana, doubled when near or in water"
+   },
+   {
+    "name": "Lucky Seven",
+    "description": "Gain +7.0% chance to find ultra rare books in Superpairs."
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "HEDGEHOG",
+  "name": "Hedgehog",
+  "skill": "Farming",
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "max_rarity_shown": "LEGENDARY",
+  "stats_at_lvl100": {
+   "Speed": "+15"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "Spiky Quills",
+    "description": "Deal 100% more damage to Pests."
+   },
+   {
+    "name": "Fearsome Farmer",
+    "description": "Grants +100 Farming Fortune and +35 Overbloom on Pests."
+   },
+   {
+    "name": "Hunter's Insight",
+    "description": "Grants +0.7 Farming Fortune per Pest Bestiary Tier."
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "HERMIT_CRAB",
+  "name": "Hermit Crab",
+  "skill": "FISHING",
+  "rarities": [
+   "COMMON",
+   "UNCOMMON",
+   "RARE",
+   "EPIC",
+   "LEGENDARY",
+   "MYTHIC"
+  ],
+  "max_rarity_shown": "MYTHIC",
+  "stats_at_lvl100": {
+   "Defense": "+20",
+   "Fishing Speed": "+20",
+   "Sea Creature Chance": "+2%"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "Comfort Zone",
+    "description": "Grants +40 Fishing Speed for 30s upon catching Treasure."
+   },
+   {
+    "name": "Seafloor Scalper",
+    "description": "Treasure catches are 10% more likely to be GREAT or OUTSTANDING."
+   },
+   {
+    "name": "Crab Rave",
+    "description": "Grants +0.2 Treasure Chance for each player with a Hermit Crab Pet within 30 blocks, up to 5 players."
+   },
+   {
+    "name": "Hotspot Hazard",
+    "description": "Increases the chance of catching Hotspot Sea Creatures by 50%."
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "HORSE",
+  "name": "Horse",
+  "skill": "COMBAT",
+  "rarities": [
+   "COMMON",
+   "UNCOMMON",
+   "RARE",
+   "EPIC",
+   "LEGENDARY"
+  ],
+  "max_rarity_shown": "LEGENDARY",
+  "stats_at_lvl100": {
+   "Intelligence": "+50.0",
+   "Speed": "+100.0"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "High Stride",
+    "description": "Grants permanent Jump Boost IV."
+   },
+   {
+    "name": "Stampede",
+    "description": "Mob kills grant a stack of +20 Speed and +5 Strength for 5s. (Max 20 stacks)"
+   },
+   {
+    "name": "Trample",
+    "description": "After falling 20 or more blocks, absorb your fall damage and deal 5% of your weapon's Damage for every block fallen to mobs within 3 blocks."
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "HOUND",
+  "name": "Hound",
+  "skill": "COMBAT",
+  "rarities": [
+   "EPIC",
+   "LEGENDARY"
+  ],
+  "max_rarity_shown": "LEGENDARY",
+  "stats_at_lvl100": {
+   "Strength": "+40.0",
+   "Attack Speed": "+25.0%",
+   "Ferocity": "+5.0",
+   "Speed": "+10"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "Scavenger",
+    "description": "Gain +5 coins per monster kill"
+   },
+   {
+    "name": "Free Food",
+    "description": "Highlights Trapper Animals within 30 blocks."
+   },
+   {
+    "name": "Pack Slayer",
+    "description": "Gain 1.5x Combat XP against Wolves."
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "JADE_DRAGON",
+  "name": "Jade Dragon",
+  "skill": "FORAGING",
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "max_rarity_shown": "LEGENDARY",
+  "stats_at_lvl100": {
+   "Strength": "+100.0",
+   "Foraging Fortune": "+50.0",
+   "Timber": "+1.0%"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "Forest Power",
+    "description": "Adds 100 Strength and 50 Speed to all your Axes."
+   },
+   {
+    "name": "Jade Scale",
+    "description": "Grants 15 Foraging Fortune and 4 Sweep for every digit in your Mangrove Collection. (Max 10M collection)"
+   },
+   {
+    "name": "Dragon's Pride",
+    "description": "Grants 1 Foraging Fortune per 5 Sweep."
+   },
+   {
+    "name": "Apex Predator",
+    "description": "Increase your total Sweep by 0.1% for every Maxed out Attribute you unlocked."
+   },
+   {
+    "name": "Symbiosis",
+    "description": "If you own a level 200 Jade Dragon, grants +4 Foraging Fortune for every other unique maxed Foraging Pet that you own."
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "JELLYFISH",
+  "name": "Jellyfish",
+  "skill": "ALCHEMY",
+  "rarities": [
+   "EPIC",
+   "LEGENDARY"
+  ],
+  "max_rarity_shown": "LEGENDARY",
+  "stats_at_lvl100": {
+   "Health": "+200.0",
+   "Health Regen": "+100.0"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "Radiant Scyphozoa",
+    "description": "While in dungeons, reduces the mana cost of Power Orbs by 50%."
+   },
+   {
+    "name": "Stored Energy",
+    "description": "While in dungeons, for every 2,000 HP you heal teammates the cooldown of Wish is reduced by 1s, up to 30s."
+   },
+   {
+    "name": "Powerful Potions",
+    "description": "While in dungeons, increase the effectiveness of Dungeon Potions by 50%."
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "JERRY",
+  "name": "Jerry",
+  "skill": "COMBAT",
+  "rarities": [
+   "COMMON",
+   "UNCOMMON",
+   "RARE",
+   "EPIC",
+   "LEGENDARY",
+   "MYTHIC"
+  ],
+  "max_rarity_shown": "MYTHIC",
+  "stats_at_lvl100": {
+   "Intelligence": "-100.0"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "Jerry",
+    "description": "Gain 50% chance to deal your regular damage"
+   },
+   {
+    "name": "Jerry",
+    "description": "Gain 100% chance to receive a normal amount of drops from mobs"
+   },
+   {
+    "name": "Jerry",
+    "description": "Actually adds 50 damage to the Aspect of the Jerry"
+   },
+   {
+    "name": "Jerry",
+    "description": "Tiny chance to find Jerry Candies when killing mobs"
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "KUUDRA",
+  "name": "Kuudra",
+  "skill": "COMBAT",
+  "rarities": [
+   "COMMON",
+   "UNCOMMON",
+   "RARE",
+   "EPIC",
+   "LEGENDARY"
+  ],
+  "max_rarity_shown": "LEGENDARY",
+  "stats_at_lvl100": {
+   "Health": "+400.0",
+   "Strength": "+40.0"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "Wither Bait",
+    "description": "Increases the odds of finding a vanquisher by 20%."
+   },
+   {
+    "name": "Trophy Bait",
+    "description": "Grants +20 Trophy Chance while on the Crimson Isle."
+   },
+   {
+    "name": "Crimson",
+    "description": "Grants 20% extra Crimson Essence."
+   },
+   {
+    "name": "Kuudra Fortune",
+    "description": "Grants +100 Mining Fortune while on the Crimson Isle."
+   },
+   {
+    "name": "Kuudra Specialist",
+    "description": "Increases all damage to Kuudra and his minions by 20%."
+   },
+   {
+    "name": "This pet's perks are active even",
+    "description": "when the pet is not summoned!"
+   },
+   {
+    "name": "This pet only gains XP on the",
+    "description": "Crimson Isle!"
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "LION",
+  "name": "Lion",
+  "skill": "FORAGING",
+  "rarities": [
+   "COMMON",
+   "UNCOMMON",
+   "RARE",
+   "EPIC",
+   "LEGENDARY"
+  ],
+  "max_rarity_shown": "LEGENDARY",
+  "stats_at_lvl100": {
+   "Strength": "+50.0",
+   "Ferocity": "+5.0",
+   "Speed": "+25.0"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "Primal Force",
+    "description": "Adds +20 Damage and +20 Strength to your weapons."
+   },
+   {
+    "name": "First Pounce",
+    "description": "First Strike, Triple-Strike, and Combo are 100% more effective."
+   },
+   {
+    "name": "King of the Jungle",
+    "description": "Deal +150% Damage against mobs that have attacked you."
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "MAGMA_CUBE",
+  "name": "Magma Cube",
+  "skill": "COMBAT",
+  "rarities": [
+   "COMMON",
+   "UNCOMMON",
+   "RARE",
+   "EPIC",
+   "LEGENDARY"
+  ],
+  "max_rarity_shown": "LEGENDARY",
+  "stats_at_lvl100": {
+   "Health": "+50.0",
+   "Defense": "+33.33",
+   "Strength": "+20.0"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "Slimy Minions",
+    "description": "Slime and Magma Cube minions work 30% faster while on your island"
+   },
+   {
+    "name": "Salt Blade",
+    "description": "Deal 25% more damage to slimes"
+   },
+   {
+    "name": "Hot Ember",
+    "description": "Buffs the stats of Rekindled Ember Armor by 50%."
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "MAMMOTH",
+  "name": "Mammoth",
+  "skill": "Combat",
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "max_rarity_shown": "LEGENDARY",
+  "stats_at_lvl100": {
+   "Defense": "+50",
+   "Cold Resistance": "+10"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "Wooly Coat",
+    "description": "Gain a 100% chance for mobs to not inflict ❄ Cold when damaging you."
+   },
+   {
+    "name": "Tusk Luck",
+    "description": "Increases Combat Stats by 10% while in the Glacite Mineshafts."
+   },
+   {
+    "name": "Corpse Crusher",
+    "description": "Grants +1000 bonus Glacite Powder when looting a Frozen Corpse."
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "MEGALODON",
+  "name": "Megalodon",
+  "skill": "FISHING",
+  "rarities": [
+   "EPIC",
+   "LEGENDARY"
+  ],
+  "max_rarity_shown": "LEGENDARY",
+  "stats_at_lvl100": {
+   "Strength": "+50.0",
+   "Ferocity": "+10",
+   "Magic Find": "+10.0",
+   "Fishing Speed": "+40",
+   "Sea Creature Chance": "+10%"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "Blood Scent",
+    "description": "Deal up to +150% Damage based on the enemy's missing health"
+   },
+   {
+    "name": "Enhanced Scales",
+    "description": "Doubles the pet's base stats during the Fishing Festival."
+   },
+   {
+    "name": "Feeding Frenzy",
+    "description": "Grants a +20% chance to catch Sharks during the Fishing Festival."
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "MITHRIL_GOLEM",
+  "name": "Mithril Golem",
+  "skill": "MINING",
+  "rarities": [
+   "COMMON",
+   "UNCOMMON",
+   "RARE",
+   "EPIC",
+   "LEGENDARY",
+   "MYTHIC"
+  ],
+  "max_rarity_shown": "MYTHIC",
+  "stats_at_lvl100": {
+   "True Defense": "+50.0",
+   "Mining Fortune": "+25.0"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "Mithril Affinity",
+    "description": "Grants +200 Mining Speed when mining Mithril."
+   },
+   {
+    "name": "Subterranean Battler",
+    "description": "Increases all Combat Stats by +20.0% on Mining Islands."
+   },
+   {
+    "name": "The Smell Of Powder",
+    "description": "Grants +20.0% ᠅ Mithril Powder from all sources."
+   },
+   {
+    "name": "Ghost Buster",
+    "description": "Killing a Ghost has a 5% chance to drop some Mithril Powder."
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "MOLE",
+  "name": "Mole",
+  "skill": "Mining",
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "max_rarity_shown": "LEGENDARY",
+  "stats_at_lvl100": {
+   "Intelligence": "+100",
+   "Mining Speed": "+150"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "Archaeologist",
+    "description": "Scavenged Items appear 25% more often while in the Mines of Divan."
+   },
+   {
+    "name": "Magnetic Nose",
+    "description": "Grants +10 Magic Find on Automatons."
+   },
+   {
+    "name": "Nucleic Veins",
+    "description": "The Crystal Nucleus has a 100% chance to drop an additional item."
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "MONKEY",
+  "name": "Monkey",
+  "skill": "FORAGING",
+  "rarities": [
+   "COMMON",
+   "UNCOMMON",
+   "RARE",
+   "EPIC",
+   "LEGENDARY"
+  ],
+  "max_rarity_shown": "LEGENDARY",
+  "stats_at_lvl100": {
+   "Intelligence": "+50.0",
+   "Speed": "+20.0"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "Treeborn",
+    "description": "Grants +60 Foraging Fortune, which increases your chance at double logs."
+   },
+   {
+    "name": "Vine Swing",
+    "description": "Grants 100 Speed while in The Park."
+   },
+   {
+    "name": "Evolved Axes",
+    "description": "Grants +10 Sweep while in The Park."
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "MOOSHROOM_COW",
+  "name": "Mooshroom Cow",
+  "skill": "FARMING",
+  "rarities": [
+   "COMMON",
+   "UNCOMMON",
+   "RARE",
+   "EPIC",
+   "LEGENDARY"
+  ],
+  "max_rarity_shown": "LEGENDARY",
+  "stats_at_lvl100": {
+   "Health": "+100.0",
+   "Farming Fortune": "+100.0"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "Mushroom Eater",
+    "description": "You have a 100% chance to drop a Mushroom when farming crops."
+   },
+   {
+    "name": "Farming Strength",
+    "description": "Grants +0.7 Farming Fortune for every 20 Strength you have."
+   },
+   {
+    "name": "Bovine Blessing",
+    "description": "You have a 0.02% chance to find Tasty Cheese or Dung when farming crops."
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "MOSQUITO",
+  "name": "Mosquito",
+  "skill": "FARMING",
+  "rarities": [
+   "COMMON",
+   "UNCOMMON",
+   "RARE",
+   "EPIC",
+   "LEGENDARY"
+  ],
+  "max_rarity_shown": "LEGENDARY",
+  "stats_at_lvl100": {
+   "Speed": "+20.0",
+   "Bonus Pest Chance": "+50.0%"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "Smooth Jazz",
+    "description": "Pest Vinyls are 50% more effective."
+   },
+   {
+    "name": "Buzzin' Barterer",
+    "description": "Gain +2 Sugar Cane Fortune for every unique visitor you've served in The Garden. Your Bonus: 1.7 Sugar Cane Fortune Capped at 175 Fortune"
+   },
+   {
+    "name": "Bloodsucker's Betrayal",
+    "description": "When collected, Pest Traps will catch the next pest 20% faster."
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "OCELOT",
+  "name": "Ocelot",
+  "skill": "FORAGING",
+  "rarities": [
+   "COMMON",
+   "UNCOMMON",
+   "RARE",
+   "EPIC",
+   "LEGENDARY"
+  ],
+  "max_rarity_shown": "LEGENDARY",
+  "stats_at_lvl100": {
+   "Ferocity": "+10.0",
+   "Speed": "+50.0"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "Foraging Wisdom Boost",
+    "description": "Grants +30☯ Foraging Wisdom."
+   },
+   {
+    "name": "Tree Hugger",
+    "description": "Foraging minions work 30% faster while on your island"
+   },
+   {
+    "name": "Tree Essence",
+    "description": "Gain a 30% chance to get exp from breaking a log"
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "ORCHID_MANTIS",
+  "name": "Orchid Mantis",
+  "skill": "FARMING",
+  "rarities": [
+   "COMMON",
+   "UNCOMMON",
+   "RARE",
+   "EPIC",
+   "LEGENDARY"
+  ],
+  "max_rarity_shown": "LEGENDARY",
+  "stats_at_lvl100": {
+   "Speed": "+30",
+   "Overbloom": "+15"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "Intelligent Specimen",
+    "description": "Earn +20% more Farming Tool Exp."
+   },
+   {
+    "name": "Swift Sickles",
+    "description": "Convert every 3 Speed you have above 100 into +1 Farming Fortune."
+   },
+   {
+    "name": "Orchid Nectar",
+    "description": "You have a 0.02% chance to find Jelly or Plant Matter when farming crops."
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "OWL",
+  "name": "Owl",
+  "skill": "TAMING",
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "max_rarity_shown": "LEGENDARY",
+  "stats_at_lvl100": {
+   "Increased EXP": "+10%"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "Training Refunds",
+    "description": "The more coins you spend on Fann's Sessions, the less coins they will cost in the future. (Max 5% off)."
+   },
+   {
+    "name": "Next Milestone: 1% off",
+    "description": "0/1M"
+   },
+   {
+    "name": "Efficient Trainer",
+    "description": "Makes training sessions at Fann more efficient when added into a session."
+   },
+   {
+    "name": "Fast Learner",
+    "description": "Passively grants +5☯ Taming Wisdom."
+   },
+   {
+    "name": "This pet's perks are active even",
+    "description": "when the pet is not summoned!"
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "PARROT",
+  "name": "Parrot",
+  "skill": "ALCHEMY",
+  "rarities": [
+   "EPIC",
+   "LEGENDARY"
+  ],
+  "max_rarity_shown": "LEGENDARY",
+  "stats_at_lvl100": {
+   "Crit Damage": "+10.0%",
+   "Intelligence": "+100.0"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "Flamboyant",
+    "description": "Adds 20 levels to intimidation accessories"
+   },
+   {
+    "name": "Repeat",
+    "description": "Boosts potions duration by 40%."
+   },
+   {
+    "name": "Bird Discourse",
+    "description": "Gives +30 Strength to players within 20 blocks Doesn't stack"
+   },
+   {
+    "name": "Parrot Feather Infusion",
+    "description": "When summoned or in your Pets menu, boost the duration of consumed God Potions and Mixins by 20%."
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "PENGUIN",
+  "name": "Penguin",
+  "skill": "Fishing",
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "max_rarity_shown": "LEGENDARY",
+  "stats_at_lvl100": {
+   "Sea Creature Chance": "+10",
+   "Cold Resistance": "+15"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "Thick Blubber",
+    "description": "Each time you catch a Sea Creature, reduce your ❄ Cold by 5."
+   },
+   {
+    "name": "Chilly Reception",
+    "description": "Grants +1 Cold Resistance for each player within 30 blocks, up to 10 players."
+   },
+   {
+    "name": "Subzero Hero",
+    "description": "Grants +75 Fishing Speed while in the Glacite Tunnels."
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "PHOENIX",
+  "name": "Phoenix",
+  "skill": "COMBAT",
+  "rarities": [
+   "7",
+   "8"
+  ],
+  "max_rarity_shown": "8",
+  "stats_at_lvl100": {},
+  "perks_at_max_rarity": [
+   {
+    "name": "Strength: +{STRENGTH}",
+    "description": "Intelligence: +{INTELLIGENCE}"
+   },
+   {
+    "name": "Rekindle",
+    "description": "Before death, become immune and gain {0} Strength for {1} seconds 60s cooldown"
+   },
+   {
+    "name": "Fourth Flare",
+    "description": "On 4th melee strike, ignite mobs, dealing {2}x your Crit Damage each second for {3} seconds"
+   },
+   {
+    "name": "Magic Bird",
+    "description": "You may always fly on your private island and garden"
+   },
+   {
+    "name": "Eternal Coins",
+    "description": "Don't lose coins from death."
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "PIG",
+  "name": "Pig",
+  "skill": "FARMING",
+  "rarities": [
+   "COMMON",
+   "UNCOMMON",
+   "RARE",
+   "EPIC",
+   "LEGENDARY"
+  ],
+  "max_rarity_shown": "LEGENDARY",
+  "stats_at_lvl100": {
+   "Speed": "+15.0",
+   "Potato Fortune": "+20"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "Hamfisted",
+    "description": "Increases Coin gain from Shiny Pigs by 50%."
+   },
+   {
+    "name": "Shining Stampede",
+    "description": "Grants +5 Potato Fortune per Shiny Pig Bestiary tier."
+   },
+   {
+    "name": "Pig Parade",
+    "description": "Increases the base stats of this pet by 100% during the Year of the Pig."
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "PIGMAN",
+  "name": "Pigman",
+  "skill": "COMBAT",
+  "rarities": [
+   "COMMON",
+   "UNCOMMON",
+   "RARE",
+   "EPIC",
+   "LEGENDARY"
+  ],
+  "max_rarity_shown": "LEGENDARY",
+  "stats_at_lvl100": {
+   "Defense": "+50.0",
+   "Strength": "+50.0",
+   "Ferocity": "+5.0"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "Bacon Farmer",
+    "description": "Pig minions work 30% faster while on your island"
+   },
+   {
+    "name": "Pork Master",
+    "description": "Buffs the Pigman Sword by 40 Damage and 25 Strength."
+   },
+   {
+    "name": "Giant Slayer",
+    "description": "Deal +50% damage to monsters Level 50+ and +75% damage to monsters Level 100+."
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "PRECURSOR_DRONE",
+  "name": "Precursor Drone",
+  "skill": "COMBAT",
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "max_rarity_shown": "LEGENDARY",
+  "stats_at_lvl100": {
+   "Speed": "+25"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "Creative Mind",
+    "description": "This pet can have Drone Mods applied to it, which allows you to modify its Perks to your liking. Precursor Drones may possess up to 3 perks at a time, this one included."
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "RABBIT",
+  "name": "Rabbit",
+  "skill": "FARMING",
+  "rarities": [
+   "COMMON",
+   "UNCOMMON",
+   "RARE",
+   "EPIC",
+   "LEGENDARY",
+   "MYTHIC"
+  ],
+  "max_rarity_shown": "MYTHIC",
+  "stats_at_lvl100": {
+   "Health": "+100.0",
+   "Speed": "+20.0"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "Happy Feet",
+    "description": "Jump potions also give +50 speed"
+   },
+   {
+    "name": "Farming Wisdom Boost",
+    "description": "Grants +30☯ Farming Wisdom."
+   },
+   {
+    "name": "Efficient Farming",
+    "description": "Farming minions work 30% faster while on your island"
+   },
+   {
+    "name": "Chocolate Injections",
+    "description": "Increases Chocolate Factory production by +0.05x. Duplicate Chocolate Rabbits that you find grant +33% Chocolate."
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "RAT",
+  "name": "Rat",
+  "skill": "COMBAT",
+  "rarities": [
+   "LEGENDARY",
+   "MYTHIC"
+  ],
+  "max_rarity_shown": "MYTHIC",
+  "stats_at_lvl100": {
+   "Health": "+125",
+   "Strength": "+60.0",
+   "Crit Damage": "+25.0"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "Morph",
+    "description": "Right-click your summoned pet to morph into it!"
+   },
+   {
+    "name": "CHEESE!",
+    "description": "As a Rat, you smell CHEESE nearby! Yummy!"
+   },
+   {
+    "name": "Rat's Blessing",
+    "description": "Has a chance to grant a random player +5 Health Regen for 60 seconds after finding a yummy piece of Cheese! If the player gets a drop during this buff, you have a 20% chance to get it too."
+   },
+   {
+    "name": "Extreme Speed",
+    "description": "The Rat is TWO times faster AND can fly!"
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "REINDEER",
+  "name": "Reindeer",
+  "skill": "FISHING",
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "max_rarity_shown": "LEGENDARY",
+  "stats_at_lvl100": {
+   "Health": "+100.0",
+   "Fishing Speed": "+25.0",
+   "Sea Creature Chance": "+5.0"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "Winter Sprint",
+    "description": "Gain double pet EXP."
+   },
+   {
+    "name": "Infused",
+    "description": "Gives +75 Fishing Speed and +5 Treasure Chance while on Jerry's Workshop."
+   },
+   {
+    "name": "Snow Power",
+    "description": "Grants +10% bonus gift chance during the Gift Attack event."
+   },
+   {
+    "name": "Icy Wind",
+    "description": "Grants +20% chance of getting double Ice Essence."
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "RIFT_FERRET",
+  "name": "Rift Ferret",
+  "skill": "Combat",
+  "rarities": [
+   "EPIC"
+  ],
+  "max_rarity_shown": "EPIC",
+  "stats_at_lvl100": {
+   "Intelligence": "-2",
+   "Speed": "+50"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "Orbs are Fun",
+    "description": "Earn +10% XP Orbs from all sources."
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "ROCK",
+  "name": "Rock",
+  "skill": "MINING",
+  "rarities": [
+   "COMMON",
+   "UNCOMMON",
+   "RARE",
+   "EPIC",
+   "LEGENDARY"
+  ],
+  "max_rarity_shown": "LEGENDARY",
+  "stats_at_lvl100": {
+   "Defense": "+200.0",
+   "True Defense": "+10.0"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "Ridable",
+    "description": "Right-click your summoned pet to ride it!"
+   },
+   {
+    "name": "Sailing Stone",
+    "description": "Sneak to move your rock to your location (15s cooldown)"
+   },
+   {
+    "name": "Fortify",
+    "description": "While sitting on your rock, gain +25% defense"
+   },
+   {
+    "name": "Steady Ground",
+    "description": "While sitting on your rock, deal +1.3x damage"
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "ROSE_DRAGON",
+  "name": "Rose Dragon",
+  "skill": "FARMING",
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "max_rarity_shown": "LEGENDARY",
+  "stats_at_lvl100": {
+   "Speed": "+100",
+   "Farming Fortune": "+40"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "Garden Power",
+    "description": "Grants +3 Farming Fortune per Farming level."
+   },
+   {
+    "name": "Rosy Scales",
+    "description": "Grants +0.15 Farming Fortune and +0.1 Speed per Crop Milestone."
+   },
+   {
+    "name": "Dragon's Gluttony",
+    "description": "Grants +40 Overbloom."
+   },
+   {
+    "name": "Spiritual Perfection",
+    "description": "Gain 20% more Copper from Garden Visitors and from analyzing Mutations."
+   },
+   {
+    "name": "Symbiosis",
+    "description": "If you own a level 200 Rose Dragon, grants +3 Farming Fortune for every other unique maxed Farming Pet that you own."
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "SCATHA",
+  "name": "Scatha",
+  "skill": "MINING",
+  "rarities": [
+   "RARE",
+   "EPIC",
+   "LEGENDARY"
+  ],
+  "max_rarity_shown": "LEGENDARY",
+  "stats_at_lvl100": {
+   "Mining Speed": "+100",
+   "Mining Fortune": "+125"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "Burrowing",
+    "description": "Grants a +50% chance to find Treasure Chests while mining."
+   },
+   {
+    "name": "Drill Infusion",
+    "description": "Grants +125 Gemstone Fortune to Drills."
+   },
+   {
+    "name": "Bejeweled Eyes",
+    "description": "Earn +20% Gemstone Powder from all sources."
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "SEAL",
+  "name": "Seal",
+  "skill": "FISHING",
+  "rarities": [
+   "COMMON",
+   "UNCOMMON",
+   "RARE",
+   "EPIC",
+   "LEGENDARY"
+  ],
+  "max_rarity_shown": "LEGENDARY",
+  "stats_at_lvl100": {
+   "Fishing Speed": "+35.0",
+   "Sea Creature Chance": "+5%",
+   "Treasure Chance": "+1%"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "Showboater",
+    "description": "Increases your chance of catching Bouncy Beach Balls and Giant Bouncy Beach Balls during the Year of the Seal by 100%."
+   },
+   {
+    "name": "Peak Performance",
+    "description": "Gain a 5% chance to materialize some Treasure Bait in your inventory upon catching Treasure. Materializes Golden Bait instead during the Year of the Seal."
+   },
+   {
+    "name": "Amphibious",
+    "description": "Increases the base stats of this pet by 100% during the Year of the Seal."
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "SHEEP",
+  "name": "Sheep",
+  "skill": "ALCHEMY",
+  "rarities": [
+   "COMMON",
+   "UNCOMMON",
+   "RARE",
+   "EPIC",
+   "LEGENDARY"
+  ],
+  "max_rarity_shown": "LEGENDARY",
+  "stats_at_lvl100": {
+   "Intelligence": "+100.0",
+   "Ability Damage": "+20.0%"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "Mana Saver",
+    "description": "Reduces the mana cost of abilities by 20%."
+   },
+   {
+    "name": "Overheal",
+    "description": "Gives a 10% shield after not taking damage for 10s"
+   },
+   {
+    "name": "Dungeon Wizard",
+    "description": "Increases your total mana by 25% while in dungeons"
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "SILVERFISH",
+  "name": "Silverfish",
+  "skill": "MINING",
+  "rarities": [
+   "COMMON",
+   "UNCOMMON",
+   "RARE",
+   "EPIC",
+   "LEGENDARY"
+  ],
+  "max_rarity_shown": "LEGENDARY",
+  "stats_at_lvl100": {
+   "Defense": "+100.0",
+   "Mining Fortune": "+20.0"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "Magnetic",
+    "description": "Earn +50% more Exp when mining."
+   },
+   {
+    "name": "Experienced Burrower",
+    "description": "Grants +30☯ Mining Wisdom."
+   },
+   {
+    "name": "Dexterity",
+    "description": "Grants +150 Mining Speed and permanent Haste 3."
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "SKELETON",
+  "name": "Skeleton",
+  "skill": "COMBAT",
+  "rarities": [
+   "COMMON",
+   "UNCOMMON",
+   "RARE",
+   "EPIC",
+   "LEGENDARY"
+  ],
+  "max_rarity_shown": "LEGENDARY",
+  "stats_at_lvl100": {
+   "Crit Chance": "+15.0%",
+   "Crit Damage": "+30.0%"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "Bone Arrows",
+    "description": "Increase arrow damage by 75% which is doubled while in dungeons"
+   },
+   {
+    "name": "Combo",
+    "description": "Gain a combo stack for every bow hit granting +3 Strength. Max 20 stacks, stacks disappear after 8 seconds."
+   },
+   {
+    "name": "Skeletal Defense",
+    "description": "Your skeleton shoots an arrow dealing 30x your Crit Damage when a mob gets close to you (5s cooldown)."
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "SLOTH",
+  "name": "Sloth",
+  "skill": "FORAGING",
+  "rarities": [
+   "COMMON",
+   "UNCOMMON",
+   "RARE",
+   "EPIC",
+   "LEGENDARY"
+  ],
+  "max_rarity_shown": "LEGENDARY",
+  "stats_at_lvl100": {
+   "Sweep": "+25.0",
+   "Foraging Fortune": "+25.0"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "Slow Start",
+    "description": "Every 60s, your next cut gains +25 Sweep and +50 Foraging Fortune."
+   },
+   {
+    "name": "Stronk Arm",
+    "description": "Gains +40 Sweep and +100 Foraging Fortune on Axe throws."
+   },
+   {
+    "name": "Starlyn's Favorite",
+    "description": "Cutting Trees give +20% more points towards Starlyn Contests."
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "SLUG",
+  "name": "Slug",
+  "skill": "FARMING",
+  "rarities": [
+   "EPIC",
+   "LEGENDARY"
+  ],
+  "max_rarity_shown": "LEGENDARY",
+  "stats_at_lvl100": {
+   "Defense": "+20.0",
+   "Intelligence": "+25.0"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "Slow and Steady",
+    "description": "When fishing in the Crimson Isle, Slugfish take 50% less time to catch."
+   },
+   {
+    "name": "Pest Friends",
+    "description": "Grants +40 Bonus Pest Chance."
+   },
+   {
+    "name": "Repugnant Aroma",
+    "description": "When farming in a plot affected by a Sprayonator, gain +100 Farming Fortune."
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "SNAIL",
+  "name": "Snail",
+  "skill": "MINING",
+  "rarities": [
+   "COMMON",
+   "UNCOMMON",
+   "RARE",
+   "EPIC",
+   "LEGENDARY"
+  ],
+  "max_rarity_shown": "LEGENDARY",
+  "stats_at_lvl100": {
+   "Defense": "+100.0",
+   "Intelligence": "+100.0"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "Red Sand Enjoyer",
+    "description": "Red Sand Minions work 30% faster while on your Private Island."
+   },
+   {
+    "name": "Slow and Steady",
+    "description": "Convert every 2 Speed you have above 100 into +1 Block Fortune."
+   },
+   {
+    "name": "Slimy Reach",
+    "description": "Grants +400 Mining Spread while mining Blocks."
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "SNOWMAN",
+  "name": "Snowman",
+  "skill": "COMBAT",
+  "rarities": [
+   "LEGENDARY",
+   "MYTHIC"
+  ],
+  "max_rarity_shown": "MYTHIC",
+  "stats_at_lvl100": {
+   "Damage": "+25.0",
+   "Strength": "+25.0",
+   "Crit Damage": "+25.0%"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "Blizzard",
+    "description": "Enemies within 16 blocks are slowed by 25% and deal 10% less damage."
+   },
+   {
+    "name": "Frostbite",
+    "description": "Your freezing aura slows enemy attacks causing you to take 10% reduced damage"
+   },
+   {
+    "name": "Snow Cannon",
+    "description": "Shoots a snowball towards an enemy when you attack dealing 20% of your last dealt melee damage, capped at 200,000. (1s cooldown)"
+   },
+   {
+    "name": "Ouch!",
+    "description": "Your snowballs have 50% chance of dealing double damage!"
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "SPIDER",
+  "name": "Spider",
+  "skill": "COMBAT",
+  "rarities": [
+   "COMMON",
+   "UNCOMMON",
+   "RARE",
+   "EPIC",
+   "LEGENDARY",
+   "MYTHIC"
+  ],
+  "max_rarity_shown": "MYTHIC",
+  "stats_at_lvl100": {
+   "Strength": "+50.0",
+   "Crit Chance": "+10.0%"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "One With The Spider",
+    "description": "Deal +150% damage to Arthropod mobs."
+   },
+   {
+    "name": "Web-weaver",
+    "description": "Upon hitting a monster, it becomes slowed by 40%."
+   },
+   {
+    "name": "Spider Whisperer",
+    "description": "Spider, Cave Spider and Tarantula minions work 30% faster while on your island."
+   },
+   {
+    "name": "Web Battlefield",
+    "description": "Killing mobs grants +6 Strength for 40s to all players staying within 20 blocks of where they died. Stacks up to 10 times."
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "SPINOSAURUS",
+  "name": "Spinosaurus",
+  "skill": "Fishing",
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "max_rarity_shown": "LEGENDARY",
+  "stats_at_lvl100": {
+   "Fishing Speed": "+50",
+   "Sea Creature Chance": "+5%",
+   "Trophy Chance": "+5%"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "Sharp Attitude",
+    "description": "Sea Creatures spawn with 10% of their maximum health missing."
+   },
+   {
+    "name": "Pursuit",
+    "description": "Increases the chance of catching GOLD and DIAMOND tier Trophy Fish by 10%."
+   },
+   {
+    "name": "Adaptive Predator",
+    "description": "Increases this pet's base stats by 50% during any Weather."
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "SPIRIT",
+  "name": "Spirit",
+  "skill": "COMBAT",
+  "rarities": [
+   "EPIC",
+   "LEGENDARY"
+  ],
+  "max_rarity_shown": "LEGENDARY",
+  "stats_at_lvl100": {
+   "Intelligence": "+100.0",
+   "Speed": "+30.0"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "Spirit Assistance",
+    "description": "Spawns and assists you when you are a ghost in Dungeons."
+   },
+   {
+    "name": "Spirit Cooldowns",
+    "description": "Reduces the cooldown of your ghost abilities in dungeons by 50%."
+   },
+   {
+    "name": "Half Life",
+    "description": "If you are the first player to die in a dungeon, the score penalty for that death is reduced to 1."
+   },
+   {
+    "name": "This pet's perks are active even",
+    "description": "when the pet is not summoned!"
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "SQUID",
+  "name": "Squid",
+  "skill": "FISHING",
+  "rarities": [
+   "COMMON",
+   "UNCOMMON",
+   "RARE",
+   "EPIC",
+   "LEGENDARY"
+  ],
+  "max_rarity_shown": "LEGENDARY",
+  "stats_at_lvl100": {
+   "Health": "+50.0",
+   "Intelligence": "+50.0"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "More Ink",
+    "description": "Gain a 100% chance to get double drops from squids"
+   },
+   {
+    "name": "Ink Specialty",
+    "description": "Buffs the Ink Wand by 40 Damage and 20 Strength."
+   },
+   {
+    "name": "Fishing Wisdom Boost",
+    "description": "Grants +30☯ Fishing Wisdom."
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "SUBZERO_WISP",
+  "name": "Subzero Wisp",
+  "skill": "Gabagool, feed to gain XP",
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "max_rarity_shown": "LEGENDARY",
+  "stats_at_lvl100": {
+   "Health": "+600.0",
+   "True Defense": "+35",
+   "Damage": "+25.0",
+   "Intelligence": "+250"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "Icehammer",
+    "description": "Lets you break fire pillars 2x faster, healing you for 50% of your max ❤ over 3s."
+   },
+   {
+    "name": "Bulwark",
+    "description": "Kill Blazes to gain defense against them and demons. Bonus: +0 & +0 Next Upgrade: +30 & +3 (0/100)"
+   },
+   {
+    "name": "Blaze Slayer",
+    "description": "Gain +50☯ Combat Wisdom towards Blazes."
+   },
+   {
+    "name": "Extinguish",
+    "description": "While in combat on the Crimson Isle, spawn a pool every 8s. Bathing in it heals 25%❤ now and 10%❤/s for 8s."
+   },
+   {
+    "name": "Ephemeral Stability",
+    "description": "Regenerate mana 40% faster"
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "TARANTULA",
+  "name": "Tarantula",
+  "skill": "COMBAT",
+  "rarities": [
+   "EPIC",
+   "LEGENDARY",
+   "MYTHIC"
+  ],
+  "max_rarity_shown": "MYTHIC",
+  "stats_at_lvl100": {
+   "Strength": "+10.0",
+   "Crit Chance": "+10.0%",
+   "Crit Damage": "+30.0%"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "Webbed Cells",
+    "description": "Tarantula Broodfather's Vitality reduction is 30% less effective against you."
+   },
+   {
+    "name": "Eight Legs",
+    "description": "Decreases the mana cost of Spider, Tarantula, Primordial and Spirit Boots by 50%."
+   },
+   {
+    "name": "Arachnid Slayer",
+    "description": "Gain +50☯ Combat Wisdom towards Spiders."
+   },
+   {
+    "name": "Web Battlefield",
+    "description": "Killing mobs grants +6 Strength for 40s to all players staying within 20 blocks of where they died. Stacks up to 10 times."
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "TIGER",
+  "name": "Tiger",
+  "skill": "COMBAT",
+  "rarities": [
+   "COMMON",
+   "UNCOMMON",
+   "RARE",
+   "EPIC",
+   "LEGENDARY"
+  ],
+  "max_rarity_shown": "LEGENDARY",
+  "stats_at_lvl100": {
+   "Strength": "+15.0",
+   "Crit Chance": "+5.0%",
+   "Crit Damage": "+50.0%",
+   "Ferocity": "+25.0"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "Merciless Swipe",
+    "description": "Gain +30% Ferocity."
+   },
+   {
+    "name": "Hemorrhage",
+    "description": "Melee attacks reduce healing by 55% for 10s."
+   },
+   {
+    "name": "Apex Predator",
+    "description": "Deal +100% damage against targets with no other mobs within 15 blocks."
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "TURTLE",
+  "name": "Turtle",
+  "skill": "COMBAT",
+  "rarities": [
+   "EPIC",
+   "LEGENDARY"
+  ],
+  "max_rarity_shown": "LEGENDARY",
+  "stats_at_lvl100": {
+   "Health": "+75.0",
+   "Defense": "+150.0",
+   "True Defense": "+15"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "Turtle Tactics",
+    "description": "Gain +30% Defense and an additional +10% Defense when standing still."
+   },
+   {
+    "name": "Genius Amniote",
+    "description": "Grants +2.5% Defense to 4 players within 50 blocks of you."
+   },
+   {
+    "name": "Unflippable",
+    "description": "Gain immunity to knockback"
+   },
+   {
+    "name": "Turtle Shell",
+    "description": "When under 40% maximum HP, you take 25% less damage. Gain +10 Vitality after taking 10 hits."
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "TYRANNOSAURUS",
+  "name": "T-Rex",
+  "skill": "Combat",
+  "rarities": [
+   "LEGENDARY"
+  ],
+  "max_rarity_shown": "LEGENDARY",
+  "stats_at_lvl100": {
+   "Strength": "+75",
+   "Crit Chance": "+5%",
+   "Ferocity": "+25"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "Close Combat",
+    "description": "Deal 100% more damage to enemies within 1.5 blocks."
+   },
+   {
+    "name": "Ferocious Roar",
+    "description": "Attacks have a 10% chance to stun the target (10s cooldown)."
+   },
+   {
+    "name": "Tyrant",
+    "description": "Combat stats granted by pet items on this pet are increased by 100%."
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "WITCH",
+  "name": "Witch",
+  "skill": "ALCHEMY",
+  "rarities": [
+   "COMMON",
+   "UNCOMMON",
+   "RARE",
+   "EPIC",
+   "LEGENDARY"
+  ],
+  "max_rarity_shown": "LEGENDARY",
+  "stats_at_lvl100": {
+   "Intelligence": "+100",
+   "Alchemy Wisdom": "+5"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "Toil and Trouble",
+    "description": "Increases your chance of dropping Ingredients during the Year of the Witch by 100%."
+   },
+   {
+    "name": "Alchemism",
+    "description": "Reduces how long Potions take to brew by 50%."
+   },
+   {
+    "name": "Witching Hour",
+    "description": "Increases the base stats of this pet by 100% during the Year of the Witch."
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "WITHER_SKELETON",
+  "name": "Wither Skeleton",
+  "skill": "MINING",
+  "rarities": [
+   "COMMON",
+   "UNCOMMON",
+   "RARE",
+   "EPIC",
+   "LEGENDARY"
+  ],
+  "max_rarity_shown": "LEGENDARY",
+  "stats_at_lvl100": {
+   "Defense": "+25.0",
+   "Strength": "+25.0",
+   "Crit Chance": "+5.0%",
+   "Crit Damage": "+25.0%",
+   "Intelligence": "+25.0"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "Stronger Bones",
+    "description": "Take 30% less damage from Skeletal mobs."
+   },
+   {
+    "name": "Wither Blood",
+    "description": "Deal 100% more damage to Wither mobs."
+   },
+   {
+    "name": "Death's Touch",
+    "description": "Upon hitting an enemy inflict the wither effect for 200% damage over 3 seconds Does not stack"
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "WOLF",
+  "name": "Wolf",
+  "skill": "COMBAT",
+  "rarities": [
+   "COMMON",
+   "UNCOMMON",
+   "RARE",
+   "EPIC",
+   "LEGENDARY"
+  ],
+  "max_rarity_shown": "LEGENDARY",
+  "stats_at_lvl100": {
+   "Health": "+50.0",
+   "True Defense": "+10.0",
+   "Crit Damage": "+10.0%",
+   "Speed": "+20.0"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "Alpha Dog",
+    "description": "Take 30% less damage from wolves"
+   },
+   {
+    "name": "Pack Leader",
+    "description": "Gain 15 Crit Damage for every nearby wolf monster Max 10 wolves"
+   },
+   {
+    "name": "Combat Wisdom Boost",
+    "description": "Grants +30☯ Combat Wisdom."
+   }
+  ],
+  "excluded": null
+ },
+ {
+  "id": "ZOMBIE",
+  "name": "Zombie",
+  "skill": "COMBAT",
+  "rarities": [
+   "COMMON",
+   "UNCOMMON",
+   "RARE",
+   "EPIC",
+   "LEGENDARY"
+  ],
+  "max_rarity_shown": "LEGENDARY",
+  "stats_at_lvl100": {
+   "Health": "+100.0",
+   "Crit Damage": "+30.0%"
+  },
+  "perks_at_max_rarity": [
+   {
+    "name": "Bite Shield",
+    "description": "Reduce the damage taken from zombies by 25%."
+   },
+   {
+    "name": "Rotten Blade",
+    "description": "Deal 150% more damage to Undead mobs"
+   },
+   {
+    "name": "Living Dead",
+    "description": "Increases all stats on Undead ༕ armor by 25%."
+   }
+  ],
+  "excluded": null
+ }
+]

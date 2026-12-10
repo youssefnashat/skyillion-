@@ -1,0 +1,2773 @@
+[
+ {
+  "id": "ABYSMAL_LASSO",
+  "name": "Abysmal Lasso",
+  "rarity": "COMMON",
+  "type": "LASSO",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {},
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Throw",
+    "trigger": "RIGHT CLICK",
+    "description": "Throw the Lasso at Forest creatures and hold them still until they lose all their stamina."
+   },
+   {
+    "kind": "Ability",
+    "name": "Reel In",
+    "trigger": "RIGHT CLICK",
+    "description": "Reel in creatures caught by the Lasso each time their stamina depletes."
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Abysmal_Lasso",
+  "excluded": null
+ },
+ {
+  "id": "ADVANCED_GARDENING_AXE",
+  "name": "Advanced Gardening Axe",
+  "rarity": "RARE",
+  "type": "FARMING TOOL",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Farming Fortune": 15
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Garden Level 6."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Advanced_Gardening_Axe",
+  "excluded": null
+ },
+ {
+  "id": "ADVANCED_GARDENING_HOE",
+  "name": "Advanced Gardening Hoe",
+  "rarity": "RARE",
+  "type": "FARMING TOOL",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Farming Fortune": 15
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Garden Level 3.",
+   "Requires Farming Skill 7."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Advanced_Gardening_Hoe",
+  "excluded": null
+ },
+ {
+  "id": "APEX_PRAEDATOR",
+  "name": "Savage Huntaxe - Praedator",
+  "rarity": "EPIC",
+  "type": "AXE",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Damage": 20
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Absorptio",
+    "trigger": "RIGHT CLICK",
+    "description": "This weapon lets you absorb 20% of the basic combat stats of any weapon."
+   },
+   {
+    "kind": "Ability",
+    "name": "Vis Temperata",
+    "trigger": null,
+    "description": "Each strike of this weapon has its damage capped at 33% of the enemy's max Health. This weapon cannot cause a fatal blow."
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Savage_Huntaxe_-_Praedator",
+  "excluded": null
+ },
+ {
+  "id": "AQUAMASTER_HYDROMAX",
+  "name": "AquaMaster™ Hydromax",
+  "rarity": "LEGENDARY",
+  "type": "WATERING CAN",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Water": 0
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Hydrate",
+    "trigger": "HOLD RIGHT CLICK",
+    "description": "Aim and hold in the direction of a plant to water it. Dispenses 350 water per second."
+   },
+   {
+    "kind": "Ability",
+    "name": "Fill",
+    "trigger": "RIGHT CLICK",
+    "description": "When aiming at a water source, fills your can back up with water."
+   },
+   {
+    "kind": "Ability",
+    "name": "Aquaburst EX",
+    "trigger": null,
+    "description": "Spreads water in a larger area at once."
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/AquaMaster%E2%84%A2_Hydromax",
+  "excluded": null
+ },
+ {
+  "id": "AQUAMASTER_X",
+  "name": "AquaMaster™ X",
+  "rarity": "EPIC",
+  "type": "WATERING CAN",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Water": 0
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Hydrate",
+    "trigger": "HOLD RIGHT CLICK",
+    "description": "Aim and hold in the direction of a plant to water it. Dispenses 300 water per second."
+   },
+   {
+    "kind": "Ability",
+    "name": "Fill",
+    "trigger": "RIGHT CLICK",
+    "description": "When aiming at a water source, fills your can back up with water."
+   },
+   {
+    "kind": "Ability",
+    "name": "Aquaburst",
+    "trigger": null,
+    "description": "Spreads water in a larger area at once."
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/AquaMaster%E2%84%A2_X",
+  "excluded": null
+ },
+ {
+  "id": "BANDAGED_MITHRIL_PICKAXE",
+  "name": "Bandaged Mithril Pickaxe",
+  "rarity": "UNCOMMON",
+  "type": "PICKAXE",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Damage": 30,
+   "Mining Speed": 250,
+   "Mining Fortune": 4
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Heart of the Mountain Tier 2."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Bandaged_Mithril_Pickaxe",
+  "excluded": null
+ },
+ {
+  "id": "BASIC_FISHING_NET",
+  "name": "Basic Fishing Net",
+  "rarity": "UNCOMMON",
+  "type": "FISHING NET",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Pull": 5
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Yoink",
+    "trigger": "RIGHT CLICK",
+    "description": "Throw your fishing net at swimming fish to catch them! Cooldown: 0.5s"
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Basic_Fishing_Net",
+  "excluded": null
+ },
+ {
+  "id": "BASIC_GARDENING_AXE",
+  "name": "Basic Gardening Axe",
+  "rarity": "UNCOMMON",
+  "type": "FARMING TOOL",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Farming Fortune": 10
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Garden Level 4."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Basic_Gardening_Axe",
+  "excluded": null,
+  "upgraded_from": "ADVANCED_GARDENING_AXE"
+ },
+ {
+  "id": "BASIC_GARDENING_HOE",
+  "name": "Basic Gardening Hoe",
+  "rarity": "UNCOMMON",
+  "type": "FARMING TOOL",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Farming Fortune": 10
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Farming Skill 5."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Basic_Gardening_Hoe",
+  "excluded": null,
+  "upgraded_from": "ADVANCED_GARDENING_HOE"
+ },
+ {
+  "id": "BINGHOE",
+  "name": "Binghoe",
+  "rarity": "EPIC",
+  "type": "FARMING TOOL",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Farming Fortune": 25
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Binghoe",
+  "excluded": null
+ },
+ {
+  "id": "BINGONIMBUS_2000",
+  "name": "Bingonimbus 2000",
+  "rarity": "EPIC",
+  "type": "PICKAXE",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Damage": 30,
+   "Mining Speed": 1500,
+   "Mining Fortune": 100
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Bingonimbus_2000",
+  "excluded": null
+ },
+ {
+  "id": "BINGO_LAVA_ROD",
+  "name": "Bingo Lava Rod",
+  "rarity": "RARE",
+  "type": "FISHING ROD",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Damage": 100,
+   "Strength": 100,
+   "Fishing Speed": 100,
+   "Sea Creature Chance": 15
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Bingo_Lava_Rod",
+  "excluded": null
+ },
+ {
+  "id": "BINGO_ROD",
+  "name": "Bingo Rod",
+  "rarity": "RARE",
+  "type": "FISHING ROD",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Damage": 125,
+   "Strength": 125,
+   "Fishing Speed": 100,
+   "Sea Creature Chance": 15
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Bingo_Rod",
+  "excluded": null
+ },
+ {
+  "id": "CACTUS_KNIFE",
+  "name": "Cactus Knife Mk. I",
+  "rarity": "UNCOMMON",
+  "type": "FARMING TOOL",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {},
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Swift Slicer",
+    "trigger": null,
+    "description": "Increases your speed cap by 100 while in The Garden."
+   }
+  ],
+  "requirements": [
+   "Requires Farming Skill 10.",
+   "Requires Garden Level 7."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Cactus_Knife",
+  "excluded": null,
+  "upgraded_from": "CACTUS_KNIFE_3"
+ },
+ {
+  "id": "CACTUS_KNIFE_2",
+  "name": "Cactus Knife Mk. II",
+  "rarity": "RARE",
+  "type": "FARMING TOOL",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {},
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Swift Slicer",
+    "trigger": null,
+    "description": "Increases your speed cap by 100 while in The Garden."
+   }
+  ],
+  "requirements": [
+   "Requires Farming Skill 15.",
+   "Requires Garden Level 7."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Cactus_Knife",
+  "excluded": null,
+  "upgraded_from": "CACTUS_KNIFE_3"
+ },
+ {
+  "id": "CACTUS_KNIFE_3",
+  "name": "Cactus Knife Mk. III",
+  "rarity": "EPIC",
+  "type": "FARMING TOOL",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {},
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Swift Slicer",
+    "trigger": null,
+    "description": "Increases your speed cap by 100 while in The Garden."
+   }
+  ],
+  "requirements": [
+   "Requires Farming Skill 20.",
+   "Requires Garden Level 7."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Cactus_Knife",
+  "excluded": null
+ },
+ {
+  "id": "CARNIVAL_FISHING_ROD",
+  "name": "Carnival Rod",
+  "rarity": "UNCOMMON",
+  "type": "FISHING ROD",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {},
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Carnival_Rod",
+  "excluded": null
+ },
+ {
+  "id": "CARNIVAL_SHOVEL",
+  "name": "Carnival Shovel",
+  "rarity": "UNCOMMON",
+  "type": "SHOVEL",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {},
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Carnival_Shovel",
+  "excluded": null
+ },
+ {
+  "id": "CHALLENGE_ROD",
+  "name": "Challenging Rod",
+  "rarity": "UNCOMMON",
+  "type": "FISHING ROD",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Damage": 75,
+   "Strength": 75,
+   "Fishing Speed": 35,
+   "Sea Creature Chance": 2,
+   "Treasure Chance": 0.5
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Fishing Skill 5."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Challenging_Rod",
+  "excluded": null,
+  "upgraded_from": "ROD_OF_THE_SEA"
+ },
+ {
+  "id": "CHAMP_ROD",
+  "name": "Rod of Champions",
+  "rarity": "RARE",
+  "type": "FISHING ROD",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Damage": 100,
+   "Strength": 100,
+   "Fishing Speed": 50,
+   "Sea Creature Chance": 8
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Fishing Skill 15."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Rod_of_Champions",
+  "excluded": null,
+  "upgraded_from": "ROD_OF_THE_SEA"
+ },
+ {
+  "id": "CHISEL",
+  "name": "Chisel",
+  "rarity": "COMMON",
+  "type": "CHISEL",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Charges": 16
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Chisel",
+  "excluded": null
+ },
+ {
+  "id": "COCO_CHOPPER",
+  "name": "Cocoa Chopper Mk. I",
+  "rarity": "UNCOMMON",
+  "type": "FARMING TOOL",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Cocoa Beans Fortune": 4,
+   "Farming Wisdom": 1
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Farming Skill 10.",
+   "Requires Garden Level 8."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Cocoa_Chopper",
+  "excluded": null,
+  "upgraded_from": "COCO_CHOPPER_3"
+ },
+ {
+  "id": "COCO_CHOPPER_2",
+  "name": "Cocoa Chopper Mk. II",
+  "rarity": "RARE",
+  "type": "FARMING TOOL",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Cocoa Beans Fortune": 4,
+   "Farming Wisdom": 1
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Farming Skill 15.",
+   "Requires Garden Level 8."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Cocoa_Chopper",
+  "excluded": null,
+  "upgraded_from": "COCO_CHOPPER_3"
+ },
+ {
+  "id": "COCO_CHOPPER_3",
+  "name": "Cocoa Chopper Mk. III",
+  "rarity": "EPIC",
+  "type": "FARMING TOOL",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Cocoa Beans Fortune": 4,
+   "Farming Wisdom": 1
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Farming Skill 20.",
+   "Requires Garden Level 8."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Cocoa_Chopper",
+  "excluded": null
+ },
+ {
+  "id": "CURSUS_FERAE",
+  "name": "Reinforced Huntaxe - Cursus",
+  "rarity": "RARE",
+  "type": "AXE",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Damage": 15
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Absorptio",
+    "trigger": "RIGHT CLICK",
+    "description": "This weapon lets you absorb 15% of the basic combat stats of any weapon."
+   },
+   {
+    "kind": "Ability",
+    "name": "Vis Temperata",
+    "trigger": null,
+    "description": "Each strike of this weapon has its damage capped at 25% of the enemy's max Health. This weapon cannot cause a fatal blow."
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Reinforced_Huntaxe_-_Cursus",
+  "excluded": null
+ },
+ {
+  "id": "DECENT_AXE",
+  "name": "Decent Axe",
+  "rarity": "RARE",
+  "type": "AXE",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Damage": 20,
+   "Sweep": 24,
+   "Foraging Fortune": 5
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Throwing Axe",
+    "trigger": "RIGHT CLICK",
+    "description": "While on Foraging Islands, throw your Axe at a tree! It will sweep 50% of the logs it normally would! Cooldown: 1s"
+   }
+  ],
+  "requirements": [
+   "Requires Foraging Skill 15."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Decent_Axe",
+  "excluded": null
+ },
+ {
+  "id": "DIRT_ROD",
+  "name": "Dirt Rod",
+  "rarity": "UNCOMMON",
+  "type": "FISHING ROD",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Fishing Speed": 20,
+   "Purchased for": 666666666
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Dirt_Rod",
+  "excluded": null
+ },
+ {
+  "id": "DIVAN_DRILL",
+  "name": "Divan's Drill",
+  "rarity": "MYTHIC",
+  "type": "DRILL",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Damage": 75,
+   "Mining Speed": 1800,
+   "Mining Fortune": 150,
+   "Fuel": 3000
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Heart of the Mountain Tier 7."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Divan%27s_Drill",
+  "excluded": null
+ },
+ {
+  "id": "DUNGEONBREAKER",
+  "name": "Dungeonbreaker",
+  "rarity": "SPECIAL",
+  "type": "DUNGEON PICKAXE",
+  "category": "tool",
+  "dungeon": true,
+  "stats": {
+   "Speed": 20,
+   "Charges": 20
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Dungeon Breaker DIG",
+    "trigger": null,
+    "description": "While in The Catacombs, consume 1⸕ charge to break a block. 20 blocks can be broken at a time, and re-appear after 10s. 2⸕ charges are regenerated each second."
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Dungeonbreaker",
+  "excluded": null
+ },
+ {
+  "id": "EFFICIENT_AXE",
+  "name": "Efficient Axe",
+  "rarity": "UNCOMMON",
+  "type": "AXE",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Damage": 25
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Efficient_Axe",
+  "excluded": null
+ },
+ {
+  "id": "ELLES_LAVA_ROD",
+  "name": "Elle's Lava Rod",
+  "rarity": "SPECIAL",
+  "type": "FISHING ROD",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Damage": 50,
+   "Strength": 50,
+   "Fishing Speed": 8
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Elle%27s_Lava_Rod",
+  "excluded": null
+ },
+ {
+  "id": "ELLES_PICKAXE",
+  "name": "Elle's Pickaxe",
+  "rarity": "SPECIAL",
+  "type": "PICKAXE",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Damage": 10,
+   "Mining Speed": 250
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Elle%27s_Pickaxe",
+  "excluded": null
+ },
+ {
+  "id": "ENCHANTED_SHEARS",
+  "name": "Enchanted Shears",
+  "rarity": "COMMON",
+  "type": "SHEARS",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {},
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Enchanted_Shears",
+  "excluded": null
+ },
+ {
+  "id": "ENTANGLER_LASSO",
+  "name": "Entangler Lasso",
+  "rarity": "RARE",
+  "type": "LASSO",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {},
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Throw",
+    "trigger": "RIGHT CLICK",
+    "description": "Throw the Lasso at Forest creatures and hold them still until they lose all their stamina."
+   },
+   {
+    "kind": "Ability",
+    "name": "Reel In",
+    "trigger": "RIGHT CLICK",
+    "description": "Reel in creatures caught by the Lasso each time their stamina depletes."
+   },
+   {
+    "kind": "Ability",
+    "name": "Tug",
+    "trigger": null,
+    "description": "Grants +2.5 Hunting Fortune on Forest Shards caught with this Lasso."
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Entangler_Lasso",
+  "excluded": null
+ },
+ {
+  "id": "EVERSTRETCH_LASSO",
+  "name": "Everstretch Lasso",
+  "rarity": "EPIC",
+  "type": "LASSO",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {},
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Throw",
+    "trigger": "RIGHT CLICK",
+    "description": "Throw the Lasso at Forest creatures and hold them still until they lose all their stamina."
+   },
+   {
+    "kind": "Ability",
+    "name": "Reel In",
+    "trigger": "RIGHT CLICK",
+    "description": "Reel in creatures caught by the Lasso each time their stamina depletes."
+   },
+   {
+    "kind": "Ability",
+    "name": "Wrangle",
+    "trigger": null,
+    "description": "Grants +5 Hunting Fortune on Forest Shards caught with this Lasso."
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Everstretch_Lasso",
+  "excluded": null
+ },
+ {
+  "id": "FIGSTONE_AXE",
+  "name": "Figstone Splitter",
+  "rarity": "RARE",
+  "type": "AXE",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Damage": 50,
+   "Strength": 15,
+   "Sweep": 25,
+   "Foraging Fortune": 35,
+   "Current Bonus": 0,
+   "Next Upgrade": 1,
+   "Logs Cut": 0
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Super Frenzy",
+    "trigger": null,
+    "description": "Gains 1 Sweep every 10,000 Logs cut on Galatea. (max 20) Current Bonus: +0 Next Upgrade: +1 (0/10,000)"
+   }
+  ],
+  "requirements": [
+   "Requires Foraging Skill 15."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Figstone_Splitter",
+  "excluded": null
+ },
+ {
+  "id": "FIG_AXE",
+  "name": "Fig Hew",
+  "rarity": "UNCOMMON",
+  "type": "AXE",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Damage": 30,
+   "Strength": 10,
+   "Sweep": 15,
+   "Foraging Fortune": 20,
+   "Current Bonus": 0,
+   "Next Upgrade": 1,
+   "Logs Cut": 0
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Frenzy",
+    "trigger": null,
+    "description": "Gains 1 Sweep every 2,000 Logs cut on Galatea. (max 20) Current Bonus: +0 Next Upgrade: +1 (0/2,000)"
+   }
+  ],
+  "requirements": [
+   "Requires Foraging Skill 12."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Fig_Hew",
+  "excluded": null
+ },
+ {
+  "id": "FLINT_SHOVEL",
+  "name": "Flint Shovel",
+  "rarity": "COMMON",
+  "type": "SHOVEL",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {},
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Flint_Shovel",
+  "excluded": null
+ },
+ {
+  "id": "FRACTURED_MITHRIL_PICKAXE",
+  "name": "Fractured Mithril Pickaxe",
+  "rarity": "UNCOMMON",
+  "type": "PICKAXE",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Damage": 30,
+   "Mining Speed": 225,
+   "Mining Fortune": 2
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Fractured_Mithril_Pickaxe",
+  "excluded": null
+ },
+ {
+  "id": "FUNGI_CUTTER",
+  "name": "Fungi Cutter Mk. I",
+  "rarity": "UNCOMMON",
+  "type": "FARMING TOOL",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {},
+  "abilities": [],
+  "requirements": [
+   "Requires Farming Skill 10.",
+   "Requires Garden Level 9."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Fungi_Cutter",
+  "excluded": null,
+  "upgraded_from": "FUNGI_CUTTER_3"
+ },
+ {
+  "id": "FUNGI_CUTTER_2",
+  "name": "Fungi Cutter Mk. II",
+  "rarity": "RARE",
+  "type": "FARMING TOOL",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {},
+  "abilities": [],
+  "requirements": [
+   "Requires Farming Skill 15.",
+   "Requires Garden Level 9."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Fungi_Cutter",
+  "excluded": null,
+  "upgraded_from": "FUNGI_CUTTER_3"
+ },
+ {
+  "id": "FUNGI_CUTTER_3",
+  "name": "Fungi Cutter Mk. III",
+  "rarity": "EPIC",
+  "type": "FARMING TOOL",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {},
+  "abilities": [],
+  "requirements": [
+   "Requires Farming Skill 20.",
+   "Requires Garden Level 9."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Fungi_Cutter",
+  "excluded": null
+ },
+ {
+  "id": "GEMSTONE_DRILL_1",
+  "name": "Ruby Drill TX-15",
+  "rarity": "RARE",
+  "type": "DRILL",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Damage": 75,
+   "Mining Speed": 150,
+   "Pristine": 0.5,
+   "Gemstone Fortune": 60,
+   "Fuel": 3000
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Heart of the Mountain Tier 4."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Ruby_Drill_TX-15",
+  "excluded": null,
+  "upgraded_from": "GEMSTONE_DRILL_4"
+ },
+ {
+  "id": "GEMSTONE_DRILL_2",
+  "name": "Gemstone Drill LT-522",
+  "rarity": "RARE",
+  "type": "DRILL",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Damage": 75,
+   "Mining Speed": 300,
+   "Pristine": 1,
+   "Gemstone Fortune": 80,
+   "Fuel": 3000
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Heart of the Mountain Tier 4."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Gemstone_Drill_LT-522",
+  "excluded": null,
+  "upgraded_from": "GEMSTONE_DRILL_4"
+ },
+ {
+  "id": "GEMSTONE_DRILL_3",
+  "name": "Topaz Drill KGR-12",
+  "rarity": "EPIC",
+  "type": "DRILL",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Damage": 75,
+   "Mining Speed": 450,
+   "Pristine": 1.5,
+   "Gemstone Fortune": 100,
+   "Fuel": 3000
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Heart of the Mountain Tier 5."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Topaz_Drill_KGR-12",
+  "excluded": null,
+  "upgraded_from": "GEMSTONE_DRILL_4"
+ },
+ {
+  "id": "GEMSTONE_DRILL_4",
+  "name": "Jasper Drill X",
+  "rarity": "EPIC",
+  "type": "DRILL",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Damage": 75,
+   "Mining Speed": 600,
+   "Pristine": 2,
+   "Gemstone Fortune": 120,
+   "Fuel": 3000
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Heart of the Mountain Tier 6."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Jasper_Drill_X",
+  "excluded": null
+ },
+ {
+  "id": "GEMSTONE_GAUNTLET",
+  "name": "Gemstone Gauntlet",
+  "rarity": "LEGENDARY",
+  "type": "GAUNTLET",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Damage": 300,
+   "Strength": 50,
+   "Mining Speed": 800
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Reduced To Atoms",
+    "trigger": null,
+    "description": "On Mining Islands, mobs hit by this Gauntlet will drop the same Gemstones as your filled Gemstone Slots. Cooldown: 2s"
+   },
+   {
+    "kind": "Ability",
+    "name": "Kinetic",
+    "trigger": null,
+    "description": "Killing mobs on Mining Islands reduces your Forge Timers by 0s. (+0.5s per Perfect Gemstone) Cooldown: 1s"
+   }
+  ],
+  "requirements": [
+   "Requires Heart of the Mountain Tier 6."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Gemstone_Gauntlet",
+  "excluded": null
+ },
+ {
+  "id": "GIANT_FISHING_ROD",
+  "name": "Giant Fishing Rod",
+  "rarity": "LEGENDARY",
+  "type": "FISHING ROD",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Double Hook Chance": 10,
+   "Purchased for": 666666666
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Giant_Fishing_Rod",
+  "excluded": null
+ },
+ {
+  "id": "GIGANTIC_FISHING_NET",
+  "name": "Gigantic Fishing Net",
+  "rarity": "LEGENDARY",
+  "type": "FISHING NET",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Pull": 100,
+   "Throw Distance": 150
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Yoink",
+    "trigger": "RIGHT CLICK",
+    "description": "Throw your fishing net at swimming fish to catch them! Cooldown: 0.5s"
+   },
+   {
+    "kind": "Ability",
+    "name": "Overhaul",
+    "trigger": null,
+    "description": "Grants +10 Hunting Fortune on Water Shards caught with this net."
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Gigantic_Fishing_Net",
+  "excluded": null
+ },
+ {
+  "id": "GLACITE_CHISEL",
+  "name": "Glacite-Plated Chisel",
+  "rarity": "EPIC",
+  "type": "CHISEL",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Charges": 20
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Heart of the Mountain Tier 9."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Glacite-Plated_Chisel",
+  "excluded": null,
+  "upgraded_from": "CHISEL"
+ },
+ {
+  "id": "HELIX_CHOPPER",
+  "name": "Helix Chopper",
+  "rarity": "EPIC",
+  "type": "AXE",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Damage": 75,
+   "Strength": 25,
+   "Sweep": 50,
+   "Foraging Fortune": 50,
+   "Current Bonus": 0,
+   "Next Upgrade": 1,
+   "Logs Cut": 0
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Mega Frenzy",
+    "trigger": null,
+    "description": "Gains 1 Sweep every 20,000 Logs cut on Galatea. (max 40) Current Bonus: +0 Next Upgrade: +1 (0/20,000)"
+   }
+  ],
+  "requirements": [
+   "Requires Foraging Skill 20."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Helix_Chopper",
+  "excluded": null
+ },
+ {
+  "id": "HELLFIRE_ROD",
+  "name": "Hellfire Rod",
+  "rarity": "LEGENDARY",
+  "type": "FISHING ROD",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Damage": 225,
+   "Strength": 225,
+   "Fishing Speed": 60,
+   "Sea Creature Chance": 20,
+   "Trophy Chance": 25
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Fishing Skill 35."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Hellfire_Rod",
+  "excluded": null
+ },
+ {
+  "id": "HYDRO_CAN_1000",
+  "name": "HydroCan™ 1000",
+  "rarity": "COMMON",
+  "type": "WATERING CAN",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Water": 0
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Hydrate",
+    "trigger": "HOLD RIGHT CLICK",
+    "description": "Aim and hold in the direction of a plant to water it. Dispenses 150 water per second."
+   },
+   {
+    "kind": "Ability",
+    "name": "Fill",
+    "trigger": "RIGHT CLICK",
+    "description": "When aiming at a water source, fills your can back up with water."
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/HydroCan%E2%84%A2_1000",
+  "excluded": null
+ },
+ {
+  "id": "HYDRO_CAN_TURBO_2000",
+  "name": "HydroCan™ Turbo 2000",
+  "rarity": "UNCOMMON",
+  "type": "WATERING CAN",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Water": 0
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Hydrate",
+    "trigger": "HOLD RIGHT CLICK",
+    "description": "Aim and hold in the direction of a plant to water it. Dispenses 200 water per second."
+   },
+   {
+    "kind": "Ability",
+    "name": "Fill",
+    "trigger": "RIGHT CLICK",
+    "description": "When aiming at a water source, fills your can back up with water."
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/HydroCan%E2%84%A2_Turbo_2000",
+  "excluded": null
+ },
+ {
+  "id": "HYDRO_CAN_ULTRA_3000",
+  "name": "HydroCan™ Ultra 3000",
+  "rarity": "RARE",
+  "type": "WATERING CAN",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Water": 0
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Hydrate",
+    "trigger": "HOLD RIGHT CLICK",
+    "description": "Aim and hold in the direction of a plant to water it. Dispenses 250 water per second."
+   },
+   {
+    "kind": "Ability",
+    "name": "Fill",
+    "trigger": "RIGHT CLICK",
+    "description": "When aiming at a water source, fills your can back up with water."
+   },
+   {
+    "kind": "Ability",
+    "name": "Aquaburst",
+    "trigger": null,
+    "description": "Spreads water in a larger area at once."
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/HydroCan%E2%84%A2_Ultra_3000",
+  "excluded": null
+ },
+ {
+  "id": "ICEBREAKER",
+  "name": "Icebreaker",
+  "rarity": "SPECIAL",
+  "type": "PICKAXE",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {},
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Icebreaker",
+  "excluded": null
+ },
+ {
+  "id": "INFERNO_ROD",
+  "name": "Inferno Rod",
+  "rarity": "EPIC",
+  "type": "FISHING ROD",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Damage": 200,
+   "Strength": 200,
+   "Fishing Speed": 50,
+   "Sea Creature Chance": 15,
+   "Trophy Chance": 20
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Fishing Skill 30."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Inferno_Rod",
+  "excluded": null,
+  "upgraded_from": "HELLFIRE_ROD"
+ },
+ {
+  "id": "INFINI_VACUUM",
+  "name": "InfiniVacuum™",
+  "rarity": "EPIC",
+  "type": "VACUUM",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Damage": 300,
+   "Farming Fortune": 20,
+   "Vacuum Bag": 0
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Vacuum",
+    "trigger": "HOLD RIGHT CLICK",
+    "description": "Deals 300 Damage per second to nearby Pests."
+   },
+   {
+    "kind": "Ability",
+    "name": "Pest Tracker",
+    "trigger": "LEFT CLICK",
+    "description": "Leads you in the direction of the nearest Pest. Cooldown: 1s"
+   }
+  ],
+  "requirements": [
+   "Requires Garden Level 5."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/InfiniVacuum%E2%84%A2",
+  "excluded": null,
+  "upgraded_from": "SKYMART_VACUUM"
+ },
+ {
+  "id": "INFINI_VACUUM_HOOVERIUS",
+  "name": "InfiniVacuum™ Hooverius",
+  "rarity": "LEGENDARY",
+  "type": "VACUUM",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Damage": 400,
+   "Farming Fortune": 25,
+   "Vacuum Bag": 0
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Vacuum",
+    "trigger": "HOLD RIGHT CLICK",
+    "description": "Deals 400 Damage per second to nearby Pests."
+   },
+   {
+    "kind": "Ability",
+    "name": "Pest Tracker",
+    "trigger": "LEFT CLICK",
+    "description": "Leads you in the direction of the nearest Pest. Cooldown: 1s"
+   },
+   {
+    "kind": "Ability",
+    "name": "Stereo Harmony SNEAK",
+    "trigger": "LEFT CLICK",
+    "description": "Plays vinyls at a frequency only Pests can hear. Certain Pests are more likely to appear when certain vinyls are playing."
+   }
+  ],
+  "requirements": [
+   "Requires Garden Level 5."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/InfiniVacuum%E2%84%A2_Hooverius",
+  "excluded": null,
+  "upgraded_from": "SKYMART_VACUUM"
+ },
+ {
+  "id": "JUNGLE_AXE",
+  "name": "Spruce Axe",
+  "rarity": "UNCOMMON",
+  "type": "AXE",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Sweep": 4
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Throwing Axe",
+    "trigger": "RIGHT CLICK",
+    "description": "While on Foraging Islands, throw your Axe at a tree! It will sweep 50% of the logs it normally would! Cooldown: 1s"
+   },
+   {
+    "kind": "Ability",
+    "name": "Park Enjoyer",
+    "trigger": null,
+    "description": "Gain +50 Foraging Fortune while in The Park."
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Spruce_Axe",
+  "excluded": null
+ },
+ {
+  "id": "JUNGLE_PICKAXE",
+  "name": "Jungle Pickaxe",
+  "rarity": "UNCOMMON",
+  "type": "PICKAXE",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Damage": 50,
+   "Mining Speed": 330
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Heart of the Mountain Tier 4."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Jungle_Pickaxe",
+  "excluded": null
+ },
+ {
+  "id": "LAPIS_PICKAXE",
+  "name": "Lapis Pickaxe",
+  "rarity": "UNCOMMON",
+  "type": "PICKAXE",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Damage": 20,
+   "Mining Speed": 200
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Lapis_Pickaxe",
+  "excluded": null
+ },
+ {
+  "id": "LEGEND_ROD",
+  "name": "Rod of Legends",
+  "rarity": "EPIC",
+  "type": "FISHING ROD",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Damage": 125,
+   "Strength": 125,
+   "Fishing Speed": 65,
+   "Sea Creature Chance": 12
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Fishing Skill 20."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Rod_of_Legends",
+  "excluded": null,
+  "upgraded_from": "ROD_OF_THE_SEA"
+ },
+ {
+  "id": "MAGMA_ROD",
+  "name": "Magma Rod",
+  "rarity": "RARE",
+  "type": "FISHING ROD",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Damage": 175,
+   "Strength": 175,
+   "Fishing Speed": 40,
+   "Sea Creature Chance": 10,
+   "Trophy Chance": 15
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Fishing Skill 27."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Magma_Rod",
+  "excluded": null,
+  "upgraded_from": "HELLFIRE_ROD"
+ },
+ {
+  "id": "MEDIUM_FISHING_NET",
+  "name": "Medium Fishing Net",
+  "rarity": "RARE",
+  "type": "FISHING NET",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Pull": 25,
+   "Throw Distance": 50
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Yoink",
+    "trigger": "RIGHT CLICK",
+    "description": "Throw your fishing net at swimming fish to catch them! Cooldown: 0.5s"
+   },
+   {
+    "kind": "Ability",
+    "name": "Grab",
+    "trigger": null,
+    "description": "Grants +2.5 Hunting Fortune on Water Shards caught with this net."
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Medium_Fishing_Net",
+  "excluded": null
+ },
+ {
+  "id": "MELON_DICER",
+  "name": "Melon Dicer Mk. I",
+  "rarity": "UNCOMMON",
+  "type": "FARMING TOOL",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Melon Slice Fortune": 4,
+   "Farming Wisdom": 1
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Farming Skill 10.",
+   "Requires Garden Level 6."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Melon_Dicer",
+  "excluded": null,
+  "upgraded_from": "MELON_DICER_3"
+ },
+ {
+  "id": "MELON_DICER_2",
+  "name": "Melon Dicer Mk. II",
+  "rarity": "RARE",
+  "type": "FARMING TOOL",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Melon Slice Fortune": 4,
+   "Farming Wisdom": 1
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Farming Skill 15.",
+   "Requires Garden Level 6."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Melon_Dicer",
+  "excluded": null,
+  "upgraded_from": "MELON_DICER_3"
+ },
+ {
+  "id": "MELON_DICER_3",
+  "name": "Melon Dicer Mk. III",
+  "rarity": "EPIC",
+  "type": "FARMING TOOL",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Melon Slice Fortune": 4,
+   "Farming Wisdom": 1
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Farming Skill 20.",
+   "Requires Garden Level 6."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Melon_Dicer",
+  "excluded": null
+ },
+ {
+  "id": "MITHRIL_DRILL_1",
+  "name": "Mithril Drill SX-R226",
+  "rarity": "RARE",
+  "type": "DRILL",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Damage": 65,
+   "Mining Speed": 450,
+   "Mining Fortune": 15,
+   "Fuel": 3000
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Heart of the Mountain Tier 2."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Mithril_Drill_SX-R226",
+  "excluded": null,
+  "upgraded_from": "MITHRIL_DRILL_2"
+ },
+ {
+  "id": "MITHRIL_DRILL_2",
+  "name": "Mithril Drill SX-R326",
+  "rarity": "RARE",
+  "type": "DRILL",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Damage": 65,
+   "Mining Speed": 600,
+   "Mining Fortune": 20,
+   "Fuel": 3000
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Heart of the Mountain Tier 3."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Mithril_Drill_SX-R326",
+  "excluded": null
+ },
+ {
+  "id": "MITHRIL_PICKAXE",
+  "name": "Mithril Pickaxe",
+  "rarity": "UNCOMMON",
+  "type": "PICKAXE",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Damage": 40,
+   "Mining Speed": 300,
+   "Mining Fortune": 7
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Heart of the Mountain Tier 2."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Mithril_Pickaxe",
+  "excluded": null
+ },
+ {
+  "id": "MOBYS_SHEARS",
+  "name": "Moby's Shears",
+  "rarity": "RARE",
+  "type": "SHEARS",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {},
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Moby%27s_Shears",
+  "excluded": null
+ },
+ {
+  "id": "NEX_TITANUM",
+  "name": "Prime Huntaxe - Nex Titanum",
+  "rarity": "LEGENDARY",
+  "type": "AXE",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Damage": 25
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Absorptio",
+    "trigger": "RIGHT CLICK",
+    "description": "This weapon lets you absorb 25% of the basic combat stats of any weapon."
+   },
+   {
+    "kind": "Ability",
+    "name": "Vis Temperata",
+    "trigger": null,
+    "description": "Each strike of this weapon has its damage capped at 50% of the enemy's max Health. This weapon cannot cause a fatal blow."
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Prime_Huntaxe_-_Nex_Titanum",
+  "excluded": null
+ },
+ {
+  "id": "PERFECT_CHISEL",
+  "name": "Perfect Chisel",
+  "rarity": "LEGENDARY",
+  "type": "CHISEL",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Charges": 22
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Heart of the Mountain Tier 10."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Perfect_Chisel",
+  "excluded": null,
+  "upgraded_from": "CHISEL"
+ },
+ {
+  "id": "PICKONIMBUS",
+  "name": "Pickonimbus 2000",
+  "rarity": "EPIC",
+  "type": "PICKAXE",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Damage": 30,
+   "Mining Speed": 750
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Heart of the Mountain Tier 4."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Pickonimbus_2000",
+  "excluded": null
+ },
+ {
+  "id": "POLISHED_TOPAZ_ROD",
+  "name": "Topaz Rod",
+  "rarity": "RARE",
+  "type": "FISHING ROD",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Damage": 100,
+   "Strength": 100,
+   "Fishing Speed": 40,
+   "Sea Creature Chance": 10
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Fishing Skill 19.",
+   "Requires Heart of the Mountain Tier 5."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Topaz_Rod",
+  "excluded": null
+ },
+ {
+  "id": "PROMISING_AXE",
+  "name": "Promising Axe",
+  "rarity": "UNCOMMON",
+  "type": "AXE",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Damage": 25,
+   "Blocks Broken": 0
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Promising_Axe",
+  "excluded": null
+ },
+ {
+  "id": "PROMISING_PICKAXE",
+  "name": "Promising Pickaxe",
+  "rarity": "UNCOMMON",
+  "type": "PICKAXE",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Damage": 20,
+   "Mining Speed": 50,
+   "Blocks Mined": 0
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Stored Potential",
+    "trigger": null,
+    "description": "Grants +10 Mining Speed for every 100 blocks mined. (Max +250 Mining Speed)"
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Promising_Pickaxe",
+  "excluded": null
+ },
+ {
+  "id": "PROMISING_SPADE",
+  "name": "Promising Shovel",
+  "rarity": "UNCOMMON",
+  "type": "SHOVEL",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Blocks Broken": 0
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Promising_Shovel",
+  "excluded": null
+ },
+ {
+  "id": "PUMPKIN_DICER",
+  "name": "Pumpkin Dicer Mk. I",
+  "rarity": "UNCOMMON",
+  "type": "FARMING TOOL",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Pumpkin Fortune": 4,
+   "Farming Wisdom": 1
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Farming Skill 10.",
+   "Requires Garden Level 4."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Pumpkin_Dicer",
+  "excluded": null,
+  "upgraded_from": "PUMPKIN_DICER_3"
+ },
+ {
+  "id": "PUMPKIN_DICER_2",
+  "name": "Pumpkin Dicer Mk. II",
+  "rarity": "RARE",
+  "type": "FARMING TOOL",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Pumpkin Fortune": 4,
+   "Farming Wisdom": 1
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Farming Skill 15.",
+   "Requires Garden Level 4."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Pumpkin_Dicer",
+  "excluded": null,
+  "upgraded_from": "PUMPKIN_DICER_3"
+ },
+ {
+  "id": "PUMPKIN_DICER_3",
+  "name": "Pumpkin Dicer Mk. III",
+  "rarity": "EPIC",
+  "type": "FARMING TOOL",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Pumpkin Fortune": 4,
+   "Farming Wisdom": 1
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Farming Skill 20.",
+   "Requires Garden Level 4."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Pumpkin_Dicer",
+  "excluded": null
+ },
+ {
+  "id": "REFINED_MITHRIL_PICKAXE",
+  "name": "Refined Mithril Pickaxe",
+  "rarity": "RARE",
+  "type": "PICKAXE",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Damage": 50,
+   "Mining Speed": 350,
+   "Mining Fortune": 10
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Heart of the Mountain Tier 3."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Refined_Mithril_Pickaxe",
+  "excluded": null
+ },
+ {
+  "id": "REFINED_TITANIUM_PICKAXE",
+  "name": "Polished Titanium Pickaxe",
+  "rarity": "RARE",
+  "type": "PICKAXE",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Damage": 65,
+   "Mining Speed": 200
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Heart of the Mountain Tier 4."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Polished_Titanium_Pickaxe",
+  "excluded": null
+ },
+ {
+  "id": "REINFORCED_CHISEL",
+  "name": "Reinforced Chisel",
+  "rarity": "RARE",
+  "type": "CHISEL",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Charges": 18
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Heart of the Mountain Tier 8."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Reinforced_Chisel",
+  "excluded": null,
+  "upgraded_from": "CHISEL"
+ },
+ {
+  "id": "ROD_OF_THE_SEA",
+  "name": "Rod of the Sea",
+  "rarity": "LEGENDARY",
+  "type": "FISHING ROD",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Damage": 150,
+   "Strength": 150,
+   "Fishing Speed": 80,
+   "Sea Creature Chance": 15
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Fishing Skill 24."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Rod_of_the_Sea",
+  "excluded": null
+ },
+ {
+  "id": "ROOKIE_AXE",
+  "name": "Rookie Foraging Axe",
+  "rarity": "COMMON",
+  "type": "AXE",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Damage": 20
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Rookie_Foraging_Axe",
+  "excluded": null
+ },
+ {
+  "id": "ROOKIE_FARMING_AXE",
+  "name": "Rookie Farming Axe",
+  "rarity": "COMMON",
+  "type": "FARMING TOOL",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Farming Fortune": 5
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Farming Skill 1."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Rookie_Farming_Axe",
+  "excluded": null
+ },
+ {
+  "id": "ROOKIE_HOE",
+  "name": "Rookie Hoe",
+  "rarity": "COMMON",
+  "type": "FARMING TOOL",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Farming Fortune": 5
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Farming Skill 1."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Rookie_Hoe",
+  "excluded": null,
+  "upgraded_from": "ADVANCED_GARDENING_HOE"
+ },
+ {
+  "id": "ROOKIE_PICKAXE",
+  "name": "Rookie Pickaxe",
+  "rarity": "COMMON",
+  "type": "PICKAXE",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Damage": 15,
+   "Mining Speed": 150,
+   "Ore Fortune": 5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Rookie_Pickaxe",
+  "excluded": null
+ },
+ {
+  "id": "RUSTY_TITANIUM_PICKAXE",
+  "name": "Rusty Titanium Pickaxe",
+  "rarity": "UNCOMMON",
+  "type": "PICKAXE",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Damage": 55,
+   "Mining Speed": 100
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Rusty_Titanium_Pickaxe",
+  "excluded": null
+ },
+ {
+  "id": "SCULPTORS_AXE",
+  "name": "Sculptor's Axe",
+  "rarity": "COMMON",
+  "type": "AXE",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {},
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Sculptor%27s_Axe",
+  "excluded": null
+ },
+ {
+  "id": "SERIOUSLY_DAMAGED_AXE",
+  "name": "Seriously Damaged Axe",
+  "rarity": "UNCOMMON",
+  "type": "AXE",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Damage": 10,
+   "Sweep": 10,
+   "Foraging Fortune": 5
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Throwing Axe",
+    "trigger": "RIGHT CLICK",
+    "description": "While on Foraging Islands, throw your Axe at a tree! It will sweep 50% of the logs it normally would! Cooldown: 1s"
+   }
+  ],
+  "requirements": [
+   "Requires Foraging Skill 12."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Seriously_Damaged_Axe",
+  "excluded": null
+ },
+ {
+  "id": "SILVA_DOMINUS",
+  "name": "Sharpened Huntaxe - Dominus",
+  "rarity": "UNCOMMON",
+  "type": "AXE",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Damage": 10
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Absorptio",
+    "trigger": "RIGHT CLICK",
+    "description": "This weapon lets you absorb 10% of the basic combat stats of any weapon."
+   },
+   {
+    "kind": "Ability",
+    "name": "Vis Temperata",
+    "trigger": null,
+    "description": "Each strike of this weapon has its damage capped at 20% of the enemy's max Health. This weapon cannot cause a fatal blow."
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Sharpened_Huntaxe_-_Dominus",
+  "excluded": null
+ },
+ {
+  "id": "SKYMART_HYPER_VACUUM",
+  "name": "SkyMart Hyper Vacuum",
+  "rarity": "RARE",
+  "type": "VACUUM",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Damage": 200,
+   "Farming Fortune": 15,
+   "Vacuum Bag": 0
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Vacuum",
+    "trigger": "HOLD RIGHT CLICK",
+    "description": "Deals 200 Damage per second to nearby Pests."
+   },
+   {
+    "kind": "Ability",
+    "name": "Pest Tracker",
+    "trigger": "LEFT CLICK",
+    "description": "Leads you in the direction of the nearest Pest. Cooldown: 1s"
+   }
+  ],
+  "requirements": [
+   "Requires Garden Level 5."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/SkyMart_Hyper_Vacuum",
+  "excluded": null,
+  "upgraded_from": "SKYMART_VACUUM"
+ },
+ {
+  "id": "SKYMART_TURBO_VACUUM",
+  "name": "SkyMart Turbo Vacuum",
+  "rarity": "UNCOMMON",
+  "type": "VACUUM",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Damage": 150,
+   "Farming Fortune": 10,
+   "Vacuum Bag": 0
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Vacuum",
+    "trigger": "HOLD RIGHT CLICK",
+    "description": "Deals 150 Damage per second to nearby Pests."
+   },
+   {
+    "kind": "Ability",
+    "name": "Pest Tracker",
+    "trigger": "LEFT CLICK",
+    "description": "Leads you in the direction of the nearest Pest. Cooldown: 1s"
+   }
+  ],
+  "requirements": [
+   "Requires Garden Level 5."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/SkyMart_Turbo_Vacuum",
+  "excluded": null,
+  "upgraded_from": "SKYMART_VACUUM"
+ },
+ {
+  "id": "SKYMART_VACUUM",
+  "name": "SkyMart Vacuum",
+  "rarity": "COMMON",
+  "type": "VACUUM",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Damage": 100,
+   "Farming Fortune": 5,
+   "Vacuum Bag": 0
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Vacuum",
+    "trigger": "HOLD RIGHT CLICK",
+    "description": "Deals 100 Damage per second to nearby Pests."
+   },
+   {
+    "kind": "Ability",
+    "name": "Pest Tracker",
+    "trigger": "LEFT CLICK",
+    "description": "Leads you in the direction of the nearest Pest. Cooldown: 1s"
+   }
+  ],
+  "requirements": [
+   "Requires Garden Level 5."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/SkyMart_Vacuum",
+  "excluded": null
+ },
+ {
+  "id": "STARTER_LAVA_ROD",
+  "name": "Starter Lava Rod",
+  "rarity": "UNCOMMON",
+  "type": "FISHING ROD",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Damage": 50,
+   "Strength": 50,
+   "Fishing Speed": 10,
+   "Trophy Chance": 5
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Fishing Skill 10."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Starter_Lava_Rod",
+  "excluded": null
+ },
+ {
+  "id": "STONK_PICKAXE",
+  "name": "Stonk",
+  "rarity": "EPIC",
+  "type": "PICKAXE",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Mining Speed": 510
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Stonk",
+  "excluded": null
+ },
+ {
+  "id": "STRANDED_TREECAPITATOR",
+  "name": "Stranded Treecapitator",
+  "rarity": "EPIC",
+  "type": "AXE",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {},
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Stranded_Treecapitator",
+  "excluded": null
+ },
+ {
+  "id": "SWEET_AXE",
+  "name": "Sweet Axe",
+  "rarity": "UNCOMMON",
+  "type": "AXE",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Damage": 25
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Sweet_Axe",
+  "excluded": null
+ },
+ {
+  "id": "THEORETICAL_HOE_CANE_1",
+  "name": "Turing Sugar Cane Cutter Mk. I",
+  "rarity": "UNCOMMON",
+  "type": "FARMING TOOL",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {},
+  "abilities": [],
+  "requirements": [
+   "Requires Farming Skill 10.",
+   "Requires Garden Level 5."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Turing_Sugar_Cane_Cutter",
+  "excluded": null,
+  "upgraded_from": "THEORETICAL_HOE_CANE_3"
+ },
+ {
+  "id": "THEORETICAL_HOE_CANE_2",
+  "name": "Turing Sugar Cane Cutter Mk. II",
+  "rarity": "RARE",
+  "type": "FARMING TOOL",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {},
+  "abilities": [],
+  "requirements": [
+   "Requires Farming Skill 15.",
+   "Requires Garden Level 5."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Turing_Sugar_Cane_Cutter",
+  "excluded": null,
+  "upgraded_from": "THEORETICAL_HOE_CANE_3"
+ },
+ {
+  "id": "THEORETICAL_HOE_CANE_3",
+  "name": "Turing Sugar Cane Cutter Mk. III",
+  "rarity": "EPIC",
+  "type": "FARMING TOOL",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {},
+  "abilities": [],
+  "requirements": [
+   "Requires Farming Skill 20.",
+   "Requires Garden Level 5."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Turing_Sugar_Cane_Cutter",
+  "excluded": null
+ },
+ {
+  "id": "THEORETICAL_HOE_CARROT_1",
+  "name": "Gauss Carrot Shovel Mk. I",
+  "rarity": "UNCOMMON",
+  "type": "FARMING TOOL",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {},
+  "abilities": [],
+  "requirements": [
+   "Requires Farming Skill 10.",
+   "Requires Garden Level 2."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Gauss_Carrot_Shovel",
+  "excluded": null,
+  "upgraded_from": "THEORETICAL_HOE_CARROT_3"
+ },
+ {
+  "id": "THEORETICAL_HOE_CARROT_2",
+  "name": "Gauss Carrot Shovel Mk. II",
+  "rarity": "RARE",
+  "type": "FARMING TOOL",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {},
+  "abilities": [],
+  "requirements": [
+   "Requires Farming Skill 15.",
+   "Requires Garden Level 2."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Gauss_Carrot_Shovel",
+  "excluded": null,
+  "upgraded_from": "THEORETICAL_HOE_CARROT_3"
+ },
+ {
+  "id": "THEORETICAL_HOE_CARROT_3",
+  "name": "Gauss Carrot Shovel Mk. III",
+  "rarity": "EPIC",
+  "type": "FARMING TOOL",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {},
+  "abilities": [],
+  "requirements": [
+   "Requires Farming Skill 20.",
+   "Requires Garden Level 2."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Gauss_Carrot_Shovel",
+  "excluded": null
+ },
+ {
+  "id": "THEORETICAL_HOE_POTATO_1",
+  "name": "Pythagorean Potato Shovel Mk. I",
+  "rarity": "UNCOMMON",
+  "type": "FARMING TOOL",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {},
+  "abilities": [],
+  "requirements": [
+   "Requires Farming Skill 10.",
+   "Requires Garden Level 3."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Pythagorean_Potato_Shovel",
+  "excluded": null,
+  "upgraded_from": "THEORETICAL_HOE_POTATO_3"
+ },
+ {
+  "id": "THEORETICAL_HOE_POTATO_2",
+  "name": "Pythagorean Potato Shovel Mk. II",
+  "rarity": "RARE",
+  "type": "FARMING TOOL",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {},
+  "abilities": [],
+  "requirements": [
+   "Requires Farming Skill 15.",
+   "Requires Garden Level 3."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Pythagorean_Potato_Shovel",
+  "excluded": null,
+  "upgraded_from": "THEORETICAL_HOE_POTATO_3"
+ },
+ {
+  "id": "THEORETICAL_HOE_POTATO_3",
+  "name": "Pythagorean Potato Shovel Mk. III",
+  "rarity": "EPIC",
+  "type": "FARMING TOOL",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {},
+  "abilities": [],
+  "requirements": [
+   "Requires Farming Skill 20.",
+   "Requires Garden Level 3."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Pythagorean_Potato_Shovel",
+  "excluded": null
+ },
+ {
+  "id": "THEORETICAL_HOE_SUNFLOWER_1",
+  "name": "Eclipse Sickle Mk. I",
+  "rarity": "UNCOMMON",
+  "type": "FARMING TOOL",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {},
+  "abilities": [],
+  "requirements": [
+   "Requires Farming Skill 10.",
+   "Requires Garden Level 11."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Eclipse_Sickle",
+  "excluded": null,
+  "upgraded_from": "THEORETICAL_HOE_SUNFLOWER_3"
+ },
+ {
+  "id": "THEORETICAL_HOE_SUNFLOWER_2",
+  "name": "Eclipse Sickle Mk. II",
+  "rarity": "RARE",
+  "type": "FARMING TOOL",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {},
+  "abilities": [],
+  "requirements": [
+   "Requires Farming Skill 15.",
+   "Requires Garden Level 11."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Eclipse_Sickle",
+  "excluded": null,
+  "upgraded_from": "THEORETICAL_HOE_SUNFLOWER_3"
+ },
+ {
+  "id": "THEORETICAL_HOE_SUNFLOWER_3",
+  "name": "Eclipse Sickle Mk. III",
+  "rarity": "EPIC",
+  "type": "FARMING TOOL",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {},
+  "abilities": [],
+  "requirements": [
+   "Requires Farming Skill 20.",
+   "Requires Garden Level 11."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Eclipse_Sickle",
+  "excluded": null
+ },
+ {
+  "id": "THEORETICAL_HOE_WARTS_1",
+  "name": "Newton Nether Wart Cutter Mk. I",
+  "rarity": "UNCOMMON",
+  "type": "FARMING TOOL",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {},
+  "abilities": [],
+  "requirements": [
+   "Requires Farming Skill 10.",
+   "Requires Garden Level 10."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Newton_Nether_Wart_Cutter",
+  "excluded": null,
+  "upgraded_from": "THEORETICAL_HOE_WARTS_3"
+ },
+ {
+  "id": "THEORETICAL_HOE_WARTS_2",
+  "name": "Newton Nether Wart Cutter Mk. II",
+  "rarity": "RARE",
+  "type": "FARMING TOOL",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {},
+  "abilities": [],
+  "requirements": [
+   "Requires Farming Skill 15.",
+   "Requires Garden Level 10."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Newton_Nether_Wart_Cutter",
+  "excluded": null,
+  "upgraded_from": "THEORETICAL_HOE_WARTS_3"
+ },
+ {
+  "id": "THEORETICAL_HOE_WARTS_3",
+  "name": "Newton Nether Wart Cutter Mk. III",
+  "rarity": "EPIC",
+  "type": "FARMING TOOL",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {},
+  "abilities": [],
+  "requirements": [
+   "Requires Farming Skill 20.",
+   "Requires Garden Level 10."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Newton_Nether_Wart_Cutter",
+  "excluded": null
+ },
+ {
+  "id": "THEORETICAL_HOE_WHEAT_1",
+  "name": "Euclid's Wheat Sickle Mk. I",
+  "rarity": "UNCOMMON",
+  "type": "FARMING TOOL",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {},
+  "abilities": [],
+  "requirements": [
+   "Requires Farming Skill 10."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Euclid%27s_Wheat_Sickle",
+  "excluded": null,
+  "upgraded_from": "THEORETICAL_HOE_WHEAT_3"
+ },
+ {
+  "id": "THEORETICAL_HOE_WHEAT_2",
+  "name": "Euclid's Wheat Sickle Mk. II",
+  "rarity": "RARE",
+  "type": "FARMING TOOL",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {},
+  "abilities": [],
+  "requirements": [
+   "Requires Farming Skill 15."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Euclid%27s_Wheat_Sickle",
+  "excluded": null,
+  "upgraded_from": "THEORETICAL_HOE_WHEAT_3"
+ },
+ {
+  "id": "THEORETICAL_HOE_WHEAT_3",
+  "name": "Euclid's Wheat Sickle Mk. III",
+  "rarity": "EPIC",
+  "type": "FARMING TOOL",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {},
+  "abilities": [],
+  "requirements": [
+   "Requires Farming Skill 20."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Euclid%27s_Wheat_Sickle",
+  "excluded": null
+ },
+ {
+  "id": "THEORETICAL_HOE_WILD_ROSE_1",
+  "name": "Wild Rose Cutter Mk. I",
+  "rarity": "UNCOMMON",
+  "type": "FARMING TOOL",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {},
+  "abilities": [],
+  "requirements": [
+   "Requires Farming Skill 10.",
+   "Requires Garden Level 12."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Wild_Rose_Cutter",
+  "excluded": null,
+  "upgraded_from": "THEORETICAL_HOE_WILD_ROSE_3"
+ },
+ {
+  "id": "THEORETICAL_HOE_WILD_ROSE_2",
+  "name": "Wild Rose Cutter Mk. II",
+  "rarity": "RARE",
+  "type": "FARMING TOOL",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {},
+  "abilities": [],
+  "requirements": [
+   "Requires Farming Skill 15.",
+   "Requires Garden Level 12."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Wild_Rose_Cutter",
+  "excluded": null,
+  "upgraded_from": "THEORETICAL_HOE_WILD_ROSE_3"
+ },
+ {
+  "id": "THEORETICAL_HOE_WILD_ROSE_3",
+  "name": "Wild Rose Cutter Mk. III",
+  "rarity": "EPIC",
+  "type": "FARMING TOOL",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {},
+  "abilities": [],
+  "requirements": [
+   "Requires Farming Skill 20.",
+   "Requires Garden Level 12."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Wild_Rose_Cutter",
+  "excluded": null
+ },
+ {
+  "id": "TITANIUM_DRILL_1",
+  "name": "Titanium Drill DR-X355",
+  "rarity": "EPIC",
+  "type": "DRILL",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Damage": 75,
+   "Mining Speed": 700,
+   "Mining Fortune": 25,
+   "Fuel": 3000
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Heart of the Mountain Tier 5."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Titanium_Drill_DR-X355",
+  "excluded": null,
+  "upgraded_from": "TITANIUM_DRILL_4"
+ },
+ {
+  "id": "TITANIUM_DRILL_2",
+  "name": "Titanium Drill DR-X455",
+  "rarity": "EPIC",
+  "type": "DRILL",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Damage": 75,
+   "Mining Speed": 900,
+   "Mining Fortune": 40,
+   "Fuel": 3000
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Heart of the Mountain Tier 5."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Titanium_Drill_DR-X455",
+  "excluded": null,
+  "upgraded_from": "TITANIUM_DRILL_4"
+ },
+ {
+  "id": "TITANIUM_DRILL_3",
+  "name": "Titanium Drill DR-X555",
+  "rarity": "EPIC",
+  "type": "DRILL",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Damage": 75,
+   "Mining Speed": 1200,
+   "Mining Fortune": 70,
+   "Fuel": 3000
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Heart of the Mountain Tier 5."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Titanium_Drill_DR-X555",
+  "excluded": null,
+  "upgraded_from": "TITANIUM_DRILL_4"
+ },
+ {
+  "id": "TITANIUM_DRILL_4",
+  "name": "Titanium Drill DR-X655",
+  "rarity": "LEGENDARY",
+  "type": "DRILL",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Damage": 75,
+   "Mining Speed": 1600,
+   "Mining Fortune": 120,
+   "Fuel": 3000
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Heart of the Mountain Tier 6."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Titanium_Drill_DR-X655",
+  "excluded": null
+ },
+ {
+  "id": "TITANIUM_PICKAXE",
+  "name": "Titanium Pickaxe",
+  "rarity": "RARE",
+  "type": "PICKAXE",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Damage": 60,
+   "Mining Speed": 140
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Heart of the Mountain Tier 3."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Titanium_Pickaxe",
+  "excluded": null
+ },
+ {
+  "id": "TREECAPITATOR_AXE",
+  "name": "Treecapitator",
+  "rarity": "EPIC",
+  "type": "AXE",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Sweep": 25
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Throwing Axe",
+    "trigger": "RIGHT CLICK",
+    "description": "While on Foraging Islands, throw your Axe at a tree! It will sweep 50% of the logs it normally would! Cooldown: 1s"
+   },
+   {
+    "kind": "Ability",
+    "name": "Park Enthusiast",
+    "trigger": null,
+    "description": "Gain +100 Foraging Fortune while in The Park."
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Treecapitator",
+  "excluded": null
+ },
+ {
+  "id": "TURBO_FISHING_NET",
+  "name": "Turbo Fishing Net",
+  "rarity": "EPIC",
+  "type": "FISHING NET",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Pull": 50,
+   "Throw Distance": 100
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Yoink",
+    "trigger": "RIGHT CLICK",
+    "description": "Throw your fishing net at swimming fish to catch them! Cooldown: 0.5s"
+   },
+   {
+    "kind": "Ability",
+    "name": "Haul",
+    "trigger": null,
+    "description": "Grants +5 Hunting Fortune on Water Shards caught with this net."
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Turbo_Fishing_Net",
+  "excluded": null
+ },
+ {
+  "id": "VENATOR_GENESIS",
+  "name": "Worn Huntaxe - Genesis",
+  "rarity": "COMMON",
+  "type": "AXE",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Damage": 5
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Absorptio",
+    "trigger": "RIGHT CLICK",
+    "description": "This weapon lets you absorb 5% of the basic combat stats of any weapon."
+   },
+   {
+    "kind": "Ability",
+    "name": "Vis Temperata",
+    "trigger": null,
+    "description": "Each strike of this weapon has its damage capped at 15% of the enemy's max Health. This weapon cannot cause a fatal blow."
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Worn_Huntaxe_-_Genesis",
+  "excluded": null
+ },
+ {
+  "id": "VINERIP_LASSO",
+  "name": "Vinerip Lasso",
+  "rarity": "UNCOMMON",
+  "type": "LASSO",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {},
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Throw",
+    "trigger": "RIGHT CLICK",
+    "description": "Throw the Lasso at Forest creatures and hold them still until they lose all their stamina."
+   },
+   {
+    "kind": "Ability",
+    "name": "Reel In",
+    "trigger": "RIGHT CLICK",
+    "description": "Reel in creatures caught by the Lasso each time their stamina depletes."
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Vinerip_Lasso",
+  "excluded": null
+ },
+ {
+  "id": "WOOD_SPADE",
+  "name": "Wooden Shovel",
+  "rarity": "COMMON",
+  "type": "SHOVEL",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Damage": 15
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Wooden_Shovel",
+  "excluded": null
+ },
+ {
+  "id": "ZOMBIE_PICKAXE",
+  "name": "Zombie Pickaxe",
+  "rarity": "COMMON",
+  "type": "PICKAXE",
+  "category": "tool",
+  "dungeon": false,
+  "stats": {
+   "Mining Speed": 190
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Rotten",
+    "trigger": null,
+    "description": "Grants +5 Mining Fortune per Undead mob within 30 blocks of you. (Max 25 Mining Fortune)"
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Zombie_Pickaxe",
+  "excluded": null
+ }
+]

@@ -1,0 +1,3360 @@
+[
+ {
+  "id": "ADAPTIVE_BELT",
+  "name": "Adaptive Belt",
+  "rarity": "EPIC",
+  "type": "DUNGEON BELT",
+  "category": "equipment",
+  "dungeon": true,
+  "stats": {
+   "Health": 10,
+   "Defense": 5,
+   "Strength": 5,
+   "Berserk": 10,
+   "Healer": 10,
+   "Mage": 25,
+   "Tank": 5,
+   "Archer": 2
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires The Catacombs Floor II Completion."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Adaptive_Belt",
+  "excluded": null
+ },
+ {
+  "id": "AMBER_NECKLACE",
+  "name": "Amber Necklace",
+  "rarity": "EPIC",
+  "type": "NECKLACE",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Mining Speed": 30,
+   "Mining Fortune": 10
+  },
+  "abilities": [
+   {
+    "kind": "Full Set Bonus",
+    "name": "Gemstone Gatherer",
+    "trigger": null,
+    "description": "Grants +25 Mining Fortune while in the Crystal Hollows."
+   }
+  ],
+  "requirements": [
+   "Requires Heart of the Mountain Tier 5."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Amber_Necklace",
+  "excluded": null
+ },
+ {
+  "id": "AMETHYST_GAUNTLET",
+  "name": "Amethyst Gauntlet",
+  "rarity": "EPIC",
+  "type": "GLOVES",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Mining Speed": 30,
+   "Mining Fortune": 10
+  },
+  "abilities": [
+   {
+    "kind": "Full Set Bonus",
+    "name": "Gemstone Gatherer",
+    "trigger": null,
+    "description": "Grants +25 Mining Fortune while in the Crystal Hollows."
+   }
+  ],
+  "requirements": [
+   "Requires Heart of the Mountain Tier 5."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Amethyst_Gauntlet",
+  "excluded": null
+ },
+ {
+  "id": "ANCIENT_CLOAK",
+  "name": "Ancient Cloak",
+  "rarity": "EPIC",
+  "type": "CLOAK",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Health": 15,
+   "Mining Fortune": 10
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Combat Skill 22."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Ancient_Cloak",
+  "excluded": null
+ },
+ {
+  "id": "ANGLER_BELT",
+  "name": "Angler Belt",
+  "rarity": "COMMON",
+  "type": "BELT",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Fishing Speed": 1,
+   "Sea Creature Chance": 0.5
+  },
+  "abilities": [
+   {
+    "kind": "Tiered Bonus",
+    "name": "Depth Champion",
+    "trigger": null,
+    "description": "Reduces the damage taken from Sea Creatures by 3%."
+   },
+   {
+    "kind": "Tiered Bonus",
+    "name": "Deepness Within",
+    "trigger": null,
+    "description": "Gain 6❤ per Fishing level. Fishing: Level 0"
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Angler_Belt",
+  "excluded": null
+ },
+ {
+  "id": "ANGLER_BRACELET",
+  "name": "Angler Bracelet",
+  "rarity": "COMMON",
+  "type": "BRACELET",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Fishing Speed": 1,
+   "Sea Creature Chance": 0.5
+  },
+  "abilities": [
+   {
+    "kind": "Tiered Bonus",
+    "name": "Depth Champion",
+    "trigger": null,
+    "description": "Reduces the damage taken from Sea Creatures by 3%."
+   },
+   {
+    "kind": "Tiered Bonus",
+    "name": "Deepness Within",
+    "trigger": null,
+    "description": "Gain 6❤ per Fishing level. Fishing: Level 0"
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Angler_Bracelet",
+  "excluded": null
+ },
+ {
+  "id": "ANGLER_CLOAK",
+  "name": "Angler Cloak",
+  "rarity": "COMMON",
+  "type": "CLOAK",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Fishing Speed": 1,
+   "Sea Creature Chance": 0.5
+  },
+  "abilities": [
+   {
+    "kind": "Tiered Bonus",
+    "name": "Depth Champion",
+    "trigger": null,
+    "description": "Reduces the damage taken from Sea Creatures by 3%."
+   },
+   {
+    "kind": "Tiered Bonus",
+    "name": "Deepness Within",
+    "trigger": null,
+    "description": "Gain 6❤ per Fishing level. Fishing: Level 0"
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Angler_Cloak",
+  "excluded": null
+ },
+ {
+  "id": "ANGLER_NECKLACE",
+  "name": "Angler Necklace",
+  "rarity": "COMMON",
+  "type": "NECKLACE",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Fishing Speed": 1,
+   "Sea Creature Chance": 0.5
+  },
+  "abilities": [
+   {
+    "kind": "Tiered Bonus",
+    "name": "Depth Champion",
+    "trigger": null,
+    "description": "Reduces the damage taken from Sea Creatures by 3%."
+   },
+   {
+    "kind": "Tiered Bonus",
+    "name": "Deepness Within",
+    "trigger": null,
+    "description": "Gain 6❤ per Fishing level. Fishing: Level 0"
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Angler_Necklace",
+  "excluded": null
+ },
+ {
+  "id": "ANNIHILATION_CLOAK",
+  "name": "Annihilation Cloak",
+  "rarity": "LEGENDARY",
+  "type": "CLOAK",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Health": 80,
+   "Strength": 20,
+   "Crit Damage": 20,
+   "Foraging Wisdom": 2
+  },
+  "abilities": [],
+  "requirements": [
+   "☠ Requires Blaze Slayer 7."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Annihilation_Cloak",
+  "excluded": null
+ },
+ {
+  "id": "ARACHNE_BELT",
+  "name": "Arachne's Belt",
+  "rarity": "RARE",
+  "type": "BELT",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Health": 10,
+   "Defense": 5
+  },
+  "abilities": [
+   {
+    "kind": "Tiered Bonus",
+    "name": "Arachne's Faithful",
+    "trigger": null,
+    "description": "Grants +5 Health and +5 Defense."
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Arachne%27s_Belt",
+  "excluded": null
+ },
+ {
+  "id": "ARACHNE_CLOAK",
+  "name": "Arachne's Cloak",
+  "rarity": "RARE",
+  "type": "CLOAK",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Health": 10,
+   "Defense": 5
+  },
+  "abilities": [
+   {
+    "kind": "Tiered Bonus",
+    "name": "Arachne's Faithful",
+    "trigger": null,
+    "description": "Grants +5 Health and +5 Defense."
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Arachne%27s_Cloak",
+  "excluded": null
+ },
+ {
+  "id": "ARACHNE_GLOVES",
+  "name": "Arachne's Gloves",
+  "rarity": "RARE",
+  "type": "GLOVES",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Health": 10,
+   "Defense": 5
+  },
+  "abilities": [
+   {
+    "kind": "Tiered Bonus",
+    "name": "Arachne's Faithful",
+    "trigger": null,
+    "description": "Grants +5 Health and +5 Defense."
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Arachne%27s_Gloves",
+  "excluded": null
+ },
+ {
+  "id": "ARACHNE_NECKLACE",
+  "name": "Arachne's Necklace",
+  "rarity": "RARE",
+  "type": "NECKLACE",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Health": 10,
+   "Defense": 5
+  },
+  "abilities": [
+   {
+    "kind": "Tiered Bonus",
+    "name": "Arachne's Faithful",
+    "trigger": null,
+    "description": "Grants +5 Health and +5 Defense."
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Arachne%27s_Necklace",
+  "excluded": null
+ },
+ {
+  "id": "BACKWATER_BELT",
+  "name": "Backwater Belt",
+  "rarity": "UNCOMMON",
+  "type": "BELT",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Fishing Speed": 2,
+   "Sea Creature Chance": 1,
+   "Treasure Chance": 0.1
+  },
+  "abilities": [
+   {
+    "kind": "Tiered Bonus",
+    "name": "Swamp Soldier",
+    "trigger": null,
+    "description": "Increases damage dealt to Sea Creatures by 5%."
+   }
+  ],
+  "requirements": [
+   "Requires Fishing Skill 5."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Backwater_Belt",
+  "excluded": null
+ },
+ {
+  "id": "BACKWATER_CLOAK",
+  "name": "Backwater Cloak",
+  "rarity": "UNCOMMON",
+  "type": "CLOAK",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Fishing Speed": 2,
+   "Sea Creature Chance": 1,
+   "Treasure Chance": 0.1
+  },
+  "abilities": [
+   {
+    "kind": "Tiered Bonus",
+    "name": "Swamp Soldier",
+    "trigger": null,
+    "description": "Increases damage dealt to Sea Creatures by 5%."
+   }
+  ],
+  "requirements": [
+   "Requires Fishing Skill 5."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Backwater_Cloak",
+  "excluded": null
+ },
+ {
+  "id": "BACKWATER_GLOVES",
+  "name": "Backwater Gloves",
+  "rarity": "UNCOMMON",
+  "type": "GLOVES",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Fishing Speed": 2,
+   "Sea Creature Chance": 1,
+   "Treasure Chance": 0.1
+  },
+  "abilities": [
+   {
+    "kind": "Tiered Bonus",
+    "name": "Swamp Soldier",
+    "trigger": null,
+    "description": "Increases damage dealt to Sea Creatures by 5%."
+   }
+  ],
+  "requirements": [
+   "Requires Fishing Skill 5."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Backwater_Gloves",
+  "excluded": null
+ },
+ {
+  "id": "BACKWATER_NECKLACE",
+  "name": "Backwater Necklace",
+  "rarity": "UNCOMMON",
+  "type": "NECKLACE",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Fishing Speed": 2,
+   "Sea Creature Chance": 1,
+   "Treasure Chance": 0.1
+  },
+  "abilities": [
+   {
+    "kind": "Tiered Bonus",
+    "name": "Swamp Soldier",
+    "trigger": null,
+    "description": "Increases damage dealt to Sea Creatures by 5%."
+   }
+  ],
+  "requirements": [
+   "Requires Fishing Skill 5."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Backwater_Necklace",
+  "excluded": null
+ },
+ {
+  "id": "BALLOON_SNAKE",
+  "name": "Balloon Snake",
+  "rarity": "RARE",
+  "type": "DUNGEON NECKLACE",
+  "category": "equipment",
+  "dungeon": true,
+  "stats": {
+   "Health": 10,
+   "Intelligence": 10
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires The Catacombs Floor I Completion."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Balloon_Snake",
+  "excluded": null
+ },
+ {
+  "id": "BLAZE_BELT",
+  "name": "Blaze Belt",
+  "rarity": "RARE",
+  "type": "BELT",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Defense": 7,
+   "Strength": 7
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Blazing Palisade",
+    "trigger": null,
+    "description": "Gain a 10% chance to reflect Fireballs."
+   }
+  ],
+  "requirements": [
+   "Requires Combat Skill 22."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Blaze_Belt",
+  "excluded": null
+ },
+ {
+  "id": "BLOSSOM_BELT",
+  "name": "Blossom Belt",
+  "rarity": "EPIC",
+  "type": "BELT",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Health": 15,
+   "Farming Fortune": 7,
+   "Piece Bonus": 0,
+   "Next Upgrade": 1.5
+  },
+  "abilities": [
+   {
+    "kind": "Piece Bonus",
+    "name": "Florist",
+    "trigger": null,
+    "description": "Complete Garden Visitor Offers to gain Farming Fortune."
+   },
+   {
+    "kind": "Piece Bonus",
+    "name": "+0",
+    "trigger": null,
+    "description": "Next Upgrade: +1.5 (0/1)"
+   }
+  ],
+  "requirements": [
+   "Requires Garden Level 7.",
+   "Requires Farming Skill 20."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Blossom_Belt",
+  "excluded": null
+ },
+ {
+  "id": "BLOSSOM_BRACELET",
+  "name": "Blossom Bracelet",
+  "rarity": "EPIC",
+  "type": "BRACELET",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Health": 15,
+   "Farming Fortune": 7,
+   "Piece Bonus": 0,
+   "Next Upgrade": 1.5
+  },
+  "abilities": [
+   {
+    "kind": "Piece Bonus",
+    "name": "Florist",
+    "trigger": null,
+    "description": "Complete Garden Visitor Offers to gain Farming Fortune."
+   },
+   {
+    "kind": "Piece Bonus",
+    "name": "+0",
+    "trigger": null,
+    "description": "Next Upgrade: +1.5 (0/1)"
+   }
+  ],
+  "requirements": [
+   "Requires Garden Level 6.",
+   "Requires Farming Skill 20."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Blossom_Bracelet",
+  "excluded": null
+ },
+ {
+  "id": "BLOSSOM_CLOAK",
+  "name": "Blossom Cloak",
+  "rarity": "EPIC",
+  "type": "CLOAK",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Health": 15,
+   "Farming Fortune": 7,
+   "Piece Bonus": 0,
+   "Next Upgrade": 1.5
+  },
+  "abilities": [
+   {
+    "kind": "Piece Bonus",
+    "name": "Florist",
+    "trigger": null,
+    "description": "Complete Garden Visitor Offers to gain Farming Fortune."
+   },
+   {
+    "kind": "Piece Bonus",
+    "name": "+0",
+    "trigger": null,
+    "description": "Next Upgrade: +1.5 (0/1)"
+   }
+  ],
+  "requirements": [
+   "Requires Garden Level 9.",
+   "Requires Farming Skill 20."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Blossom_Cloak",
+  "excluded": null
+ },
+ {
+  "id": "BLOSSOM_NECKLACE",
+  "name": "Blossom Necklace",
+  "rarity": "EPIC",
+  "type": "NECKLACE",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Health": 15,
+   "Farming Fortune": 7,
+   "Piece Bonus": 0,
+   "Next Upgrade": 1.5
+  },
+  "abilities": [
+   {
+    "kind": "Piece Bonus",
+    "name": "Florist",
+    "trigger": null,
+    "description": "Complete Garden Visitor Offers to gain Farming Fortune."
+   },
+   {
+    "kind": "Piece Bonus",
+    "name": "+0",
+    "trigger": null,
+    "description": "Next Upgrade: +1.5 (0/1)"
+   }
+  ],
+  "requirements": [
+   "Requires Garden Level 8.",
+   "Requires Farming Skill 20."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Blossom_Necklace",
+  "excluded": null
+ },
+ {
+  "id": "BONE_NECKLACE",
+  "name": "Bone Necklace",
+  "rarity": "EPIC",
+  "type": "DUNGEON NECKLACE",
+  "category": "equipment",
+  "dungeon": true,
+  "stats": {
+   "Defense": 35,
+   "Crit Chance": 3
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Gladiator's Will",
+    "trigger": null,
+    "description": "Gain +3 Defense for each enemy within 10 blocks up to +30 Defense. Range increases to 30 blocks and the cap increases to +60 Defense when you play as a Tank in dungeons."
+   }
+  ],
+  "requirements": [
+   "Requires The Catacombs Floor IV Completion."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Bone_Necklace",
+  "excluded": null
+ },
+ {
+  "id": "CHALLENGER_BELT",
+  "name": "Challenger's Belt",
+  "rarity": "EPIC",
+  "type": "BELT",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Health": 20,
+   "Defense": 10,
+   "Strength": 5
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Mythos' Might",
+    "trigger": null,
+    "description": "Grants 2x this equipment's stats while in The Hub during Diana's Mythological Ritual."
+   },
+   {
+    "kind": "Tiered Bonus",
+    "name": "Unearthed",
+    "trigger": null,
+    "description": "Deal +0% damage to Mythological mobs."
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Challenger%27s_Belt",
+  "excluded": null
+ },
+ {
+  "id": "CHALLENGER_BRACELET",
+  "name": "Challenger's Bracelet",
+  "rarity": "EPIC",
+  "type": "BRACELET",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Health": 20,
+   "Defense": 10,
+   "Strength": 5
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Mythos' Might",
+    "trigger": null,
+    "description": "Grants 2x this equipment's stats while in The Hub during Diana's Mythological Ritual."
+   },
+   {
+    "kind": "Tiered Bonus",
+    "name": "Unearthed",
+    "trigger": null,
+    "description": "Deal +0% damage to Mythological mobs."
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Challenger%27s_Bracelet",
+  "excluded": null
+ },
+ {
+  "id": "CHALLENGER_CLOAK",
+  "name": "Challenger's Cloak",
+  "rarity": "EPIC",
+  "type": "CLOAK",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Health": 20,
+   "Defense": 10,
+   "Strength": 5
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Mythos' Might",
+    "trigger": null,
+    "description": "Grants 2x this equipment's stats while in The Hub during Diana's Mythological Ritual."
+   },
+   {
+    "kind": "Tiered Bonus",
+    "name": "Unearthed",
+    "trigger": null,
+    "description": "Deal +0% damage to Mythological mobs."
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Challenger%27s_Cloak",
+  "excluded": null
+ },
+ {
+  "id": "CHALLENGER_NECKLACE",
+  "name": "Challenger's Necklace",
+  "rarity": "EPIC",
+  "type": "NECKLACE",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Health": 20,
+   "Defense": 10,
+   "Strength": 5
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Mythos' Might",
+    "trigger": null,
+    "description": "Grants 2x this equipment's stats while in The Hub during Diana's Mythological Ritual."
+   },
+   {
+    "kind": "Tiered Bonus",
+    "name": "Unearthed",
+    "trigger": null,
+    "description": "Deal +0% damage to Mythological mobs."
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Challenger%27s_Necklace",
+  "excluded": null
+ },
+ {
+  "id": "CLAY_BRACELET",
+  "name": "Clay Bracelet",
+  "rarity": "RARE",
+  "type": "BRACELET",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Fishing Speed": 2,
+   "Trophy Chance": 1
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Clay_Bracelet",
+  "excluded": null
+ },
+ {
+  "id": "CLOWNFISH_CLOAK",
+  "name": "Tropical Cloak",
+  "rarity": "RARE",
+  "type": "CLOAK",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Fishing Speed": 2,
+   "Trophy Chance": 1
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Tropical_Cloak",
+  "excluded": null
+ },
+ {
+  "id": "DAVIDS_CLOAK",
+  "name": "David's Cloak",
+  "rarity": "COMMON",
+  "type": "CLOAK",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Health": 50
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/David%27s_Cloak",
+  "excluded": null
+ },
+ {
+  "id": "DELIRIUM_NECKLACE",
+  "name": "Delirium Necklace",
+  "rarity": "EPIC",
+  "type": "NECKLACE",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Health": 1,
+   "Defense": 1,
+   "Strength": 1,
+   "Crit Damage": 1,
+   "Ferocity": 1,
+   "Intelligence": 1,
+   "Sea Creature Chance": 1,
+   "Speed": 1
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Combat Skill 22."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Delirium_Necklace",
+  "excluded": null
+ },
+ {
+  "id": "DEMONLORD_GAUNTLET",
+  "name": "Demonslayer Gauntlet",
+  "rarity": "EPIC",
+  "type": "GLOVES",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Health": 40,
+   "Defense": 20,
+   "True Defense": 20,
+   "Crit Damage": 25
+  },
+  "abilities": [],
+  "requirements": [
+   "☠ Requires Blaze Slayer 4."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Demonslayer_Gauntlet",
+  "excluded": null
+ },
+ {
+  "id": "DESTRUCTION_CLOAK",
+  "name": "Destruction Cloak",
+  "rarity": "EPIC",
+  "type": "CLOAK",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Health": 60,
+   "Strength": 15,
+   "Crit Damage": 15,
+   "Foraging Wisdom": 1
+  },
+  "abilities": [],
+  "requirements": [
+   "☠ Requires Blaze Slayer 5."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Destruction_Cloak",
+  "excluded": null
+ },
+ {
+  "id": "DISINFESTOR_GLOVES",
+  "name": "Disinfestor Gloves",
+  "rarity": "RARE",
+  "type": "GLOVES",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Rift Time": 30
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Disinfestor_Gloves",
+  "excluded": null
+ },
+ {
+  "id": "DIVAN_PENDANT",
+  "name": "Pendant of Divan",
+  "rarity": "LEGENDARY",
+  "type": "NECKLACE",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Mining Speed": 100,
+   "Mining Fortune": 25,
+   "Cold Resistance": 10
+  },
+  "abilities": [
+   {
+    "kind": "Tiered Bonus",
+    "name": "Legacy",
+    "trigger": null,
+    "description": "Grants +0.25 Pristine and +2.5 Gemstone Spread while inside the Glacite Mineshafts."
+   }
+  ],
+  "requirements": [
+   "Requires Heart of the Mountain Tier 10."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Pendant_of_Divan",
+  "excluded": null
+ },
+ {
+  "id": "DOJO_BLACK_BELT",
+  "name": "Black Belt",
+  "rarity": "LEGENDARY",
+  "type": "BELT",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Health": 35,
+   "Defense": 25
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Black_Belt",
+  "excluded": null
+ },
+ {
+  "id": "DOJO_BLUE_BELT",
+  "name": "Blue Belt",
+  "rarity": "RARE",
+  "type": "BELT",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Health": 25,
+   "Defense": 15
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Blue_Belt",
+  "excluded": null,
+  "upgraded_from": "DOJO_BLACK_BELT"
+ },
+ {
+  "id": "DOJO_BROWN_BELT",
+  "name": "Brown Belt",
+  "rarity": "EPIC",
+  "type": "BELT",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Health": 30,
+   "Defense": 20
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Brown_Belt",
+  "excluded": null,
+  "upgraded_from": "DOJO_BLACK_BELT"
+ },
+ {
+  "id": "DOJO_GREEN_BELT",
+  "name": "Green Belt",
+  "rarity": "UNCOMMON",
+  "type": "BELT",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Health": 20,
+   "Defense": 10
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Green_Belt",
+  "excluded": null,
+  "upgraded_from": "DOJO_BLACK_BELT"
+ },
+ {
+  "id": "DOJO_WHITE_BELT",
+  "name": "White Belt",
+  "rarity": "COMMON",
+  "type": "BELT",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Health": 10,
+   "Defense": 5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/White_Belt",
+  "excluded": null,
+  "upgraded_from": "DOJO_BLACK_BELT"
+ },
+ {
+  "id": "DOJO_YELLOW_BELT",
+  "name": "Yellow Belt",
+  "rarity": "UNCOMMON",
+  "type": "BELT",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Health": 15,
+   "Defense": 5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Yellow_Belt",
+  "excluded": null,
+  "upgraded_from": "DOJO_BLACK_BELT"
+ },
+ {
+  "id": "DRAGONFADE_CLOAK",
+  "name": "Dragonfade Cloak",
+  "rarity": "EPIC",
+  "type": "CLOAK",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Health": 30,
+   "Defense": 5,
+   "Strength": 5
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Combat Skill 15."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Dragonfade_Cloak",
+  "excluded": null
+ },
+ {
+  "id": "DRAGONFUSE_GLOVE",
+  "name": "Dragonfuse Glove",
+  "rarity": "EPIC",
+  "type": "GLOVES",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Health": 30,
+   "Defense": 5,
+   "Crit Damage": 5
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Combat Skill 15."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Dragonfuse_Glove",
+  "excluded": null
+ },
+ {
+  "id": "DWARVEN_HANDWARMERS",
+  "name": "Dwarven Handwarmers",
+  "rarity": "EPIC",
+  "type": "GLOVES",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Mining Speed": 45,
+   "Mining Fortune": 30,
+   "Cold Resistance": 5
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Heart of the Mountain Tier 8."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Dwarven_Handwarmers",
+  "excluded": null
+ },
+ {
+  "id": "ENDER_BELT",
+  "name": "Ender Belt",
+  "rarity": "EPIC",
+  "type": "BELT",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Health": 15,
+   "Defense": 10
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Combat Skill 12."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Ender_Belt",
+  "excluded": null
+ },
+ {
+  "id": "ENDER_CLOAK",
+  "name": "Ender Cloak",
+  "rarity": "EPIC",
+  "type": "CLOAK",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Health": 15,
+   "Defense": 10
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Combat Skill 12."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Ender_Cloak",
+  "excluded": null
+ },
+ {
+  "id": "ENDER_GAUNTLET",
+  "name": "Ender Gauntlet",
+  "rarity": "EPIC",
+  "type": "GLOVES",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Health": 15,
+   "Defense": 10
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Combat Skill 12."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Ender_Gauntlet",
+  "excluded": null
+ },
+ {
+  "id": "ENDER_NECKLACE",
+  "name": "Ender Necklace",
+  "rarity": "EPIC",
+  "type": "NECKLACE",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Health": 15,
+   "Defense": 10
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Combat Skill 12."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Ender_Necklace",
+  "excluded": null
+ },
+ {
+  "id": "ENIGMA_CLOAK",
+  "name": "Enigma Cloak",
+  "rarity": "EPIC",
+  "type": "CLOAK",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "You found": 0
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Enigma_Cloak",
+  "excluded": null
+ },
+ {
+  "id": "FINWAVE_BELT",
+  "name": "Finwave Belt",
+  "rarity": "EPIC",
+  "type": "BELT",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Health": 18,
+   "Health Regen": 1,
+   "Fishing Speed": 10
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Finwave_Belt",
+  "excluded": null,
+  "upgraded_from": "GILLSPLASH_BELT"
+ },
+ {
+  "id": "FINWAVE_CLOAK",
+  "name": "Finwave Cloak",
+  "rarity": "EPIC",
+  "type": "CLOAK",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Health": 15,
+   "Health Regen": 1,
+   "Fishing Speed": 10
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Finwave_Cloak",
+  "excluded": null,
+  "upgraded_from": "GILLSPLASH_CLOAK"
+ },
+ {
+  "id": "FINWAVE_GLOVES",
+  "name": "Finwave Gloves",
+  "rarity": "EPIC",
+  "type": "GLOVES",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Health": 12,
+   "Health Regen": 1,
+   "Fishing Speed": 10
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Finwave_Gloves",
+  "excluded": null,
+  "upgraded_from": "GILLSPLASH_GLOVES"
+ },
+ {
+  "id": "FLAMING_FIST",
+  "name": "Flaming Fist",
+  "rarity": "EPIC",
+  "type": "GLOVES",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Health": 30,
+   "Defense": 20,
+   "Strength": 10,
+   "Crit Damage": 10,
+   "Ferocity": 1
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Combat Skill 22."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Flaming_Fist",
+  "excluded": null
+ },
+ {
+  "id": "FROZEN_AMULET",
+  "name": "Frozen Amulet",
+  "rarity": "RARE",
+  "type": "NECKLACE",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Fishing Speed": 3,
+   "Sea Creature Chance": 1,
+   "Treasure Chance": 0.5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Frozen_Amulet",
+  "excluded": null
+ },
+ {
+  "id": "GAUNTLET_OF_CONTAGION",
+  "name": "Gauntlet of Contagion",
+  "rarity": "EPIC",
+  "type": "GLOVES",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Health": 20,
+   "Defense": 10,
+   "Strength": 15
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Contaminate",
+    "trigger": null,
+    "description": "Killing an enemy causes an explosion dealing 10% of their total Health as damage to all enemies within 2 blocks. Enemies in the blast radius will also be contaminated causing them to explode on death."
+   }
+  ],
+  "requirements": [
+   "Requires Combat Skill 22."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Gauntlet_of_Contagion",
+  "excluded": null
+ },
+ {
+  "id": "GHAST_CLOAK",
+  "name": "Ghast Cloak",
+  "rarity": "RARE",
+  "type": "CLOAK",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Health": 7,
+   "Defense": 7
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Blazing Restoration",
+    "trigger": null,
+    "description": "Restores +5 Health every second while worn."
+   }
+  ],
+  "requirements": [
+   "Requires Combat Skill 22."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Ghast_Cloak",
+  "excluded": null
+ },
+ {
+  "id": "GILLSPLASH_BELT",
+  "name": "Gillsplash Belt",
+  "rarity": "LEGENDARY",
+  "type": "BELT",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Health": 30,
+   "Health Regen": 2,
+   "Fishing Speed": 14
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Gillsplash_Belt",
+  "excluded": null
+ },
+ {
+  "id": "GILLSPLASH_CLOAK",
+  "name": "Gillsplash Cloak",
+  "rarity": "LEGENDARY",
+  "type": "CLOAK",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Health": 25,
+   "Health Regen": 2,
+   "Fishing Speed": 14
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Gillsplash_Cloak",
+  "excluded": null
+ },
+ {
+  "id": "GILLSPLASH_GLOVES",
+  "name": "Gillsplash Gloves",
+  "rarity": "LEGENDARY",
+  "type": "GLOVES",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Health": 20,
+   "Health Regen": 2,
+   "Fishing Speed": 14
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Gillsplash_Gloves",
+  "excluded": null
+ },
+ {
+  "id": "GLOWSTONE_GAUNTLET",
+  "name": "Glowstone Gauntlet",
+  "rarity": "RARE",
+  "type": "GLOVES",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Intelligence": 10,
+   "Mining Fortune": 5
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Combat Skill 22."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Glowstone_Gauntlet",
+  "excluded": null
+ },
+ {
+  "id": "GOLDEN_BELT",
+  "name": "Golden Belt",
+  "rarity": "LEGENDARY",
+  "type": "BELT",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Rift Time": 100,
+   "Intelligence": 10,
+   "Speed": 4
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Gravity Falls",
+    "trigger": null,
+    "description": "Increases your total Rift Time by 5% but it goes down 3% faster."
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Golden_Belt",
+  "excluded": null
+ },
+ {
+  "id": "GOLDEN_FLEECE",
+  "name": "Golden Fleece",
+  "rarity": "LEGENDARY",
+  "type": "CLOAK",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "True Defense": 10,
+   "Strength": 20,
+   "Crit Damage": 15
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Empyrean Intuition",
+    "trigger": null,
+    "description": "Grants +15 Tracking on Griffin Burrows."
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Golden_Fleece",
+  "excluded": null
+ },
+ {
+  "id": "GREAT_SPOOK_BELT",
+  "name": "Great Spook Belt",
+  "rarity": "EPIC",
+  "type": "BELT",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Fear": 5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Great_Spook_Belt",
+  "excluded": null
+ },
+ {
+  "id": "GREAT_SPOOK_CLOAK",
+  "name": "Great Spook Cloak",
+  "rarity": "EPIC",
+  "type": "CLOAK",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Fear": 5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Great_Spook_Cloak",
+  "excluded": null
+ },
+ {
+  "id": "GREAT_SPOOK_GLOVES",
+  "name": "Great Spook Gloves",
+  "rarity": "EPIC",
+  "type": "GLOVES",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Fear": 5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Great_Spook_Gloves",
+  "excluded": null
+ },
+ {
+  "id": "GREAT_SPOOK_NECKLACE",
+  "name": "Great Spook Necklace",
+  "rarity": "EPIC",
+  "type": "NECKLACE",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Fear": 5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Great_Spook_Necklace",
+  "excluded": null
+ },
+ {
+  "id": "HONEYCOMB_NECKLACE",
+  "name": "Honeycomb Necklace",
+  "rarity": "EPIC",
+  "type": "NECKLACE",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Sweep": 5,
+   "Foraging Fortune": 25
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Foraging Skill 30."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Honeycomb_Necklace",
+  "excluded": null
+ },
+ {
+  "id": "ICHTHYIC_BELT",
+  "name": "Ichthyic Belt",
+  "rarity": "RARE",
+  "type": "BELT",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Health": 12,
+   "Fishing Speed": 6
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Ichthyic_Belt",
+  "excluded": null,
+  "upgraded_from": "GILLSPLASH_BELT"
+ },
+ {
+  "id": "ICHTHYIC_CLOAK",
+  "name": "Ichthyic Cloak",
+  "rarity": "RARE",
+  "type": "CLOAK",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Health": 10,
+   "Fishing Speed": 6
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Ichthyic_Cloak",
+  "excluded": null,
+  "upgraded_from": "GILLSPLASH_CLOAK"
+ },
+ {
+  "id": "ICHTHYIC_GLOVES",
+  "name": "Ichthyic Gloves",
+  "rarity": "RARE",
+  "type": "GLOVES",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Health": 8,
+   "Fishing Speed": 6
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Ichthyic_Gloves",
+  "excluded": null,
+  "upgraded_from": "GILLSPLASH_GLOVES"
+ },
+ {
+  "id": "IMPLOSION_BELT",
+  "name": "Implosion Belt",
+  "rarity": "EPIC",
+  "type": "BELT",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Defense": 70
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Consolidated",
+    "trigger": null,
+    "description": "Increases all explosion damage dealt by 25%."
+   }
+  ],
+  "requirements": [
+   "Requires Combat Skill 22."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Implosion_Belt",
+  "excluded": null
+ },
+ {
+  "id": "JADE_BELT",
+  "name": "Jade Belt",
+  "rarity": "EPIC",
+  "type": "BELT",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Mining Speed": 30,
+   "Mining Fortune": 10
+  },
+  "abilities": [
+   {
+    "kind": "Full Set Bonus",
+    "name": "Gemstone Gatherer",
+    "trigger": null,
+    "description": "Grants +25 Mining Fortune while in the Crystal Hollows."
+   }
+  ],
+  "requirements": [
+   "Requires Heart of the Mountain Tier 5."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Jade_Belt",
+  "excluded": null
+ },
+ {
+  "id": "KNUCKLE_SANDWICH",
+  "name": "Knuckle Sandwich",
+  "rarity": "LEGENDARY",
+  "type": "GLOVES",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {},
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Knuckle_Sandwich",
+  "excluded": null
+ },
+ {
+  "id": "LAVA_SHELL_NECKLACE",
+  "name": "Lava Shell Necklace",
+  "rarity": "EPIC",
+  "type": "NECKLACE",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Health": 100,
+   "Defense": 30,
+   "Intelligence": 50
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Combat Skill 22."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Lava_Shell_Necklace",
+  "excluded": null
+ },
+ {
+  "id": "LEECH_BELT",
+  "name": "Leech Belt",
+  "rarity": "RARE",
+  "type": "BELT",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Rift Time": 80,
+   "Intelligence": 5,
+   "Speed": 3
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Leech_Belt",
+  "excluded": null
+ },
+ {
+  "id": "LOTUS_BELT",
+  "name": "Peony Belt",
+  "rarity": "RARE",
+  "type": "BELT",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Health": 10,
+   "Farming Fortune": 5,
+   "Piece Bonus": 0,
+   "Next Upgrade": 1
+  },
+  "abilities": [
+   {
+    "kind": "Piece Bonus",
+    "name": "Salesperson",
+    "trigger": null,
+    "description": "Complete Garden Visitor Offers to gain Farming Fortune."
+   },
+   {
+    "kind": "Piece Bonus",
+    "name": "+0",
+    "trigger": null,
+    "description": "Next Upgrade: +1 (0/1)"
+   }
+  ],
+  "requirements": [
+   "Requires Garden Level 3.",
+   "Requires Farming Skill 10."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Peony_Belt",
+  "excluded": null
+ },
+ {
+  "id": "LOTUS_BRACELET",
+  "name": "Peony Bracelet",
+  "rarity": "RARE",
+  "type": "BRACELET",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Health": 10,
+   "Farming Fortune": 5,
+   "Piece Bonus": 0,
+   "Next Upgrade": 1
+  },
+  "abilities": [
+   {
+    "kind": "Piece Bonus",
+    "name": "Salesperson",
+    "trigger": null,
+    "description": "Complete Garden Visitor Offers to gain Farming Fortune."
+   },
+   {
+    "kind": "Piece Bonus",
+    "name": "+0",
+    "trigger": null,
+    "description": "Next Upgrade: +1 (0/1)"
+   }
+  ],
+  "requirements": [
+   "Requires Garden Level 2.",
+   "Requires Farming Skill 10."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Peony_Bracelet",
+  "excluded": null
+ },
+ {
+  "id": "LOTUS_CLOAK",
+  "name": "Peony Cloak",
+  "rarity": "RARE",
+  "type": "CLOAK",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Health": 10,
+   "Farming Fortune": 5,
+   "Piece Bonus": 0,
+   "Next Upgrade": 1
+  },
+  "abilities": [
+   {
+    "kind": "Piece Bonus",
+    "name": "Salesperson",
+    "trigger": null,
+    "description": "Complete Garden Visitor Offers to gain Farming Fortune."
+   },
+   {
+    "kind": "Piece Bonus",
+    "name": "+0",
+    "trigger": null,
+    "description": "Next Upgrade: +1 (0/1)"
+   }
+  ],
+  "requirements": [
+   "Requires Garden Level 5.",
+   "Requires Farming Skill 10."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Peony_Cloak",
+  "excluded": null
+ },
+ {
+  "id": "LOTUS_NECKLACE",
+  "name": "Peony Necklace",
+  "rarity": "RARE",
+  "type": "NECKLACE",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Health": 10,
+   "Farming Fortune": 5,
+   "Piece Bonus": 0,
+   "Next Upgrade": 1
+  },
+  "abilities": [
+   {
+    "kind": "Piece Bonus",
+    "name": "Salesperson",
+    "trigger": null,
+    "description": "Complete Garden Visitor Offers to gain Farming Fortune."
+   },
+   {
+    "kind": "Piece Bonus",
+    "name": "+0",
+    "trigger": null,
+    "description": "Next Upgrade: +1 (0/1)"
+   }
+  ],
+  "requirements": [
+   "Requires Garden Level 4.",
+   "Requires Farming Skill 10."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Peony_Necklace",
+  "excluded": null
+ },
+ {
+  "id": "LUMINOUS_BRACELET",
+  "name": "Luminous Bracelet",
+  "rarity": "UNCOMMON",
+  "type": "BRACELET",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Fishing Speed": 1,
+   "Sea Creature Chance": 1
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Fishing Skill 12."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Luminous_Bracelet",
+  "excluded": null
+ },
+ {
+  "id": "MAGMA_LORD_GAUNTLET",
+  "name": "Magma Lord Necklace",
+  "rarity": "LEGENDARY",
+  "type": "NECKLACE",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Health": 45,
+   "Strength": 10,
+   "Ferocity": 2,
+   "Sea Creature Chance": 2.5
+  },
+  "abilities": [
+   {
+    "kind": "Tiered Bonus",
+    "name": "Fireproof",
+    "trigger": null,
+    "description": "Provides immunity to Crimson Isle Lava."
+   },
+   {
+    "kind": "Tiered Bonus",
+    "name": "Lord's Blessing",
+    "trigger": null,
+    "description": "Grants +0.5 Sea Creature Chance. Grants +2.5 Magic Find on Lava Sea Creatures."
+   }
+  ],
+  "requirements": [
+   "Requires Fishing Skill 45."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Magma_Lord_Necklace",
+  "excluded": null
+ },
+ {
+  "id": "MAGMA_NECKLACE",
+  "name": "Magma Necklace",
+  "rarity": "RARE",
+  "type": "NECKLACE",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Health": 15
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Cube Fanatic",
+    "trigger": null,
+    "description": "Gain 10% more Magma Cream when killing Magma Cubes."
+   }
+  ],
+  "requirements": [
+   "Requires Combat Skill 22."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Magma_Necklace",
+  "excluded": null
+ },
+ {
+  "id": "MANGROVE_GRIPPERS",
+  "name": "Mangrove Grippers",
+  "rarity": "RARE",
+  "type": "GLOVES",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Sweep": 1,
+   "Foraging Fortune": 5
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Foraging Skill 12."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Mangrove_Grippers",
+  "excluded": null
+ },
+ {
+  "id": "MANGROVE_LOCKET",
+  "name": "Mangrove Locket",
+  "rarity": "RARE",
+  "type": "NECKLACE",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Sweep": 1,
+   "Foraging Fortune": 5
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Foraging Skill 12."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Mangrove_Locket",
+  "excluded": null
+ },
+ {
+  "id": "MANGROVE_VINE",
+  "name": "Moonglade Belt",
+  "rarity": "RARE",
+  "type": "BELT",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Sweep": 1,
+   "Foraging Fortune": 5
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Foraging Skill 12."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Moonglade_Belt",
+  "excluded": null
+ },
+ {
+  "id": "MANTICORE_CLAW",
+  "name": "Manticore Claw",
+  "rarity": "LEGENDARY",
+  "type": "GLOVES",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Strength": 20,
+   "Crit Damage": 10,
+   "Attack Speed": 2.5,
+   "Ferocity": 4
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Chimeric Core",
+    "trigger": null,
+    "description": "Copies 10% of your active pet's Combat stats."
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Manticore_Claw",
+  "excluded": null
+ },
+ {
+  "id": "MITHRIL_BELT",
+  "name": "Mithril Belt",
+  "rarity": "UNCOMMON",
+  "type": "BELT",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Mining Speed": 20,
+   "Mining Fortune": 5
+  },
+  "abilities": [
+   {
+    "kind": "Full Set Bonus",
+    "name": "Dwarf Wannabe",
+    "trigger": null,
+    "description": "Grants +30 Mining Speed and +5 Mining Fortune while in the Dwarven Mines."
+   }
+  ],
+  "requirements": [
+   "Requires Heart of the Mountain Tier 2."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Mithril_Belt",
+  "excluded": null
+ },
+ {
+  "id": "MITHRIL_CLOAK",
+  "name": "Mithril Cloak",
+  "rarity": "UNCOMMON",
+  "type": "CLOAK",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Mining Speed": 20,
+   "Mining Fortune": 5
+  },
+  "abilities": [
+   {
+    "kind": "Full Set Bonus",
+    "name": "Dwarf Wannabe",
+    "trigger": null,
+    "description": "Grants +30 Mining Speed and +5 Mining Fortune while in the Dwarven Mines."
+   }
+  ],
+  "requirements": [
+   "Requires Heart of the Mountain Tier 2."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Mithril_Cloak",
+  "excluded": null
+ },
+ {
+  "id": "MITHRIL_GAUNTLET",
+  "name": "Mithril Gauntlet",
+  "rarity": "UNCOMMON",
+  "type": "GLOVES",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Mining Speed": 20,
+   "Mining Fortune": 5
+  },
+  "abilities": [
+   {
+    "kind": "Full Set Bonus",
+    "name": "Dwarf Wannabe",
+    "trigger": null,
+    "description": "Grants +30 Mining Speed and +5 Mining Fortune while in the Dwarven Mines."
+   }
+  ],
+  "requirements": [
+   "Requires Heart of the Mountain Tier 2."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Mithril_Gauntlet",
+  "excluded": null
+ },
+ {
+  "id": "MITHRIL_NECKLACE",
+  "name": "Mithril Necklace",
+  "rarity": "UNCOMMON",
+  "type": "NECKLACE",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Mining Speed": 20,
+   "Mining Fortune": 5
+  },
+  "abilities": [
+   {
+    "kind": "Full Set Bonus",
+    "name": "Dwarf Wannabe",
+    "trigger": null,
+    "description": "Grants +30 Mining Speed and +5 Mining Fortune while in the Dwarven Mines."
+   }
+  ],
+  "requirements": [
+   "Requires Heart of the Mountain Tier 2."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Mithril_Necklace",
+  "excluded": null
+ },
+ {
+  "id": "MOLTEN_BELT",
+  "name": "Molten Belt",
+  "rarity": "EPIC",
+  "type": "BELT",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Health": 30,
+   "Defense": 20,
+   "Strength": 20
+  },
+  "abilities": [
+   {
+    "kind": "Tiered Bonus",
+    "name": "Molten Core",
+    "trigger": null,
+    "description": "Gain 5% damage resistance while fighting Kuudra."
+   }
+  ],
+  "requirements": [
+   "Requires Combat Skill 22."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Molten_Belt",
+  "excluded": null
+ },
+ {
+  "id": "MOLTEN_BRACELET",
+  "name": "Molten Bracelet",
+  "rarity": "EPIC",
+  "type": "BRACELET",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Health": 30,
+   "Defense": 20,
+   "Strength": 20
+  },
+  "abilities": [
+   {
+    "kind": "Tiered Bonus",
+    "name": "Molten Core",
+    "trigger": null,
+    "description": "Gain 5% damage resistance while fighting Kuudra."
+   }
+  ],
+  "requirements": [
+   "Requires Combat Skill 22."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Molten_Bracelet",
+  "excluded": null
+ },
+ {
+  "id": "MOLTEN_CLOAK",
+  "name": "Molten Cloak",
+  "rarity": "EPIC",
+  "type": "CLOAK",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Health": 30,
+   "Defense": 20,
+   "Strength": 20
+  },
+  "abilities": [
+   {
+    "kind": "Tiered Bonus",
+    "name": "Molten Core",
+    "trigger": null,
+    "description": "Gain 5% damage resistance while fighting Kuudra."
+   }
+  ],
+  "requirements": [
+   "Requires Combat Skill 22."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Molten_Cloak",
+  "excluded": null
+ },
+ {
+  "id": "MOLTEN_NECKLACE",
+  "name": "Molten Necklace",
+  "rarity": "EPIC",
+  "type": "NECKLACE",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Health": 30,
+   "Defense": 20,
+   "Strength": 20
+  },
+  "abilities": [
+   {
+    "kind": "Tiered Bonus",
+    "name": "Molten Core",
+    "trigger": null,
+    "description": "Gain 5% damage resistance while fighting Kuudra."
+   }
+  ],
+  "requirements": [
+   "Requires Combat Skill 22."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Molten_Necklace",
+  "excluded": null
+ },
+ {
+  "id": "MYTHOS_BELT",
+  "name": "Mythos Belt",
+  "rarity": "LEGENDARY",
+  "type": "BELT",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Health": 25,
+   "Defense": 15,
+   "Strength": 15
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Mythos' Might",
+    "trigger": null,
+    "description": "Grants 2x this equipment's stats while in The Hub during Diana's Mythological Ritual."
+   },
+   {
+    "kind": "Tiered Bonus",
+    "name": "Unearthed",
+    "trigger": null,
+    "description": "Deal +0% damage to Mythological mobs."
+   },
+   {
+    "kind": "Tiered Bonus",
+    "name": "Mythological Greed",
+    "trigger": null,
+    "description": "Grants +0% more Coins from killing Mythological mobs."
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Mythos_Belt",
+  "excluded": null
+ },
+ {
+  "id": "MYTHOS_BRACELET",
+  "name": "Mythos Bracelet",
+  "rarity": "LEGENDARY",
+  "type": "BRACELET",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Health": 25,
+   "Defense": 15,
+   "Strength": 15
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Mythos' Might",
+    "trigger": null,
+    "description": "Grants 2x this equipment's stats while in The Hub during Diana's Mythological Ritual."
+   },
+   {
+    "kind": "Tiered Bonus",
+    "name": "Unearthed",
+    "trigger": null,
+    "description": "Deal +0% damage to Mythological mobs."
+   },
+   {
+    "kind": "Tiered Bonus",
+    "name": "Mythological Greed",
+    "trigger": null,
+    "description": "Grants +0% more Coins from killing Mythological mobs."
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Mythos_Bracelet",
+  "excluded": null
+ },
+ {
+  "id": "MYTHOS_CLOAK",
+  "name": "Mythos Cloak",
+  "rarity": "LEGENDARY",
+  "type": "CLOAK",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Health": 25,
+   "Defense": 15,
+   "Strength": 15
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Mythos' Might",
+    "trigger": null,
+    "description": "Grants 2x this equipment's stats while in The Hub during Diana's Mythological Ritual."
+   },
+   {
+    "kind": "Tiered Bonus",
+    "name": "Unearthed",
+    "trigger": null,
+    "description": "Deal +0% damage to Mythological mobs."
+   },
+   {
+    "kind": "Tiered Bonus",
+    "name": "Mythological Greed",
+    "trigger": null,
+    "description": "Grants +0% more Coins from killing Mythological mobs."
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Mythos_Cloak",
+  "excluded": null
+ },
+ {
+  "id": "MYTHOS_NECKLACE",
+  "name": "Mythos Necklace",
+  "rarity": "LEGENDARY",
+  "type": "NECKLACE",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Health": 25,
+   "Defense": 15,
+   "Strength": 15
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Mythos' Might",
+    "trigger": null,
+    "description": "Grants 2x this equipment's stats while in The Hub during Diana's Mythological Ritual."
+   },
+   {
+    "kind": "Tiered Bonus",
+    "name": "Unearthed",
+    "trigger": null,
+    "description": "Deal +0% damage to Mythological mobs."
+   },
+   {
+    "kind": "Tiered Bonus",
+    "name": "Mythological Greed",
+    "trigger": null,
+    "description": "Grants +0% more Coins from killing Mythological mobs."
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Mythos_Necklace",
+  "excluded": null
+ },
+ {
+  "id": "PARTY_BELT",
+  "name": "Party Belt",
+  "rarity": "UNCOMMON",
+  "type": "BELT",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {},
+  "abilities": [
+   {
+    "kind": "Tiered Bonus",
+    "name": "Carnival Craze",
+    "trigger": null,
+    "description": "Gain +4% more Carnival Tokens."
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Party_Belt",
+  "excluded": null
+ },
+ {
+  "id": "PARTY_CLOAK",
+  "name": "Party Cloak",
+  "rarity": "UNCOMMON",
+  "type": "CLOAK",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {},
+  "abilities": [
+   {
+    "kind": "Tiered Bonus",
+    "name": "Carnival Craze",
+    "trigger": null,
+    "description": "Gain +4% more Carnival Tokens."
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Party_Cloak",
+  "excluded": null
+ },
+ {
+  "id": "PARTY_GLOVES",
+  "name": "Party Gloves",
+  "rarity": "UNCOMMON",
+  "type": "GLOVES",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {},
+  "abilities": [
+   {
+    "kind": "Tiered Bonus",
+    "name": "Carnival Craze",
+    "trigger": null,
+    "description": "Gain +4% more Carnival Tokens."
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Party_Gloves",
+  "excluded": null
+ },
+ {
+  "id": "PARTY_NECKLACE",
+  "name": "Party Necklace",
+  "rarity": "UNCOMMON",
+  "type": "NECKLACE",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {},
+  "abilities": [
+   {
+    "kind": "Tiered Bonus",
+    "name": "Carnival Craze",
+    "trigger": null,
+    "description": "Gain +4% more Carnival Tokens."
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Party_Necklace",
+  "excluded": null
+ },
+ {
+  "id": "PELT_BELT",
+  "name": "Pelt Belt",
+  "rarity": "EPIC",
+  "type": "BELT",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Speed": 30,
+   "Farming Wisdom": 1
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Pelt_Belt",
+  "excluded": null
+ },
+ {
+  "id": "PESTHUNTERS_BELT",
+  "name": "Pesthunter's Belt",
+  "rarity": "RARE",
+  "type": "BELT",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Bonus Pest Chance": 5
+  },
+  "abilities": [
+   {
+    "kind": "Tiered Bonus",
+    "name": "Eradicator",
+    "trigger": null,
+    "description": "Grants +0 Farming Fortune when vacuuming up Pests"
+   }
+  ],
+  "requirements": [
+   "Requires Garden Level 5."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Pesthunter%27s_Belt",
+  "excluded": null
+ },
+ {
+  "id": "PESTHUNTERS_CLOAK",
+  "name": "Pesthunter's Cloak",
+  "rarity": "RARE",
+  "type": "CLOAK",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Bonus Pest Chance": 5
+  },
+  "abilities": [
+   {
+    "kind": "Tiered Bonus",
+    "name": "Eradicator",
+    "trigger": null,
+    "description": "Grants +0 Farming Fortune when vacuuming up Pests"
+   }
+  ],
+  "requirements": [
+   "Requires Garden Level 5."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Pesthunter%27s_Cloak",
+  "excluded": null
+ },
+ {
+  "id": "PESTHUNTERS_GLOVES",
+  "name": "Pesthunter's Gloves",
+  "rarity": "RARE",
+  "type": "GLOVES",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Bonus Pest Chance": 5
+  },
+  "abilities": [
+   {
+    "kind": "Tiered Bonus",
+    "name": "Eradicator",
+    "trigger": null,
+    "description": "Grants +0 Farming Fortune when vacuuming up Pests"
+   }
+  ],
+  "requirements": [
+   "Requires Garden Level 5."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Pesthunter%27s_Gloves",
+  "excluded": null
+ },
+ {
+  "id": "PESTHUNTERS_NECKLACE",
+  "name": "Pesthunter's Necklace",
+  "rarity": "RARE",
+  "type": "NECKLACE",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Bonus Pest Chance": 5
+  },
+  "abilities": [
+   {
+    "kind": "Tiered Bonus",
+    "name": "Eradicator",
+    "trigger": null,
+    "description": "Grants +0 Farming Fortune when vacuuming up Pests"
+   }
+  ],
+  "requirements": [
+   "Requires Garden Level 5."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Pesthunter%27s_Necklace",
+  "excluded": null
+ },
+ {
+  "id": "PEST_VEST",
+  "name": "Pest Vest",
+  "rarity": "EPIC",
+  "type": "CLOAK",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Bonus Pest Chance": 10
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Pest_Vest",
+  "excluded": null
+ },
+ {
+  "id": "PRISMARINE_NECKLACE",
+  "name": "Prismarine Necklace",
+  "rarity": "RARE",
+  "type": "NECKLACE",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Fishing Speed": 2,
+   "Trophy Chance": 1
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Prismarine_Necklace",
+  "excluded": null
+ },
+ {
+  "id": "RIFT_NECKLACE_INSIDE",
+  "name": "Rift Necklace",
+  "rarity": "MYTHIC",
+  "type": "NECKLACE",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Rift Time": 380,
+   "Hearts": 1,
+   "Rift Damage": 1,
+   "Intelligence": 10,
+   "Speed": 6,
+   "Mana Regen": 25,
+   "Secured": 8
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Rift_Necklace",
+  "excluded": null
+ },
+ {
+  "id": "RIFT_NECKLACE_OUTSIDE",
+  "name": "Rift Necklace",
+  "rarity": "MYTHIC",
+  "type": "NECKLACE",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Health": 150,
+   "Defense": 30,
+   "True Defense": 4,
+   "Strength": 25,
+   "Intelligence": 85,
+   "Combat Wisdom": 1,
+   "Farming Wisdom": 1,
+   "Enchanting Wisdom": 1,
+   "Obtained": 8
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Rift_Necklace",
+  "excluded": null
+ },
+ {
+  "id": "SAFARI_BELT",
+  "name": "Safari Belt",
+  "rarity": "COMMON",
+  "type": "BELT",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {},
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Safari_Belt",
+  "excluded": null
+ },
+ {
+  "id": "SAPPHIRE_CLOAK",
+  "name": "Sapphire Cloak",
+  "rarity": "EPIC",
+  "type": "CLOAK",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Mining Speed": 30,
+   "Mining Fortune": 10
+  },
+  "abilities": [
+   {
+    "kind": "Full Set Bonus",
+    "name": "Gemstone Gatherer",
+    "trigger": null,
+    "description": "Grants +25 Mining Fortune while in the Crystal Hollows."
+   }
+  ],
+  "requirements": [
+   "Requires Heart of the Mountain Tier 5."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Sapphire_Cloak",
+  "excluded": null
+ },
+ {
+  "id": "SCOURGE_CLOAK",
+  "name": "Scourge Cloak",
+  "rarity": "EPIC",
+  "type": "CLOAK",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Health": 25,
+   "Crit Damage": 20
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Combat Skill 22."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Scourge_Cloak",
+  "excluded": null
+ },
+ {
+  "id": "SCOVILLE_BELT",
+  "name": "Scoville Belt",
+  "rarity": "RARE",
+  "type": "BELT",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Defense": 30,
+   "Strength": 15
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Combat Skill 22."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Scoville_Belt",
+  "excluded": null
+ },
+ {
+  "id": "SHADOW_ASSASSIN_CLOAK",
+  "name": "Shadow Assassin Cloak",
+  "rarity": "EPIC",
+  "type": "DUNGEON CLOAK",
+  "category": "equipment",
+  "dungeon": true,
+  "stats": {
+   "Strength": 20,
+   "Speed": 3
+  },
+  "abilities": [
+   {
+    "kind": "Piece Bonus",
+    "name": "Bloodrush",
+    "trigger": null,
+    "description": "On teleport: Your next melee hit within 5s deals 10% more damage. Cooldown: 3s"
+   }
+  ],
+  "requirements": [
+   "Requires The Catacombs Floor V Completion."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Shadow_Assassin_Cloak",
+  "excluded": null
+ },
+ {
+  "id": "SHENS_RINGALIA",
+  "name": "Shen's Ringalia",
+  "rarity": "LEGENDARY",
+  "type": "BRACELET",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Rift Time": 50
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Shen%27s_Ringalia",
+  "excluded": null
+ },
+ {
+  "id": "SHRIVELED_BRACELET",
+  "name": "Shriveled Bracelet",
+  "rarity": "EPIC",
+  "type": "BRACELET",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Strength": 10,
+   "Crit Damage": 15
+  },
+  "abilities": [],
+  "requirements": [
+   "☠ Requires Spider Slayer 7."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Shriveled_Bracelet",
+  "excluded": null
+ },
+ {
+  "id": "SILKRIDER_SAFETY_BELT",
+  "name": "Silkrider Safety Belt",
+  "rarity": "UNCOMMON",
+  "type": "BELT",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Rift Time": 60,
+   "Speed": 2
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Silkrider_Safety_Belt",
+  "excluded": null
+ },
+ {
+  "id": "SNOW_BELT",
+  "name": "Snow Belt",
+  "rarity": "RARE",
+  "type": "BELT",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Health": 5,
+   "Intelligence": 5,
+   "Speed": 2
+  },
+  "abilities": [
+   {
+    "kind": "Full Set Bonus",
+    "name": "Cold Thumb",
+    "trigger": null,
+    "description": "Allows the wearer to shoot unlimited snowballs when using Frosty the Snow Cannon."
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Snow_Belt",
+  "excluded": null
+ },
+ {
+  "id": "SNOW_CLOAK",
+  "name": "Snow Cloak",
+  "rarity": "RARE",
+  "type": "CLOAK",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Health": 5,
+   "Intelligence": 5,
+   "Speed": 2
+  },
+  "abilities": [
+   {
+    "kind": "Full Set Bonus",
+    "name": "Cold Thumb",
+    "trigger": null,
+    "description": "Allows the wearer to shoot unlimited snowballs when using Frosty the Snow Cannon."
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Snow_Cloak",
+  "excluded": null
+ },
+ {
+  "id": "SNOW_GLOVES",
+  "name": "Snow Gloves",
+  "rarity": "RARE",
+  "type": "GLOVES",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Health": 5,
+   "Intelligence": 5,
+   "Speed": 2
+  },
+  "abilities": [
+   {
+    "kind": "Full Set Bonus",
+    "name": "Cold Thumb",
+    "trigger": null,
+    "description": "Allows the wearer to shoot unlimited snowballs when using Frosty the Snow Cannon."
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Snow_Gloves",
+  "excluded": null
+ },
+ {
+  "id": "SNOW_NECKLACE",
+  "name": "Snow Necklace",
+  "rarity": "RARE",
+  "type": "NECKLACE",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Health": 5,
+   "Intelligence": 5,
+   "Speed": 2
+  },
+  "abilities": [
+   {
+    "kind": "Full Set Bonus",
+    "name": "Cold Thumb",
+    "trigger": null,
+    "description": "Allows the wearer to shoot unlimited snowballs when using Frosty the Snow Cannon."
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Snow_Necklace",
+  "excluded": null
+ },
+ {
+  "id": "SOULWEAVER_GLOVES",
+  "name": "Soulweaver Gloves",
+  "rarity": "EPIC",
+  "type": "DUNGEON GLOVES",
+  "category": "equipment",
+  "dungeon": true,
+  "stats": {
+   "Strength": 10,
+   "Crit Damage": 10
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires The Catacombs Floor VI Completion."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Soulweaver_Gloves",
+  "excluded": null
+ },
+ {
+  "id": "SPARKLING_AMULET",
+  "name": "Sparkling Amulet",
+  "rarity": "SPECIAL",
+  "type": "NECKLACE",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {},
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Sparkling_Amulet",
+  "excluded": null
+ },
+ {
+  "id": "SPONGE_BELT",
+  "name": "Sponge Belt",
+  "rarity": "RARE",
+  "type": "BELT",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Fishing Speed": 2,
+   "Trophy Chance": 1
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Sponge_Belt",
+  "excluded": null
+ },
+ {
+  "id": "STARRED_ADAPTIVE_BELT",
+  "name": "Adaptive Belt",
+  "rarity": "EPIC",
+  "type": "DUNGEON BELT",
+  "category": "equipment",
+  "dungeon": true,
+  "stats": {
+   "Health": 15,
+   "Defense": 10,
+   "Strength": 10,
+   "Berserk": 10,
+   "Healer": 10,
+   "Mage": 25,
+   "Tank": 5,
+   "Archer": 2
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires The Catacombs Floor II Completion."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Adaptive_Belt",
+  "excluded": null,
+  "upgraded_from": "ADAPTIVE_BELT"
+ },
+ {
+  "id": "STARRED_BONE_NECKLACE",
+  "name": "Bone Necklace",
+  "rarity": "EPIC",
+  "type": "DUNGEON NECKLACE",
+  "category": "equipment",
+  "dungeon": true,
+  "stats": {
+   "Defense": 45,
+   "Crit Chance": 5
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Gladiator's Will",
+    "trigger": null,
+    "description": "Gain +3 Defense for each enemy within 10 blocks up to +30 Defense. Range increases to 30 blocks and the cap increases to +60 Defense when you play as a Tank in dungeons."
+   }
+  ],
+  "requirements": [
+   "Requires The Catacombs Floor IV Completion."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Bone_Necklace",
+  "excluded": null,
+  "upgraded_from": "BONE_NECKLACE"
+ },
+ {
+  "id": "STARRED_SHADOW_ASSASSIN_CLOAK",
+  "name": "Shadow Assassin Cloak",
+  "rarity": "LEGENDARY",
+  "type": "DUNGEON CLOAK",
+  "category": "equipment",
+  "dungeon": true,
+  "stats": {
+   "Strength": 25,
+   "Speed": 5
+  },
+  "abilities": [
+   {
+    "kind": "Piece Bonus",
+    "name": "Bloodrush",
+    "trigger": null,
+    "description": "On teleport: Your next melee hit within 5s deals 10% more damage. Cooldown: 3s"
+   }
+  ],
+  "requirements": [
+   "Requires The Catacombs Floor V Completion."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Shadow_Assassin_Cloak",
+  "excluded": null,
+  "upgraded_from": "SHADOW_ASSASSIN_CLOAK"
+ },
+ {
+  "id": "SUNS_GRASP",
+  "name": "Sun's Grasp",
+  "rarity": "LEGENDARY",
+  "type": "GLOVES",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Farming Fortune": 12
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Sun%27s_Grasp",
+  "excluded": null
+ },
+ {
+  "id": "SYNTHESIZER_V1",
+  "name": "Synthesizer v1",
+  "rarity": "EPIC",
+  "type": "NECKLACE",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {},
+  "abilities": [],
+  "requirements": [
+   "Requires Combat Skill 22."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Synthesizer_v1",
+  "excluded": null
+ },
+ {
+  "id": "SYNTHESIZER_V2",
+  "name": "Synthesizer v2",
+  "rarity": "EPIC",
+  "type": "NECKLACE",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {},
+  "abilities": [],
+  "requirements": [
+   "Requires Combat Skill 22."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Synthesizer_v2",
+  "excluded": null
+ },
+ {
+  "id": "SYNTHESIZER_V3",
+  "name": "Synthesizer v3",
+  "rarity": "EPIC",
+  "type": "NECKLACE",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {},
+  "abilities": [],
+  "requirements": [
+   "Requires Combat Skill 22."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Synthesizer_v3",
+  "excluded": null
+ },
+ {
+  "id": "TERA_SHELL_NECKLACE",
+  "name": "Tera Shell Necklace",
+  "rarity": "EPIC",
+  "type": "NECKLACE",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Health": 80,
+   "Defense": 30,
+   "Intelligence": 20
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Combat Skill 22."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Tera_Shell_Necklace",
+  "excluded": null
+ },
+ {
+  "id": "THE_PRIMORDIAL",
+  "name": "The Primordial",
+  "rarity": "LEGENDARY",
+  "type": "BELT",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Strength": 15,
+   "Crit Damage": 20
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Forced Metamorphosis",
+    "trigger": null,
+    "description": "When killing a Slayer Boss or Slayer Miniboss, have a 10% chance to cocoon them! Cocooned enemies will quickly hatch, and can be killed again."
+   }
+  ],
+  "requirements": [
+   "☠ Requires Spider Slayer 8."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/The_Primordial",
+  "excluded": null
+ },
+ {
+  "id": "THUNDERBOLT_NECKLACE",
+  "name": "Thunderbolt Necklace",
+  "rarity": "EPIC",
+  "type": "NECKLACE",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Health": 40,
+   "Defense": 30,
+   "Sea Creature Chance": 1.5,
+   "Maximum Charge Capacity": 2
+  },
+  "abilities": [
+   {
+    "kind": "Tiered Bonus",
+    "name": "Static Charge",
+    "trigger": null,
+    "description": "Gains 1 static charge every 30 seconds. Hitting a target will cause a discharge, adding 15% damage to that hit for each charge collected."
+   }
+  ],
+  "requirements": [
+   "Requires Fishing Skill 36."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Thunderbolt_Necklace",
+  "excluded": null
+ },
+ {
+  "id": "TITANIUM_BELT",
+  "name": "Titanium Belt",
+  "rarity": "RARE",
+  "type": "BELT",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Mining Speed": 30,
+   "Mining Fortune": 10
+  },
+  "abilities": [
+   {
+    "kind": "Full Set Bonus",
+    "name": "True Dwarf",
+    "trigger": null,
+    "description": "Grants +50 Mining Speed and +40 Mining Fortune while in the Dwarven Mines."
+   }
+  ],
+  "requirements": [
+   "Requires Heart of the Mountain Tier 3."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Titanium_Belt",
+  "excluded": null
+ },
+ {
+  "id": "TITANIUM_CLOAK",
+  "name": "Titanium Cloak",
+  "rarity": "RARE",
+  "type": "CLOAK",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Mining Speed": 30,
+   "Mining Fortune": 10
+  },
+  "abilities": [
+   {
+    "kind": "Full Set Bonus",
+    "name": "True Dwarf",
+    "trigger": null,
+    "description": "Grants +50 Mining Speed and +40 Mining Fortune while in the Dwarven Mines."
+   }
+  ],
+  "requirements": [
+   "Requires Heart of the Mountain Tier 3."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Titanium_Cloak",
+  "excluded": null
+ },
+ {
+  "id": "TITANIUM_GAUNTLET",
+  "name": "Titanium Gauntlet",
+  "rarity": "RARE",
+  "type": "GLOVES",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Mining Speed": 30,
+   "Mining Fortune": 10
+  },
+  "abilities": [
+   {
+    "kind": "Full Set Bonus",
+    "name": "True Dwarf",
+    "trigger": null,
+    "description": "Grants +50 Mining Speed and +40 Mining Fortune while in the Dwarven Mines."
+   }
+  ],
+  "requirements": [
+   "Requires Heart of the Mountain Tier 3."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Titanium_Gauntlet",
+  "excluded": null
+ },
+ {
+  "id": "TITANIUM_NECKLACE",
+  "name": "Titanium Necklace",
+  "rarity": "RARE",
+  "type": "NECKLACE",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Mining Speed": 30,
+   "Mining Fortune": 10
+  },
+  "abilities": [
+   {
+    "kind": "Full Set Bonus",
+    "name": "True Dwarf",
+    "trigger": null,
+    "description": "Grants +50 Mining Speed and +40 Mining Fortune while in the Dwarven Mines."
+   }
+  ],
+  "requirements": [
+   "Requires Heart of the Mountain Tier 3."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Titanium_Necklace",
+  "excluded": null
+ },
+ {
+  "id": "TORRHUS_BELT",
+  "name": "Torrhus Belt",
+  "rarity": "EPIC",
+  "type": "BELT",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Sweep": 2,
+   "Foraging Fortune": 10
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Foraging Skill 24."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Torrhus_Belt",
+  "excluded": null
+ },
+ {
+  "id": "VANQUISHED_BLAZE_BELT",
+  "name": "Vanquished Blaze Belt",
+  "rarity": "EPIC",
+  "type": "BELT",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Defense": 20,
+   "Strength": 5,
+   "Piece Bonus": 0,
+   "Next Upgrade": 1
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Blazing Palisade",
+    "trigger": null,
+    "description": "Gain a 20% chance to reflect Fireballs."
+   },
+   {
+    "kind": "Piece Bonus",
+    "name": "Blaze Consumer",
+    "trigger": null,
+    "description": "Kill Blazes to accumulate Strength."
+   },
+   {
+    "kind": "Piece Bonus",
+    "name": "+0",
+    "trigger": null,
+    "description": "Next Upgrade: +1 (0/1,000)"
+   }
+  ],
+  "requirements": [
+   "Requires Combat Skill 22."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Vanquished_Blaze_Belt",
+  "excluded": null
+ },
+ {
+  "id": "VANQUISHED_GHAST_CLOAK",
+  "name": "Vanquished Ghast Cloak",
+  "rarity": "EPIC",
+  "type": "CLOAK",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Health": 10,
+   "Defense": 10,
+   "Piece Bonus": 0,
+   "Next Upgrade": 1
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Blazing Restoration",
+    "trigger": null,
+    "description": "Restores +15 Health every second while worn."
+   },
+   {
+    "kind": "Piece Bonus",
+    "name": "Ghast Blaster",
+    "trigger": null,
+    "description": "Kill Ghasts to accumulate Defense."
+   },
+   {
+    "kind": "Piece Bonus",
+    "name": "+0",
+    "trigger": null,
+    "description": "Next Upgrade: +1 (0/1,000)"
+   }
+  ],
+  "requirements": [
+   "Requires Combat Skill 22."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Vanquished_Ghast_Cloak",
+  "excluded": null
+ },
+ {
+  "id": "VANQUISHED_GLOWSTONE_GAUNTLET",
+  "name": "Vanquished Glowstone Gauntlet",
+  "rarity": "EPIC",
+  "type": "GLOVES",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Intelligence": 15,
+   "Mining Fortune": 7,
+   "Piece Bonus": 0,
+   "Next Upgrade": 1
+  },
+  "abilities": [
+   {
+    "kind": "Piece Bonus",
+    "name": "Glowing",
+    "trigger": null,
+    "description": "Mine Glowstone to accumulate Intelligence."
+   },
+   {
+    "kind": "Piece Bonus",
+    "name": "+0",
+    "trigger": null,
+    "description": "Next Upgrade: +1 (0/1,000)"
+   }
+  ],
+  "requirements": [
+   "Requires Combat Skill 22."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Vanquished_Glowstone_Gauntlet",
+  "excluded": null
+ },
+ {
+  "id": "VANQUISHED_MAGMA_NECKLACE",
+  "name": "Vanquished Magma Necklace",
+  "rarity": "EPIC",
+  "type": "NECKLACE",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Health": 20,
+   "Piece Bonus": 0,
+   "Next Upgrade": 1
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Cube Fanatic",
+    "trigger": null,
+    "description": "Gain 20% more Magma Cream when killing Magma Cubes."
+   },
+   {
+    "kind": "Piece Bonus",
+    "name": "Magma Cube Absorber",
+    "trigger": null,
+    "description": "Kill Magma Cubes to accumulate Crit Damage."
+   },
+   {
+    "kind": "Piece Bonus",
+    "name": "+0",
+    "trigger": null,
+    "description": "Next Upgrade: +1 (0/1,000)"
+   }
+  ],
+  "requirements": [
+   "Requires Combat Skill 22."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Vanquished_Magma_Necklace",
+  "excluded": null
+ },
+ {
+  "id": "VEILSHROOM_BRACELET",
+  "name": "Veilshroom Bracelet",
+  "rarity": "EPIC",
+  "type": "BRACELET",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Sweep": 5,
+   "Foraging Fortune": 25
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Foraging Skill 30."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Veilshroom_Bracelet",
+  "excluded": null
+ },
+ {
+  "id": "VERMIN_BELT",
+  "name": "Vermin Belt",
+  "rarity": "EPIC",
+  "type": "BELT",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Rift Time": 100,
+   "Intelligence": 10,
+   "Speed": 4
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Vermin_Belt",
+  "excluded": null
+ },
+ {
+  "id": "ZORROS_CAPE",
+  "name": "Zorro's Cape",
+  "rarity": "LEGENDARY",
+  "type": "CLOAK",
+  "category": "equipment",
+  "dungeon": false,
+  "stats": {
+   "Strength": 10,
+   "Ferocity": 2,
+   "Farming Fortune": 10,
+   "Farming Wisdom": 1
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Zorro in Hoppity's Collection."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Zorro%27s_Cape",
+  "excluded": null
+ }
+]

@@ -1,0 +1,4566 @@
+[
+ {
+  "id": "ALCHEMISTS_STAFF",
+  "name": "The Alchemist's Staff",
+  "rarity": "RARE",
+  "type": "WAND",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 50,
+   "Strength": 20,
+   "Intelligence": 20,
+   "Coin Cost": 100000
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Coin Conversion",
+    "trigger": "RIGHT CLICK",
+    "description": "Spend coins to cast a projectile which deals 10,000 damage on hit and knocks enemies back. Coin Cost: 100,000"
+   }
+  ],
+  "requirements": [
+   "Requires Combat Skill 22."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/The_Alchemist%27s_Staff",
+  "excluded": null
+ },
+ {
+  "id": "ANTI_SENTIENT_PICKAXE",
+  "name": "Anti-Sentient Pickaxe",
+  "rarity": "EPIC",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Rift Damage": 5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Anti-Sentient_Pickaxe",
+  "excluded": null
+ },
+ {
+  "id": "ARACK",
+  "name": "Arack",
+  "rarity": "EPIC",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 90
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Venom Mold",
+    "trigger": null,
+    "description": "Grants +100 Strength while poisoned."
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Arack",
+  "excluded": null
+ },
+ {
+  "id": "ARTISANAL_SHORTBOW",
+  "name": "Artisanal Shortbow",
+  "rarity": "RARE",
+  "type": "BOW",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 40,
+   "Shot Cooldown": 0.5
+  },
+  "abilities": [
+   {
+    "kind": "Shortbow",
+    "name": "Instantly shoots!",
+    "trigger": null,
+    "description": ""
+   }
+  ],
+  "requirements": [
+   "Requires Combat Skill 4."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Artisanal_Shortbow",
+  "excluded": null
+ },
+ {
+  "id": "ASPECT_OF_THE_DRAGON",
+  "name": "Aspect of the Dragons",
+  "rarity": "LEGENDARY",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 225,
+   "Strength": 100
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Dragon Rage",
+    "trigger": "RIGHT CLICK",
+    "description": "All Monsters in front of you take 12,000 damage. Hit monsters take large knockback. Mana Cost: 100"
+   }
+  ],
+  "requirements": [
+   "Requires Combat Skill 18."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Aspect_of_the_Dragons",
+  "excluded": null
+ },
+ {
+  "id": "ASPECT_OF_THE_END",
+  "name": "Aspect of the End",
+  "rarity": "RARE",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 100,
+   "Strength": 100
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Instant Transmission",
+    "trigger": "RIGHT CLICK",
+    "description": "Teleport 8 blocks ahead of you and gain +50 Speed for 3 seconds. Mana Cost: 50"
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Aspect_of_the_End",
+  "excluded": null
+ },
+ {
+  "id": "ASPECT_OF_THE_JERRY",
+  "name": "Aspect of the Jerry",
+  "rarity": "COMMON",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 1
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Parley",
+    "trigger": "RIGHT CLICK",
+    "description": "Channel your inner Jerry. Cooldown: 5s"
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Aspect_of_the_Jerry",
+  "excluded": null
+ },
+ {
+  "id": "ASPECT_OF_THE_JERRY_SIGNATURE",
+  "name": "Aspect of the Jerry, Signature Edition",
+  "rarity": "UNCOMMON",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 2
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Parley",
+    "trigger": "RIGHT CLICK",
+    "description": "Channel your inner Jerry. Cooldown: 5s"
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Aspect_of_the_Jerry,_Signature_Edition",
+  "excluded": null
+ },
+ {
+  "id": "ASPECT_OF_THE_LEECH_1",
+  "name": "Aspect of the Leech",
+  "rarity": "UNCOMMON",
+  "type": "WAND",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {},
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Weird Transmission",
+    "trigger": "RIGHT CLICK",
+    "description": "Teleport 3 blocks ahead of you. Mana Cost: 60"
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Aspect_of_the_Leech",
+  "excluded": null
+ },
+ {
+  "id": "ASPECT_OF_THE_LEECH_2",
+  "name": "Aspect of the Leech",
+  "rarity": "RARE",
+  "type": "WAND",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {},
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Weird Transmission",
+    "trigger": "RIGHT CLICK",
+    "description": "Teleport 4 blocks ahead of you. Mana Cost: 60"
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Aspect_of_the_Leech",
+  "excluded": null,
+  "upgraded_from": "ASPECT_OF_THE_LEECH_1"
+ },
+ {
+  "id": "ASPECT_OF_THE_LEECH_3",
+  "name": "Aspect of the Leech",
+  "rarity": "EPIC",
+  "type": "WAND",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {},
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Weird Transmission",
+    "trigger": "RIGHT CLICK",
+    "description": "Teleport 5 blocks ahead of you. Mana Cost: 50"
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Aspect_of_the_Leech",
+  "excluded": null,
+  "upgraded_from": "ASPECT_OF_THE_LEECH_1"
+ },
+ {
+  "id": "ASPECT_OF_THE_VOID",
+  "name": "Aspect of the Void",
+  "rarity": "EPIC",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 120,
+   "Strength": 100
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Instant Transmission",
+    "trigger": "RIGHT CLICK",
+    "description": "Teleport 8 blocks ahead of you and gain +50 Speed for 3 seconds. Mana Cost: 45"
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Aspect_of_the_Void",
+  "excluded": null
+ },
+ {
+  "id": "ASTRAEA",
+  "name": "Astraea",
+  "rarity": "LEGENDARY",
+  "type": "DUNGEON SWORD",
+  "category": "weapon",
+  "dungeon": true,
+  "stats": {
+   "Gear Score": 985,
+   "Defense": 250,
+   "True Defense": 20,
+   "Damage": 270,
+   "Strength": 150,
+   "Ferocity": 30,
+   "Intelligence": 50
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires The Catacombs Floor VII Completion."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Astraea",
+  "excluded": null,
+  "upgraded_from": "NECRON_BLADE"
+ },
+ {
+  "id": "ATOMSPLIT_KATANA",
+  "name": "Atomsplit Katana",
+  "rarity": "LEGENDARY",
+  "type": "SLAYER SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 305,
+   "Strength": 100,
+   "Crit Damage": 50,
+   "Intelligence": 300
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Soulcry",
+    "trigger": "RIGHT CLICK",
+    "description": "Gain +400 Ferocity against Endermen for 4s Soulflow Cost: 2 Mana Cost: 200 Cooldown: 4s"
+   }
+  ],
+  "requirements": [
+   "☠ Requires Enderman Slayer 6."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Atomsplit_Katana",
+  "excluded": null,
+  "upgraded_from": "VOIDWALKER_KATANA"
+ },
+ {
+  "id": "AXE_OF_THE_SHREDDED",
+  "name": "Halberd of the Shredded",
+  "rarity": "LEGENDARY",
+  "type": "SLAYER SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 140,
+   "Strength": 115
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Throw",
+    "trigger": "RIGHT CLICK",
+    "description": "Throw your Halberd, damaging all enemies in its path, dealing 10% melee damage. Consecutive throws cost 2x more mana and deal 2x more damage than the previous. (max 16x) Mana Cost: 20"
+   }
+  ],
+  "requirements": [
+   "☠ Requires Zombie Slayer 8."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Halberd_of_the_Shredded",
+  "excluded": null
+ },
+ {
+  "id": "BASIC_CHICKEN_AXE",
+  "name": "Basic Chicken Axe",
+  "rarity": "COMMON",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 10
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Basic_Chicken_Axe",
+  "excluded": null
+ },
+ {
+  "id": "BASIC_COW_AXE",
+  "name": "Basic Cow Axe",
+  "rarity": "COMMON",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 10
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Basic_Cow_Axe",
+  "excluded": null
+ },
+ {
+  "id": "BASIC_MUSHROOM_COW_AXE",
+  "name": "Basic Mooshroom Axe",
+  "rarity": "COMMON",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 10
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Basic_Mooshroom_Axe",
+  "excluded": null
+ },
+ {
+  "id": "BASIC_PIG_AXE",
+  "name": "Basic Pig Axe",
+  "rarity": "COMMON",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 10
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Basic_Pig_Axe",
+  "excluded": null
+ },
+ {
+  "id": "BASIC_RABBIT_AXE",
+  "name": "Basic Rabbit Axe",
+  "rarity": "COMMON",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 10
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Basic_Rabbit_Axe",
+  "excluded": null
+ },
+ {
+  "id": "BASIC_SHEEP_AXE",
+  "name": "Basic Sheep Axe",
+  "rarity": "COMMON",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 10
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Basic_Sheep_Axe",
+  "excluded": null
+ },
+ {
+  "id": "BAT_WAND",
+  "name": "Spirit Sceptre",
+  "rarity": "LEGENDARY",
+  "type": "DUNGEON SWORD",
+  "category": "weapon",
+  "dungeon": true,
+  "stats": {
+   "Gear Score": 370,
+   "Damage": 180,
+   "Intelligence": 300
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Guided Bat",
+    "trigger": "RIGHT CLICK",
+    "description": "Shoots a guided spirit bat, following your aim and exploding for 2,000 damage. Mana Cost: 200"
+   }
+  ],
+  "requirements": [
+   "Requires The Catacombs Floor IV Completion."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Spirit_Sceptre",
+  "excluded": null
+ },
+ {
+  "id": "BINGBOW",
+  "name": "Bingbow",
+  "rarity": "EPIC",
+  "type": "BOW",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 210,
+   "Strength": 100,
+   "Shot Cooldown": 0.5
+  },
+  "abilities": [
+   {
+    "kind": "Shortbow",
+    "name": "Instantly shoots!",
+    "trigger": null,
+    "description": ""
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Bingbow",
+  "excluded": null
+ },
+ {
+  "id": "BINGOLIBUR",
+  "name": "Bingolibur",
+  "rarity": "RARE",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 80,
+   "Strength": 80
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Bingolibur",
+  "excluded": null
+ },
+ {
+  "id": "BINGO_BLASTER",
+  "name": "Bingo Blaster",
+  "rarity": "EPIC",
+  "type": "WAND",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Ability Damage": 20,
+   "Intelligence": 300
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Bingo Blast",
+    "trigger": "RIGHT CLICK",
+    "description": "Shoots out a piercing ray of water that travels up to 15 blocks. Deals 865.2 damage to the first enemy hit. Damage is halved for each subsequent enemy hit. Mana Cost: 125 Cooldown: 1s"
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Bingo_Blaster",
+  "excluded": null
+ },
+ {
+  "id": "BLADE_OF_THE_VOLCANO",
+  "name": "Blade of the Volcano",
+  "rarity": "RARE",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 220,
+   "Strength": 70,
+   "Crit Damage": 20
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Combat Skill 22."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Blade_of_the_Volcano",
+  "excluded": null
+ },
+ {
+  "id": "BONE_BOOMERANG",
+  "name": "Bonemerang",
+  "rarity": "LEGENDARY",
+  "type": "DUNGEON BOW",
+  "category": "weapon",
+  "dungeon": true,
+  "stats": {
+   "Gear Score": 440,
+   "Damage": 270,
+   "Strength": 130
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Swing",
+    "trigger": "RIGHT CLICK",
+    "description": "Throw the bone a short distance, dealing the damage an arrow would."
+   }
+  ],
+  "requirements": [
+   "Requires The Catacombs Floor IV Completion."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Bonemerang",
+  "excluded": null
+ },
+ {
+  "id": "BONE_REAVER",
+  "name": "Bone Reaver",
+  "rarity": "EPIC",
+  "type": "DUNGEON LONGSWORD",
+  "category": "weapon",
+  "dungeon": true,
+  "stats": {
+   "Gear Score": 325,
+   "Damage": 235,
+   "Strength": 90,
+   "Swing Range": 0.5
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Reaving Strike",
+    "trigger": "RIGHT CLICK",
+    "description": "Slash in a huge arc, dealing 125% melee damage to all enemies hit!"
+   }
+  ],
+  "requirements": [
+   "Requires The Catacombs Floor IV Completion."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Bone_Reaver",
+  "excluded": null
+ },
+ {
+  "id": "BONZO_STAFF",
+  "name": "Bonzo's Staff",
+  "rarity": "RARE",
+  "type": "DUNGEON SWORD",
+  "category": "weapon",
+  "dungeon": true,
+  "stats": {
+   "Gear Score": 285,
+   "Damage": 160,
+   "Intelligence": 250
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Showtime",
+    "trigger": "RIGHT CLICK",
+    "description": "Shoots balloons that create a large explosion on impact, dealing up to 1,000 damage. Mana Cost: 90"
+   }
+  ],
+  "requirements": [
+   "Requires The Catacombs Floor I Completion."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Bonzo%27s_Staff",
+  "excluded": null
+ },
+ {
+  "id": "BOSS_SPIRIT_BOW",
+  "name": "Spirit Bow",
+  "rarity": "EPIC",
+  "type": "DUNGEON BOW",
+  "category": "weapon",
+  "dungeon": true,
+  "stats": {
+   "Gear Score": 6,
+   "Damage": 5.81
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Spirit_Bow",
+  "excluded": null
+ },
+ {
+  "id": "BOUQUET_OF_LIES",
+  "name": "Bouquet of Lies",
+  "rarity": "LEGENDARY",
+  "type": "DUNGEON SWORD",
+  "category": "weapon",
+  "dungeon": true,
+  "stats": {
+   "Gear Score": 560,
+   "Damage": 220,
+   "Strength": 300,
+   "Crit Damage": 50,
+   "Health Cost": 250
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Petal Barrage",
+    "trigger": "RIGHT CLICK",
+    "description": "Fire a barrage of 3 roses that ricochets between enemies, hitting up to 5 foes. For every 10% of your health missing, your roses deal 2% more damage. Health Cost: 250 Cooldown: 1s"
+   }
+  ],
+  "requirements": [
+   "Requires The Catacombs Floor VI Completion."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Bouquet_of_Lies",
+  "excluded": null
+ },
+ {
+  "id": "BURSTFIRE_DAGGER",
+  "name": "Kindlebane Dagger",
+  "rarity": "EPIC",
+  "type": "SLAYER SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 130,
+   "Strength": 55,
+   "Crit Damage": 20,
+   "Attack Speed": 10
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Attunement",
+    "trigger": "RIGHT CLICK",
+    "description": "Swap between Ashen and Auric mode in order to attack through Hellion Shields."
+   },
+   {
+    "kind": "Ability",
+    "name": "Burning Vengeance ﬗ",
+    "trigger": null,
+    "description": "On hit, repeat the last 8 hits of dealt damage after 6s if the Hellion Shield has switched attunement."
+   }
+  ],
+  "requirements": [
+   "☠ Requires Blaze Slayer 4."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Kindlebane_Dagger",
+  "excluded": null
+ },
+ {
+  "id": "BURSTMAW_DAGGER",
+  "name": "Mawdredge Dagger",
+  "rarity": "EPIC",
+  "type": "SLAYER SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 130,
+   "Strength": 55,
+   "Crit Damage": 20,
+   "Attack Speed": 10
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Attunement",
+    "trigger": "RIGHT CLICK",
+    "description": "Swap between Spirit and Crystal mode in order to attack through Hellion Shields."
+   },
+   {
+    "kind": "Ability",
+    "name": "Wraith Drain",
+    "trigger": null,
+    "description": "On hit, heal for 200 + 4%❤ after 6s if the Hellion Shield has switched attunement."
+   }
+  ],
+  "requirements": [
+   "☠ Requires Blaze Slayer 4."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Mawdredge_Dagger",
+  "excluded": null
+ },
+ {
+  "id": "CELESTE_WAND",
+  "name": "Celeste Wand",
+  "rarity": "UNCOMMON",
+  "type": "WAND",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {},
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Lightning Strike",
+    "trigger": "RIGHT CLICK",
+    "description": "Strikes lightning up to 10 blocks away, dealing 40 damage to the nearest monster. Mana Cost: 70"
+   }
+  ],
+  "requirements": [
+   "Requires Combat Skill 4."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Celeste_Wand",
+  "excluded": null
+ },
+ {
+  "id": "CHICKEN_AXE",
+  "name": "Advanced Chicken Axe",
+  "rarity": "UNCOMMON",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 20
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Farming Skill 15."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Advanced_Chicken_Axe",
+  "excluded": null
+ },
+ {
+  "id": "CHRONO_PICKAXE",
+  "name": "Chrono Pickaxe",
+  "rarity": "EPIC",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Rift Damage": 5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Chrono_Pickaxe",
+  "excluded": null
+ },
+ {
+  "id": "CLEAVER",
+  "name": "Cleaver",
+  "rarity": "UNCOMMON",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 40,
+   "Strength": 10
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Cleave",
+    "trigger": null,
+    "description": "When hitting an entity, monsters in a 3 block range will be hit for a portion of that damage too."
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Cleaver",
+  "excluded": null
+ },
+ {
+  "id": "CONJURING_SWORD",
+  "name": "Conjuring",
+  "rarity": "RARE",
+  "type": "DUNGEON SWORD",
+  "category": "weapon",
+  "dungeon": true,
+  "stats": {
+   "Gear Score": 172,
+   "Damage": 68,
+   "Strength": 36,
+   "Intelligence": 85
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Catacombs Skill 13."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Conjuring",
+  "excluded": null
+ },
+ {
+  "id": "COW_AXE",
+  "name": "Advanced Cow Axe",
+  "rarity": "UNCOMMON",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 20
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Farming Skill 15."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Advanced_Cow_Axe",
+  "excluded": null,
+  "upgraded_from": "CHICKEN_AXE"
+ },
+ {
+  "id": "CRYPT_BOW",
+  "name": "Soulstealer Bow",
+  "rarity": "RARE",
+  "type": "DUNGEON BOW",
+  "category": "weapon",
+  "dungeon": true,
+  "stats": {
+   "Gear Score": 129,
+   "Strength": 50,
+   "Intelligence": 157
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Catacombs Skill 5."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Soulstealer_Bow",
+  "excluded": null
+ },
+ {
+  "id": "CRYPT_DREADLORD_SWORD",
+  "name": "Dreadlord Sword",
+  "rarity": "RARE",
+  "type": "DUNGEON SWORD",
+  "category": "weapon",
+  "dungeon": true,
+  "stats": {
+   "Gear Score": 118,
+   "Damage": 52,
+   "Strength": 23,
+   "Intelligence": 85
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Dreadlord",
+    "trigger": "RIGHT CLICK",
+    "description": "Shoot a skull that deals 500 damage. Mana Cost: 40"
+   }
+  ],
+  "requirements": [
+   "Requires Catacombs Skill 3."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Dreadlord_Sword",
+  "excluded": null
+ },
+ {
+  "id": "DAEDALUS_AXE",
+  "name": "Daedalus Blade",
+  "rarity": "LEGENDARY",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Mythological Bestiary Tiers": 0
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Daedalus_Blade",
+  "excluded": null
+ },
+ {
+  "id": "DARK_CLAYMORE",
+  "name": "Dark Claymore",
+  "rarity": "LEGENDARY",
+  "type": "DUNGEON LONGSWORD",
+  "category": "weapon",
+  "dungeon": true,
+  "stats": {
+   "Gear Score": 680,
+   "Damage": 500,
+   "Strength": 100,
+   "Crit Damage": 100,
+   "Swing Range": 2
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Master Mode The Catacombs Floor VII"
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Dark_Claymore",
+  "excluded": null
+ },
+ {
+  "id": "DEATH_BOW",
+  "name": "Death Bow",
+  "rarity": "EPIC",
+  "type": "DUNGEON BOW",
+  "category": "weapon",
+  "dungeon": true,
+  "stats": {
+   "Gear Score": 340,
+   "Damage": 300
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires The Catacombs Floor VI Completion."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Death_Bow",
+  "excluded": null
+ },
+ {
+  "id": "DECENT_BOW",
+  "name": "Decent Bow",
+  "rarity": "UNCOMMON",
+  "type": "BOW",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 45
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Decent_Bow",
+  "excluded": null
+ },
+ {
+  "id": "DRAGON_SHORTBOW",
+  "name": "Dragon Shortbow",
+  "rarity": "EPIC",
+  "type": "BOW",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 120,
+   "Strength": 40,
+   "Crit Chance": 15,
+   "Crit Damage": 50,
+   "Shot Cooldown": 0.5
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Dragon Stalker",
+    "trigger": null,
+    "description": "Deal 15% bonus damage to Dragons."
+   },
+   {
+    "kind": "Shortbow",
+    "name": "Instantly shoots!",
+    "trigger": null,
+    "description": ""
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Dragon_Shortbow",
+  "excluded": null
+ },
+ {
+  "id": "EARTH_SHARD",
+  "name": "Earthen Blade",
+  "rarity": "RARE",
+  "type": "DUNGEON SWORD",
+  "category": "weapon",
+  "dungeon": true,
+  "stats": {
+   "Gear Score": 261,
+   "Defense": 73,
+   "Damage": 105
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Catacombs Skill 19."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Earthen_Blade",
+  "excluded": null
+ },
+ {
+  "id": "EDIBLE_MACE",
+  "name": "Edible Mace",
+  "rarity": "RARE",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 125,
+   "Strength": 25
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "ME SMASH HEAD",
+    "trigger": "RIGHT CLICK",
+    "description": "Your next attack deals double damage and weakens Animal mobs, making them deal -35% damage for 30 seconds. Debuff doesn't stack. Mana Cost: 100"
+   }
+  ],
+  "requirements": [
+   "☠ Requires Wolf Slayer 5."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Edible_Mace",
+  "excluded": null
+ },
+ {
+  "id": "EMERALD_BLADE",
+  "name": "Emerald Blade",
+  "rarity": "EPIC",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 130,
+   "Current Damage Bonus": 0.0
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Emerald_Blade",
+  "excluded": null
+ },
+ {
+  "id": "ENDER_BOW",
+  "name": "Ender Bow",
+  "rarity": "RARE",
+  "type": "BOW",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 60
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Ender Warp",
+    "trigger": "LEFT CLICK",
+    "description": "Shoots an Ender Pearl. Upon landing you deal damage to all Monsters in a 8 block radius for 10% of their Health. (Max 500 damage) Mana Cost: 50 Cooldown: 5s"
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Ender_Bow",
+  "excluded": null
+ },
+ {
+  "id": "END_STONE_BOW",
+  "name": "End Stone Bow",
+  "rarity": "EPIC",
+  "type": "BOW",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 140
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Extreme Focus",
+    "trigger": "LEFT CLICK",
+    "description": "Consumes all your mana, and your next hit will deal that much more damage!"
+   }
+  ],
+  "requirements": [
+   "Requires Combat Skill 15."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/End_Stone_Bow",
+  "excluded": null
+ },
+ {
+  "id": "END_STONE_SWORD",
+  "name": "End Stone Sword",
+  "rarity": "EPIC",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 120,
+   "Strength": 80
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Extreme Focus",
+    "trigger": "RIGHT CLICK",
+    "description": "While in the The End, consume all of your remaining Mana and gain the following buffs for every 100 Mana consumed: - Damage Reduction: 1% (Max 20%, last 5s) - Next Hit Damage: +25% (Max 500%) Mana Cost: 20"
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/End_Stone_Sword",
+  "excluded": null
+ },
+ {
+  "id": "END_SWORD",
+  "name": "End Sword",
+  "rarity": "UNCOMMON",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 35
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/End_Sword",
+  "excluded": null
+ },
+ {
+  "id": "EON_PICKAXE",
+  "name": "Eon Pickaxe",
+  "rarity": "EPIC",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Rift Damage": 5
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Eon_Pickaxe",
+  "excluded": null
+ },
+ {
+  "id": "EXPLOSIVE_BOW",
+  "name": "Explosive Bow",
+  "rarity": "EPIC",
+  "type": "BOW",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 100,
+   "Strength": 20
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Explosive Shot",
+    "trigger": null,
+    "description": "Creates an explosion on impact! Every Monster caught in this explosion takes the full damage of the weapon! Acts as Superboom TNT!"
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Explosive_Bow",
+  "excluded": null
+ },
+ {
+  "id": "FANCY_SWORD",
+  "name": "Fancy Sword",
+  "rarity": "COMMON",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 20
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Bejeweled Blade",
+    "trigger": null,
+    "description": "Deals +150% damage to mobs on Mining Islands."
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Fancy_Sword",
+  "excluded": null
+ },
+ {
+  "id": "FARMING_WAND",
+  "name": "Wand of Farming",
+  "rarity": "RARE",
+  "type": "WAND",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {},
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Wand_of_Farming",
+  "excluded": null
+ },
+ {
+  "id": "FELTHORN_REAPER",
+  "name": "Felthorn Reaper",
+  "rarity": "LEGENDARY",
+  "type": "DUNGEON LONGSWORD",
+  "category": "weapon",
+  "dungeon": true,
+  "stats": {
+   "Gear Score": 367,
+   "Damage": 275,
+   "Crit Damage": 115,
+   "Swing Range": 1
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Reaving Strike",
+    "trigger": "RIGHT CLICK",
+    "description": "Slash in a huge arc, dealing 135% melee damage to all enemies hit!"
+   }
+  ],
+  "requirements": [
+   "Requires The Catacombs Floor VI Completion."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Felthorn_Reaper",
+  "excluded": null
+ },
+ {
+  "id": "FEL_SWORD",
+  "name": "Fel Sword",
+  "rarity": "EPIC",
+  "type": "DUNGEON SWORD",
+  "category": "weapon",
+  "dungeon": true,
+  "stats": {
+   "Gear Score": 375,
+   "Damage": 190,
+   "Strength": 135,
+   "Current Kills": 0
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Catacombs Skill 20."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Fel_Sword",
+  "excluded": null
+ },
+ {
+  "id": "FIREDUST_DAGGER",
+  "name": "Firedust Dagger",
+  "rarity": "RARE",
+  "type": "SLAYER SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 90,
+   "Strength": 45,
+   "Crit Damage": 15
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Attunement",
+    "trigger": "RIGHT CLICK",
+    "description": "Swap between Ashen and Auric mode in order to attack through Hellion Shields."
+   },
+   {
+    "kind": "Ability",
+    "name": "Burning Vengeance ﬗ",
+    "trigger": null,
+    "description": "On hit, repeat the last 8 hits of dealt damage after 6s if the Hellion Shield has switched attunement."
+   }
+  ],
+  "requirements": [
+   "☠ Requires Blaze Slayer 2."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Firedust_Dagger",
+  "excluded": null
+ },
+ {
+  "id": "FIRE_FREEZE_STAFF",
+  "name": "Fire Freeze Staff",
+  "rarity": "EPIC",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 50,
+   "Strength": 20
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Fire Freeze",
+    "trigger": "RIGHT CLICK",
+    "description": "Creates a circle with a radius of 5 blocks. After 5s, all mobs inside are frozen for 10s. Mana Cost: 500 Cooldown: 10s"
+   }
+  ],
+  "requirements": [
+   "Requires Combat Skill 22."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Fire_Freeze_Staff",
+  "excluded": null
+ },
+ {
+  "id": "FIRE_FURY_STAFF",
+  "name": "Fire Fury Staff",
+  "rarity": "EPIC",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 100,
+   "Intelligence": 300
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Firestorm",
+    "trigger": "RIGHT CLICK",
+    "description": "Shoots a projectile that on impact creates a firestorm, dealing up to 42,000 damage over 10 seconds to mobs in a 7 block radius. Mana Cost: 1,000 Cooldown: 20s"
+   }
+  ],
+  "requirements": [
+   "Requires Combat Skill 22."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Fire_Fury_Staff",
+  "excluded": null
+ },
+ {
+  "id": "FIRE_VEIL_WAND",
+  "name": "Fire Veil Wand",
+  "rarity": "EPIC",
+  "type": "WAND",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 50,
+   "Intelligence": 200
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Fire Veil",
+    "trigger": "RIGHT CLICK",
+    "description": "Creates a veil of fire around you for 5s, dealing 15,000 damage per second to mobs within. Mana Cost: 300 Cooldown: 1s"
+   }
+  ],
+  "requirements": [
+   "Requires Combat Skill 22."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Fire_Veil_Wand",
+  "excluded": null
+ },
+ {
+  "id": "FLAMING_FLAY",
+  "name": "Flaming Flay",
+  "rarity": "LEGENDARY",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 200,
+   "Strength": 250,
+   "Ferocity": 25
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Flay",
+    "trigger": "RIGHT CLICK",
+    "description": "Flay your whip in an arc, dealing your melee damage to all enemies in its path. Heal 1% for each Sea Creature hit, up to 25 ."
+   }
+  ],
+  "requirements": [
+   "Requires Fishing Skill 47."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Flaming_Flay",
+  "excluded": null
+ },
+ {
+  "id": "FLAMING_SWORD",
+  "name": "Flaming Sword",
+  "rarity": "UNCOMMON",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 50,
+   "Strength": 20
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Flaming_Sword",
+  "excluded": null
+ },
+ {
+  "id": "FLORID_ZOMBIE_SWORD",
+  "name": "Florid Zombie Sword",
+  "rarity": "LEGENDARY",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 150,
+   "Strength": 80,
+   "Intelligence": 100,
+   "Vitality Cost": 25
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Instant Heal",
+    "trigger": "RIGHT CLICK",
+    "description": "Heal for 500❤ and heal players within 8 blocks for 100❤. Vitality Cost: 25"
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Florid_Zombie_Sword",
+  "excluded": null
+ },
+ {
+  "id": "FLOWER_OF_TRUTH",
+  "name": "Flower of Truth",
+  "rarity": "LEGENDARY",
+  "type": "DUNGEON SWORD",
+  "category": "weapon",
+  "dungeon": true,
+  "stats": {
+   "Gear Score": 460,
+   "Damage": 160,
+   "Strength": 300,
+   "Health Cost": 100
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Heat-Seeking Rose",
+    "trigger": "RIGHT CLICK",
+    "description": "Shoots a rose that ricochets between enemies, damaging up to 3 of your foes! Damage multiplies as more enemies are hit. Health Cost: 100 Cooldown: 1s"
+   }
+  ],
+  "requirements": [
+   "Requires The Catacombs Floor VI Completion."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Flower_of_Truth",
+  "excluded": null
+ },
+ {
+  "id": "FROZEN_SCYTHE",
+  "name": "Frozen Scythe",
+  "rarity": "RARE",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 80
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Ice Bolt",
+    "trigger": "RIGHT CLICK",
+    "description": "Shoots 1 Ice Bolt that deals 1,000 damage and slows enemies hit for 5 seconds! Mana Cost: 50"
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Frozen_Scythe",
+  "excluded": null
+ },
+ {
+  "id": "GHOUL_BUSTER",
+  "name": "Ghoul Buster",
+  "rarity": "EPIC",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 140,
+   "Strength": 90,
+   "Crit Damage": 25
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Spooktacular",
+    "trigger": null,
+    "description": "Deal 100% more damage to Spooky mobs during the Spooky Festival."
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Ghoul_Buster",
+  "excluded": null
+ },
+ {
+  "id": "GIANTS_EYE_SWORD",
+  "name": "Giant's Eye Sword",
+  "rarity": "LEGENDARY",
+  "type": "DUNGEON LONGSWORD",
+  "category": "weapon",
+  "dungeon": true,
+  "stats": {
+   "Gear Score": 500,
+   "Damage": 500,
+   "Swing Range": 1
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Eye Beam",
+    "trigger": "RIGHT CLICK",
+    "description": "Fire a laser in front of you dealing 4000 damage and costing 40 mana. The damage increases by 100% every second for 5 seconds and the mana cost increases by 25% every second. You can right-click again to de-activate the laser. Damage of the laser is increased by x1.5 while wearing Precursor Eye."
+   }
+  ],
+  "requirements": [
+   "Requires Master Mode"
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Giant%27s_Eye_Sword",
+  "excluded": null
+ },
+ {
+  "id": "GIANTS_SWORD",
+  "name": "Giant's Sword",
+  "rarity": "LEGENDARY",
+  "type": "DUNGEON LONGSWORD",
+  "category": "weapon",
+  "dungeon": true,
+  "stats": {
+   "Gear Score": 600,
+   "Damage": 500,
+   "Swing Range": 1
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Giant's Slam",
+    "trigger": "RIGHT CLICK",
+    "description": "Slam your sword into the ground dealing 100,000 damage to nearby enemies. Mana Cost: 100 Cooldown: 30s"
+   }
+  ],
+  "requirements": [
+   "Requires The Catacombs Floor VI Completion."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Giant%27s_Sword",
+  "excluded": null
+ },
+ {
+  "id": "GIANT_CLEAVER",
+  "name": "Giant Cleaver",
+  "rarity": "LEGENDARY",
+  "type": "DUNGEON SWORD",
+  "category": "weapon",
+  "dungeon": true,
+  "stats": {
+   "Gear Score": 501,
+   "Damage": 235,
+   "Strength": 120,
+   "Crit Damage": 120
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Cleave",
+    "trigger": null,
+    "description": "When hitting an entity, monsters in a 5 block range will be hit for a portion of that damage too."
+   }
+  ],
+  "requirements": [
+   "Requires The Catacombs Floor VI Completion."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Giant_Cleaver",
+  "excluded": null
+ },
+ {
+  "id": "GLACIAL_SCYTHE",
+  "name": "Glacial Scythe",
+  "rarity": "EPIC",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 120,
+   "Intelligence": 30
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Ice Bolt",
+    "trigger": "RIGHT CLICK",
+    "description": "Shoots 1 Ice Bolt that deals 1,500 damage and slows enemies hit for 5 seconds! When hitting the ground, also creates an explosion of 3 blocks, dealing the same damage. Mana Cost: 75"
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Glacial_Scythe",
+  "excluded": null
+ },
+ {
+  "id": "GOLEM_SWORD",
+  "name": "Golem Sword",
+  "rarity": "RARE",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Defense": 25,
+   "Damage": 80,
+   "Strength": 125
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Iron Punch",
+    "trigger": "RIGHT CLICK",
+    "description": "Punch the ground, damaging enemies in a hexagon around you for 250 base Magic Damage. Mana Cost: 70 Cooldown: 3s"
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Golem_Sword",
+  "excluded": null
+ },
+ {
+  "id": "GREAT_SPOOK_SWORD",
+  "name": "Great Spook Sword",
+  "rarity": "LEGENDARY",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 6,
+   "Strength": 6
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Great_Spook_Sword",
+  "excluded": null
+ },
+ {
+  "id": "GYROKINETIC_WAND",
+  "name": "Gyrokinetic Wand",
+  "rarity": "EPIC",
+  "type": "WAND",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {},
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Gravity Storm",
+    "trigger": "LEFT CLICK",
+    "description": "Create a large rift at the aimed location, pulling all mobs together. Regen mana 10x slower for 3s after cast. Soulflow Cost: 10 Mana Cost: 1,200 Cooldown: 30s"
+   },
+   {
+    "kind": "Ability",
+    "name": "Cells Alignment",
+    "trigger": "RIGHT CLICK",
+    "description": "Apply Aligned to yourself for 6s, plus 4 nearby players on grouped islands. (Catacombs, etc.)"
+   }
+  ],
+  "requirements": [
+   "☠ Requires Enderman Slayer 6."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Gyrokinetic_Wand",
+  "excluded": null
+ },
+ {
+  "id": "HEARTFIRE_DAGGER",
+  "name": "Pyrochaos Dagger",
+  "rarity": "LEGENDARY",
+  "type": "SLAYER SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 160,
+   "Strength": 75,
+   "Crit Chance": 10,
+   "Crit Damage": 25,
+   "Attack Speed": 20
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Attunement",
+    "trigger": "RIGHT CLICK",
+    "description": "Swap between Ashen and Auric mode in order to attack through Hellion Shields."
+   },
+   {
+    "kind": "Ability",
+    "name": "Burning Vengeance ﬗ",
+    "trigger": null,
+    "description": "On hit, repeat the last 8 hits of dealt damage after 6s if the Hellion Shield has switched attunement."
+   }
+  ],
+  "requirements": [
+   "☠ Requires Blaze Slayer 6."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Pyrochaos_Dagger",
+  "excluded": null
+ },
+ {
+  "id": "HEARTMAW_DAGGER",
+  "name": "Deathripper Dagger",
+  "rarity": "LEGENDARY",
+  "type": "SLAYER SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 160,
+   "Strength": 75,
+   "Crit Chance": 10,
+   "Crit Damage": 25,
+   "Attack Speed": 20
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Attunement",
+    "trigger": "RIGHT CLICK",
+    "description": "Swap between Spirit and Crystal mode in order to attack through Hellion Shields."
+   },
+   {
+    "kind": "Ability",
+    "name": "Wraith Drain",
+    "trigger": null,
+    "description": "On hit, heal for 200 + 4%❤ after 6s if the Hellion Shield has switched attunement."
+   }
+  ],
+  "requirements": [
+   "☠ Requires Blaze Slayer 6."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Deathripper_Dagger",
+  "excluded": null
+ },
+ {
+  "id": "HELLSTORM_STAFF",
+  "name": "Hellstorm Wand",
+  "rarity": "EPIC",
+  "type": "WAND",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 120,
+   "Strength": 50,
+   "Intelligence": 100
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Hellstorm",
+    "trigger": "RIGHT CLICK",
+    "description": "Gain 5 Ability Damage, but take double damage for 30s. Mana Cost: 100 Cooldown: 30s"
+   }
+  ],
+  "requirements": [
+   "Requires Combat Skill 25."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Hellstorm_Wand",
+  "excluded": null
+ },
+ {
+  "id": "HOLLOW_WAND",
+  "name": "Hollow Wand",
+  "rarity": "LEGENDARY",
+  "type": "WAND",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 150,
+   "Strength": 20,
+   "Intelligence": 120
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Hollow Spirit LEFT/RIGHT CLICK",
+    "trigger": null,
+    "description": "Left Click to cast a stack of [✤] and Right Click to cast a stack of [✦]. Combine stacks to cast different spells!"
+   }
+  ],
+  "requirements": [
+   "Requires Combat Skill 22.",
+   "Requires Kuudra Basic Tier Completion."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Hollow_Wand",
+  "excluded": null
+ },
+ {
+  "id": "HUNTER_KNIFE",
+  "name": "Hunter Knife",
+  "rarity": "UNCOMMON",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 50,
+   "Speed": 40
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Hunter_Knife",
+  "excluded": null
+ },
+ {
+  "id": "HURRICANE_BOW",
+  "name": "Hurricane Bow",
+  "rarity": "EPIC",
+  "type": "BOW",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 120,
+   "Strength": 50,
+   "Kills": 0
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Tempest",
+    "trigger": null,
+    "description": "The more kills you get using this bow the more powerful it becomes! Reach 250 kills to unlock its full potential. Next Upgrade: Double Shot (0/20)"
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Hurricane_Bow",
+  "excluded": null
+ },
+ {
+  "id": "HYPERION",
+  "name": "Hyperion",
+  "rarity": "LEGENDARY",
+  "type": "DUNGEON SWORD",
+  "category": "weapon",
+  "dungeon": true,
+  "stats": {
+   "Gear Score": 615,
+   "Damage": 260,
+   "Strength": 150,
+   "Ferocity": 30,
+   "Intelligence": 350
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires The Catacombs Floor VII Completion."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Hyperion",
+  "excluded": null,
+  "upgraded_from": "NECRON_BLADE"
+ },
+ {
+  "id": "HYPER_CLEAVER",
+  "name": "Hyper Cleaver",
+  "rarity": "EPIC",
+  "type": "DUNGEON SWORD",
+  "category": "weapon",
+  "dungeon": true,
+  "stats": {
+   "Gear Score": 375,
+   "Damage": 175,
+   "Strength": 100,
+   "Crit Damage": 100
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Cleave",
+    "trigger": null,
+    "description": "When hitting an entity, monsters in a 4 block range will be hit for a portion of that damage too."
+   }
+  ],
+  "requirements": [
+   "Requires The Catacombs Floor III Completion."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Hyper_Cleaver",
+  "excluded": null
+ },
+ {
+  "id": "ICE_SPRAY_WAND",
+  "name": "Ice Spray Wand",
+  "rarity": "LEGENDARY",
+  "type": "DUNGEON SWORD",
+  "category": "weapon",
+  "dungeon": true,
+  "stats": {
+   "Gear Score": 131,
+   "Damage": 52,
+   "Intelligence": 118
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Ice Spray",
+    "trigger": "RIGHT CLICK",
+    "description": "Produces a cone of ice in front of the caster that deals 17,000 damage to mobs and freezes them in place for 5 seconds! Frozen mobs take 10% increased damage! Mana Cost: 50 Cooldown: 5s"
+   }
+  ],
+  "requirements": [
+   "Requires Catacombs Skill 20."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Ice_Spray_Wand",
+  "excluded": null
+ },
+ {
+  "id": "INK_WAND",
+  "name": "Ink Wand",
+  "rarity": "EPIC",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 130,
+   "Strength": 90
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Ink Bomb",
+    "trigger": "RIGHT CLICK",
+    "description": "Shoot an ink bomb in front of you dealing 10,000 damage and giving blindness! Mana Cost: 60 Cooldown: 30s"
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Ink_Wand",
+  "excluded": null
+ },
+ {
+  "id": "ITEM_SPIRIT_BOW",
+  "name": "Spirit Shortbow",
+  "rarity": "LEGENDARY",
+  "type": "DUNGEON BOW",
+  "category": "weapon",
+  "dungeon": true,
+  "stats": {
+   "Gear Score": 350,
+   "Damage": 210,
+   "Strength": 100,
+   "Shot Cooldown": 0.75
+  },
+  "abilities": [
+   {
+    "kind": "Shortbow",
+    "name": "Instantly shoots!",
+    "trigger": null,
+    "description": ""
+   }
+  ],
+  "requirements": [
+   "Requires The Catacombs Floor IV Completion."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Spirit_Shortbow",
+  "excluded": null
+ },
+ {
+  "id": "JERRY_STAFF",
+  "name": "Jerry-chine Gun",
+  "rarity": "EPIC",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 80,
+   "Intelligence": 200
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Rapid-fire",
+    "trigger": "RIGHT CLICK",
+    "description": "Shoots a Jerry bullet, dealing 500 damage on impact and knocking you back."
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Jerry-chine_Gun",
+  "excluded": null
+ },
+ {
+  "id": "JUJU_SHORTBOW",
+  "name": "Juju Shortbow",
+  "rarity": "EPIC",
+  "type": "BOW",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 310,
+   "Strength": 40,
+   "Crit Chance": 10,
+   "Crit Damage": 110,
+   "Shot Cooldown": 0.5
+  },
+  "abilities": [
+   {
+    "kind": "Shortbow",
+    "name": "Instantly shoots!",
+    "trigger": null,
+    "description": ""
+   }
+  ],
+  "requirements": [
+   "☠ Requires Enderman Slayer 5."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Juju_Shortbow",
+  "excluded": null
+ },
+ {
+  "id": "LAST_BREATH",
+  "name": "Last Breath",
+  "rarity": "LEGENDARY",
+  "type": "DUNGEON BOW",
+  "category": "weapon",
+  "dungeon": true,
+  "stats": {
+   "Gear Score": 460,
+   "Damage": 200,
+   "Strength": 180,
+   "Crit Damage": 50
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires The Catacombs Floor V Completion."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Last_Breath",
+  "excluded": null
+ },
+ {
+  "id": "LEAPING_SWORD",
+  "name": "Leaping Sword",
+  "rarity": "EPIC",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 150,
+   "Strength": 100,
+   "Crit Damage": 25
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Leap",
+    "trigger": "RIGHT CLICK",
+    "description": "Leap into the air and deal 350 damage to nearby enemies upon landing on the ground. Damaged enemies will also be frozen for 1 second. Mana Cost: 50 Cooldown: 1s"
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Leaping_Sword",
+  "excluded": null
+ },
+ {
+  "id": "LEECH_SWORD",
+  "name": "Leech Sword",
+  "rarity": "RARE",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {},
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Leech_Sword",
+  "excluded": null
+ },
+ {
+  "id": "LIVID_DAGGER",
+  "name": "Livid Dagger",
+  "rarity": "LEGENDARY",
+  "type": "DUNGEON SWORD",
+  "category": "weapon",
+  "dungeon": true,
+  "stats": {
+   "Gear Score": 685,
+   "Damage": 210,
+   "Strength": 60,
+   "Crit Chance": 100,
+   "Crit Damage": 50,
+   "Attack Speed": 50
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Throw",
+    "trigger": "RIGHT CLICK",
+    "description": "Throw your dagger at your enemies! Mana Cost: 150 Cooldown: 5s"
+   }
+  ],
+  "requirements": [
+   "Requires The Catacombs Floor V Completion."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Livid_Dagger",
+  "excluded": null
+ },
+ {
+  "id": "MACHINE_GUN_BOW",
+  "name": "Machine Gun Shortbow",
+  "rarity": "RARE",
+  "type": "DUNGEON BOW",
+  "category": "weapon",
+  "dungeon": true,
+  "stats": {
+   "Gear Score": 105,
+   "Damage": 75,
+   "Strength": 20,
+   "Crit Damage": 12,
+   "Shot Cooldown": 0.5
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Rapid Fire",
+    "trigger": "RIGHT CLICK",
+    "description": "Shoots 5 Arrows per second for 8 seconds! Arrows deal 70% of what they would normally deal. Cooldown: 100s"
+   },
+   {
+    "kind": "Shortbow",
+    "name": "Instantly shoots!",
+    "trigger": null,
+    "description": ""
+   }
+  ],
+  "requirements": [
+   "Requires Catacombs Skill 2."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Machine_Gun_Shortbow",
+  "excluded": null
+ },
+ {
+  "id": "MAWDUST_DAGGER",
+  "name": "Twilight Dagger",
+  "rarity": "RARE",
+  "type": "SLAYER SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 90,
+   "Strength": 45,
+   "Crit Damage": 15
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Attunement",
+    "trigger": "RIGHT CLICK",
+    "description": "Swap between Spirit and Crystal mode in order to attack through Hellion Shields."
+   },
+   {
+    "kind": "Ability",
+    "name": "Wraith Drain",
+    "trigger": null,
+    "description": "On hit, heal for 200 + 4%❤ after 6s if the Hellion Shield has switched attunement."
+   }
+  ],
+  "requirements": [
+   "☠ Requires Blaze Slayer 2."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Twilight_Dagger",
+  "excluded": null
+ },
+ {
+  "id": "MERCENARY_AXE",
+  "name": "Mercenary Sword",
+  "rarity": "RARE",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 70,
+   "Strength": 20
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Combat Skill 4."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Mercenary_Sword",
+  "excluded": null
+ },
+ {
+  "id": "MIDAS_STAFF",
+  "name": "Midas Staff",
+  "rarity": "LEGENDARY",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 130,
+   "Strength": 150,
+   "Intelligence": 50
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Molten Wave",
+    "trigger": "RIGHT CLICK",
+    "description": "Cast a wave of molten gold in the direction you are facing! Deals up to 12,000 damage. Mana Cost: 500 Cooldown: 1s"
+   },
+   {
+    "kind": "Ability",
+    "name": "Greed",
+    "trigger": null,
+    "description": "The ability damage bonus of this item is dependent on the price paid for it at the Dark Auction! The maximum bonus of this item is 26,000 if the bid was 100,000,000 Coins or higher!"
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Midas_Staff",
+  "excluded": null
+ },
+ {
+  "id": "MIDAS_SWORD",
+  "name": "Midas' Sword",
+  "rarity": "LEGENDARY",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 170
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Greed",
+    "trigger": null,
+    "description": "The strength and damage bonus of this item is dependent on the price paid for it at the Dark Auction! The maximum bonus of this item is 120 if the bid was 50,000,000 Coins or higher!"
+   }
+  ],
+  "requirements": [
+   "Requires Combat Skill 20."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Midas%27_Sword",
+  "excluded": null
+ },
+ {
+  "id": "MIRRORED_BOW",
+  "name": "woB",
+  "rarity": "COMMON",
+  "type": "BOW",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {},
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/woB",
+  "excluded": null
+ },
+ {
+  "id": "MOSQUITO_BOW",
+  "name": "Mosquito Shortbow",
+  "rarity": "LEGENDARY",
+  "type": "BOW",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 319,
+   "Strength": 151,
+   "Crit Damage": 39,
+   "Vitality": 20,
+   "Shot Cooldown": 0.5,
+   "Vitality Cost": 10
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Eggsecute",
+    "trigger": null,
+    "description": "Arrows fired from this weapon deal 3x damage to Egg Sacs spawned by the Tarantula Broodfather!"
+   },
+   {
+    "kind": "Ability",
+    "name": "Nasty Bite",
+    "trigger": "LEFT CLICK",
+    "description": "Shoot an enhanced shot, healing you for 189❤ Health on hit. Vitality Cost: 10"
+   },
+   {
+    "kind": "Shortbow",
+    "name": "Instantly shoots!",
+    "trigger": null,
+    "description": ""
+   }
+  ],
+  "requirements": [
+   "☠ Requires Spider Slayer 7."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Mosquito_Shortbow",
+  "excluded": null
+ },
+ {
+  "id": "MUSHROOM_COW_AXE",
+  "name": "Advanced Mooshroom Axe",
+  "rarity": "UNCOMMON",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 20
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Farming Skill 15."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Advanced_Mooshroom_Axe",
+  "excluded": null,
+  "upgraded_from": "CHICKEN_AXE"
+ },
+ {
+  "id": "NECROMANCER_SWORD",
+  "name": "Necromancer Sword",
+  "rarity": "LEGENDARY",
+  "type": "DUNGEON SWORD",
+  "category": "weapon",
+  "dungeon": true,
+  "stats": {
+   "Gear Score": 675,
+   "Defense": 125,
+   "Damage": 250,
+   "Strength": 125,
+   "Max Souls": 2
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Raise Souls",
+    "trigger": "RIGHT CLICK",
+    "description": "Monsters you kill using this item will drop their soul. You can click on their souls on the ground using this item to absorb them and then spawn them to fight by your side."
+   }
+  ],
+  "requirements": [
+   "Requires The Catacombs Floor VI Completion."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Necromancer_Sword",
+  "excluded": null
+ },
+ {
+  "id": "NECRON_BLADE",
+  "name": "Necron's Blade (Unrefined)",
+  "rarity": "LEGENDARY",
+  "type": "DUNGEON SWORD",
+  "category": "weapon",
+  "dungeon": true,
+  "stats": {
+   "Gear Score": 425,
+   "Damage": 260,
+   "Strength": 110,
+   "Ferocity": 30,
+   "Intelligence": 50
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires The Catacombs Floor VII Completion."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Necron%27s_Blade_(Unrefined)",
+  "excluded": null
+ },
+ {
+  "id": "ORNATE_ZOMBIE_SWORD",
+  "name": "Ornate Zombie Sword",
+  "rarity": "EPIC",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 110,
+   "Strength": 60,
+   "Intelligence": 50,
+   "Vitality Cost": 25
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Instant Heal",
+    "trigger": "RIGHT CLICK",
+    "description": "Heal for 420❤ and heal players within 7 blocks for 84❤. Vitality Cost: 25"
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Ornate_Zombie_Sword",
+  "excluded": null
+ },
+ {
+  "id": "PIGMAN_SWORD",
+  "name": "Pigman Sword",
+  "rarity": "LEGENDARY",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 200,
+   "Strength": 100,
+   "Crit Chance": 5,
+   "Crit Damage": 30,
+   "Intelligence": 300
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Burning Souls",
+    "trigger": "RIGHT CLICK",
+    "description": "Gain +75 Defense for 5s and cast vortex of flames towards enemies, dealing up to 30,000 over 5 seconds. Mana Cost: 400 Cooldown: 5s"
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Pigman_Sword",
+  "excluded": null
+ },
+ {
+  "id": "PIG_AXE",
+  "name": "Advanced Pig Axe",
+  "rarity": "UNCOMMON",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 20
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Farming Skill 15."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Advanced_Pig_Axe",
+  "excluded": null,
+  "upgraded_from": "CHICKEN_AXE"
+ },
+ {
+  "id": "POLTERGEIST_PITCHFORK",
+  "name": "Poltergeist Pitchfork",
+  "rarity": "EPIC",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 170,
+   "Strength": 120
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Haymaker",
+    "trigger": "RIGHT CLICK",
+    "description": "Thrust 3 prongs forward 6 blocks, which deals Damage. Any Ghost or Pest pierced gets stunned for 3s. Mana Cost: 180 Cooldown: 1s"
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Poltergeist_Pitchfork",
+  "excluded": null
+ },
+ {
+  "id": "POOCH_SWORD",
+  "name": "Pooch Sword",
+  "rarity": "LEGENDARY",
+  "type": "SLAYER SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 160,
+   "Strength": 80,
+   "Attack Speed": 5,
+   "Speed": 10
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Pack Mentality",
+    "trigger": null,
+    "description": "Deal +100% Damage against Wolves when wearing a full set of Armor of the Pack or Mastiff Armor."
+   }
+  ],
+  "requirements": [
+   "☠ Requires Wolf Slayer 6."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Pooch_Sword",
+  "excluded": null,
+  "upgraded_from": "SHAMAN_SWORD"
+ },
+ {
+  "id": "PRISMARINE_BLADE",
+  "name": "Prismarine Blade",
+  "rarity": "UNCOMMON",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 50,
+   "Strength": 25
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Prismarine_Blade",
+  "excluded": null
+ },
+ {
+  "id": "PRISMARINE_BOW",
+  "name": "Prismarine Bow",
+  "rarity": "UNCOMMON",
+  "type": "BOW",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 50,
+   "Strength": 25
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Arrow Infusion ON SHOOT",
+    "trigger": null,
+    "description": "Consumes Prismarine Shards in your Inventory or Quiver which can harm sea creatures and deal +300% damage to Squids, Guardians and Elder Guardians."
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Prismarine_Bow",
+  "excluded": null
+ },
+ {
+  "id": "RABBIT_AXE",
+  "name": "Advanced Rabbit Axe",
+  "rarity": "UNCOMMON",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 20
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Farming Skill 15."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Advanced_Rabbit_Axe",
+  "excluded": null,
+  "upgraded_from": "CHICKEN_AXE"
+ },
+ {
+  "id": "RAGNAROCK_AXE",
+  "name": "Ragnarock",
+  "rarity": "RARE",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 200,
+   "Strength": 100
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Ragnarock",
+    "trigger": "RIGHT CLICK",
+    "description": "Begin a channel. After not taking damage for 3s, gain 1.5x this weapon's Strength for 10s. Mana Cost: 500 Cooldown: 20s"
+   }
+  ],
+  "requirements": [
+   "Requires Combat Skill 22."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Ragnarock",
+  "excluded": null
+ },
+ {
+  "id": "RAIDER_AXE",
+  "name": "Raider Sword",
+  "rarity": "RARE",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 80,
+   "Strength": 50,
+   "Kills": 0,
+   "Wood collections": 0
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Raider_Sword",
+  "excluded": null
+ },
+ {
+  "id": "REAPER_SCYTHE",
+  "name": "Reaper Scythe",
+  "rarity": "LEGENDARY",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 333,
+   "Speed": 10,
+   "Max Souls": 3
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Raise Souls",
+    "trigger": "RIGHT CLICK",
+    "description": "Monsters you kill using this item will drop their soul. You can click on their souls on the ground using this item to absorb them and then spawn them to fight by your side."
+   }
+  ],
+  "requirements": [
+   "☠ Requires Zombie Slayer 7."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Reaper_Scythe",
+  "excluded": null
+ },
+ {
+  "id": "REAPER_SWORD",
+  "name": "Reaper Falchion",
+  "rarity": "EPIC",
+  "type": "SLAYER SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 120,
+   "Strength": 100,
+   "Intelligence": 200
+  },
+  "abilities": [],
+  "requirements": [
+   "☠ Requires Zombie Slayer 6."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Reaper_Falchion",
+  "excluded": null,
+  "upgraded_from": "UNDEAD_SWORD"
+ },
+ {
+  "id": "RECLUSE_FANG",
+  "name": "Recluse Fang",
+  "rarity": "UNCOMMON",
+  "type": "SLAYER SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 60,
+   "Strength": 30,
+   "Crit Damage": 10
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Webcutter",
+    "trigger": null,
+    "description": "This weapon can be used to clear webs left by the Tarantula Broodfather!"
+   }
+  ],
+  "requirements": [
+   "☠ Requires Spider Slayer 2."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Recluse_Fang",
+  "excluded": null
+ },
+ {
+  "id": "REVENANT_SWORD",
+  "name": "Revenant Falchion",
+  "rarity": "RARE",
+  "type": "SLAYER SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 90,
+   "Strength": 50,
+   "Intelligence": 100
+  },
+  "abilities": [],
+  "requirements": [
+   "☠ Requires Zombie Slayer 3."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Revenant_Falchion",
+  "excluded": null,
+  "upgraded_from": "UNDEAD_SWORD"
+ },
+ {
+  "id": "ROGUE_SWORD",
+  "name": "Rogue Sword",
+  "rarity": "COMMON",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 20
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Speed Boost",
+    "trigger": "RIGHT CLICK",
+    "description": "Grants +100 Speed for 30s. Mana Cost: 50 Cooldown: 5s"
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Rogue_Sword",
+  "excluded": null
+ },
+ {
+  "id": "RUNAANS_BOW",
+  "name": "Runaan's Bow",
+  "rarity": "LEGENDARY",
+  "type": "BOW",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 160,
+   "Strength": 50
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Triple Shot",
+    "trigger": null,
+    "description": "Shoots 3 arrows at a time! The 2 extra arrows deal 40% of the damage and home to targets."
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Runaan%27s_Bow",
+  "excluded": null
+ },
+ {
+  "id": "RUNIC_STAFF",
+  "name": "Aurora Staff",
+  "rarity": "LEGENDARY",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 20,
+   "Intelligence": 250
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Runic Zap",
+    "trigger": "RIGHT CLICK",
+    "description": "Fires a beam of energy, hitting the first enemy on its path for 10,000. Deals reduced damage past 10 blocks. Mana Cost: 10 Cooldown: 1s"
+   }
+  ],
+  "requirements": [
+   "Requires Combat Skill 22.",
+   "Requires Kuudra Basic Tier Completion."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Aurora_Staff",
+  "excluded": null
+ },
+ {
+  "id": "SAVANA_BOW",
+  "name": "Savanna Bow",
+  "rarity": "UNCOMMON",
+  "type": "BOW",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 50
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Savanna_Bow",
+  "excluded": null
+ },
+ {
+  "id": "SCORPION_BOW",
+  "name": "Spider Shortbow",
+  "rarity": "EPIC",
+  "type": "BOW",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 50,
+   "Strength": 25,
+   "Crit Chance": 10,
+   "Shot Cooldown": 0.5
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Eggsecute",
+    "trigger": null,
+    "description": "Arrows fired from this weapon deal 2x damage to Egg Sacs spawned by the Tarantula Broodfather!"
+   },
+   {
+    "kind": "Shortbow",
+    "name": "Instantly shoots!",
+    "trigger": null,
+    "description": ""
+   }
+  ],
+  "requirements": [
+   "☠ Requires Spider Slayer 3."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Spider_Shortbow",
+  "excluded": null
+ },
+ {
+  "id": "SCORPION_FOIL",
+  "name": "Scorpion Foil",
+  "rarity": "EPIC",
+  "type": "SLAYER SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 120,
+   "Strength": 60,
+   "Crit Damage": 30
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Webcutter",
+    "trigger": null,
+    "description": "This weapon can be used to clear webs left by the Tarantula Broodfather!"
+   }
+  ],
+  "requirements": [
+   "☠ Requires Spider Slayer 6."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Scorpion_Foil",
+  "excluded": null
+ },
+ {
+  "id": "SCYLLA",
+  "name": "Scylla",
+  "rarity": "LEGENDARY",
+  "type": "DUNGEON SWORD",
+  "category": "weapon",
+  "dungeon": true,
+  "stats": {
+   "Gear Score": 527,
+   "Damage": 270,
+   "Strength": 150,
+   "Crit Chance": 12,
+   "Crit Damage": 35,
+   "Ferocity": 30,
+   "Intelligence": 50
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires The Catacombs Floor VII Completion."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Scylla",
+  "excluded": null,
+  "upgraded_from": "NECRON_BLADE"
+ },
+ {
+  "id": "SELF_RECURSIVE_PICKAXE",
+  "name": "Self-Recursive Pickaxe",
+  "rarity": "RARE",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Rift Damage": 5,
+   "Speed": 2
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Self-Recursive_Pickaxe",
+  "excluded": null
+ },
+ {
+  "id": "SHADOW_FURY",
+  "name": "Shadow Fury",
+  "rarity": "LEGENDARY",
+  "type": "DUNGEON SWORD",
+  "category": "weapon",
+  "dungeon": true,
+  "stats": {
+   "Gear Score": 554,
+   "Damage": 300,
+   "Strength": 130,
+   "Crit Damage": 30,
+   "Speed": 30
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Shadow Fury",
+    "trigger": "RIGHT CLICK",
+    "description": "Rapidly teleports you to up to 5 enemies within 12 blocks, rooting each of them and allowing you to hit them. Cooldown: 15s"
+   }
+  ],
+  "requirements": [
+   "Requires The Catacombs Floor V Completion."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Shadow_Fury",
+  "excluded": null
+ },
+ {
+  "id": "SHAMAN_SWORD",
+  "name": "Shaman Sword",
+  "rarity": "EPIC",
+  "type": "SLAYER SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 100,
+   "Strength": 20,
+   "Speed": 5
+  },
+  "abilities": [],
+  "requirements": [
+   "☠ Requires Wolf Slayer 3."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Shaman_Sword",
+  "excluded": null
+ },
+ {
+  "id": "SHARP_STEAK_STAKE",
+  "name": "Super Sharp 'n Stabby Steak Stake",
+  "rarity": "EPIC",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {},
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "A bit of Impalement",
+    "trigger": "LEFT CLICK",
+    "description": "Stab a Vampire at 20%❤ to instantly vanquish it. (Does not actually hurt the vampire)"
+   },
+   {
+    "kind": "Ability",
+    "name": "Bloodcrave",
+    "trigger": null,
+    "description": "After vanquishing a Vampire, your next hit will deal 2x Damage and your next Vampire kill will award 1.5x Combat Exp."
+   }
+  ],
+  "requirements": [
+   "☠ Requires Vampire Slayer 3."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Super_Sharp_%27n_Stabby_Steak_Stake",
+  "excluded": null
+ },
+ {
+  "id": "SHEEP_AXE",
+  "name": "Advanced Sheep Axe",
+  "rarity": "UNCOMMON",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 20
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Farming Skill 15."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Advanced_Sheep_Axe",
+  "excluded": null,
+  "upgraded_from": "CHICKEN_AXE"
+ },
+ {
+  "id": "SILENT_DEATH",
+  "name": "Silent Death",
+  "rarity": "EPIC",
+  "type": "DUNGEON SWORD",
+  "category": "weapon",
+  "dungeon": true,
+  "stats": {
+   "Gear Score": 165,
+   "Damage": 85,
+   "Strength": 31,
+   "Crit Chance": 1,
+   "Crit Damage": 9
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Shadowstep",
+    "trigger": "RIGHT CLICK",
+    "description": "Teleport behind the enemy you are looking at, gaining +25 Strength for 10 seconds. Max range of 20 blocks. Cooldown resets on kills. Cooldown: 60s"
+   }
+  ],
+  "requirements": [
+   "Requires Catacombs Skill 20."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Silent_Death",
+  "excluded": null
+ },
+ {
+  "id": "SILK_EDGE_SWORD",
+  "name": "Silk-Edge Sword",
+  "rarity": "LEGENDARY",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 175,
+   "Strength": 125,
+   "Crit Damage": 25
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Leap",
+    "trigger": "RIGHT CLICK",
+    "description": "Leap into the air and deal 400 damage to nearby enemies upon landing on the ground. Damaged enemies will also be frozen for 1 second. Mana Cost: 50 Cooldown: 1s"
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Silk-Edge_Sword",
+  "excluded": null
+ },
+ {
+  "id": "SILVERTWIST_KARAMBIT",
+  "name": "Silver-Twist Karambit",
+  "rarity": "EPIC",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Rift Damage": 6,
+   "Speed": 15
+  },
+  "abilities": [],
+  "requirements": [
+   "☠ Requires Vampire Slayer 4."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Silver-Twist_Karambit",
+  "excluded": null
+ },
+ {
+  "id": "SILVER_LACED_KARAMBIT",
+  "name": "Silver-Laced Karambit",
+  "rarity": "EPIC",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Rift Damage": 5,
+   "Speed": 10
+  },
+  "abilities": [],
+  "requirements": [
+   "☠ Requires Vampire Slayer 1."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Silver-Laced_Karambit",
+  "excluded": null
+ },
+ {
+  "id": "SINSEEKER_SCYTHE",
+  "name": "Sinseeker Scythe",
+  "rarity": "EPIC",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 100,
+   "Strength": 100
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Sinrecall Transmission",
+    "trigger": "RIGHT CLICK",
+    "description": "Zap a line 4 blocks forward."
+   }
+  ],
+  "requirements": [
+   "☠ Requires Enderman Slayer 6."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Sinseeker_Scythe",
+  "excluded": null
+ },
+ {
+  "id": "SLIME_BOW",
+  "name": "Slime Bow",
+  "rarity": "EPIC",
+  "type": "BOW",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 100,
+   "Crit Damage": 50
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Arrow Infusion ON SHOOT",
+    "trigger": null,
+    "description": "Will consume Slimeballs in your Inventory or Quiver to deal 5x damage to Magma Cubes and Slimes."
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Slime_Bow",
+  "excluded": null
+ },
+ {
+  "id": "SNIPER_BOW",
+  "name": "Sniper Bow",
+  "rarity": "EPIC",
+  "type": "DUNGEON BOW",
+  "category": "weapon",
+  "dungeon": true,
+  "stats": {
+   "Gear Score": 95,
+   "Damage": 94,
+   "Crit Damage": 1
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Catacombs Skill 10."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Sniper_Bow",
+  "excluded": null
+ },
+ {
+  "id": "SOULS_REBOUND",
+  "name": "Souls Rebound",
+  "rarity": "EPIC",
+  "type": "BOW",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 450
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Souls_Rebound",
+  "excluded": null
+ },
+ {
+  "id": "SOUL_WHIP",
+  "name": "Soul Whip",
+  "rarity": "EPIC",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 145,
+   "Strength": 175
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Flay",
+    "trigger": "RIGHT CLICK",
+    "description": "Flay your whip in an arc, dealing your melee damage to all enemies in its path."
+   }
+  ],
+  "requirements": [
+   "Requires Fishing Skill 26."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Soul_Whip",
+  "excluded": null
+ },
+ {
+  "id": "SPELLING_STICK",
+  "name": "Spelling Stick",
+  "rarity": "LEGENDARY",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 1
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Typo",
+    "trigger": null,
+    "description": "Mobs hit by this stick will gain +1 Typo. Cooldown: 5s"
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Spelling_Stick",
+  "excluded": null
+ },
+ {
+  "id": "SPIDER_QUEENS_STINGER",
+  "name": "Spider Queen's Stinger",
+  "rarity": "EPIC",
+  "type": "BOW",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 360
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Spider_Queen%27s_Stinger",
+  "excluded": null
+ },
+ {
+  "id": "SPIDER_SWORD",
+  "name": "Spider Sword",
+  "rarity": "COMMON",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 30
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Spider_Sword",
+  "excluded": null
+ },
+ {
+  "id": "SPIRIT_SWORD",
+  "name": "Spirit Sword",
+  "rarity": "EPIC",
+  "type": "DUNGEON SWORD",
+  "category": "weapon",
+  "dungeon": true,
+  "stats": {
+   "Gear Score": 300,
+   "Damage": 210,
+   "Strength": 50
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires The Catacombs Floor IV Completion."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Spirit_Sword",
+  "excluded": null
+ },
+ {
+  "id": "SQUIRE_SWORD",
+  "name": "Squire Sword",
+  "rarity": "UNCOMMON",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 50,
+   "Strength": 10
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires Combat Skill 4."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Squire_Sword",
+  "excluded": null
+ },
+ {
+  "id": "STAFF_OF_THE_RISING_MOON",
+  "name": "Staff of the Rising Moon",
+  "rarity": "EPIC",
+  "type": "WAND",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {},
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Ray of Hope",
+    "trigger": "RIGHT CLICK",
+    "description": "Launches an explosive moon towards the target location, dealing 1 Heart of damage to Wizardman when hit. Mana Cost: 1"
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Staff_of_the_Rising_Moon",
+  "excluded": null
+ },
+ {
+  "id": "STAFF_OF_THE_VOLCANO",
+  "name": "Staff of the Volcano",
+  "rarity": "RARE",
+  "type": "WAND",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 60,
+   "Intelligence": 150,
+   "Health Cost": 1000
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Explode",
+    "trigger": "RIGHT CLICK",
+    "description": "Creates an explosion around you dealing 24,000 damage and setting all mobs on fire in a 4 block radius over 1s. Mana Cost: 100 Health Cost: 1,000 Cooldown: 30s"
+   }
+  ],
+  "requirements": [
+   "Requires Combat Skill 22."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Staff_of_the_Volcano",
+  "excluded": null
+ },
+ {
+  "id": "STARLIGHT_WAND",
+  "name": "Starlight Wand",
+  "rarity": "RARE",
+  "type": "WAND",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {},
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Starfall",
+    "trigger": "RIGHT CLICK",
+    "description": "Shower stars in a 3 blocks area for 5s, dealing 300 damage per second to mobs within. Mana Cost: 100 Cooldown: 2s"
+   }
+  ],
+  "requirements": [
+   "Requires Combat Skill 8."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Starlight_Wand",
+  "excluded": null
+ },
+ {
+  "id": "STARRED_BAT_WAND",
+  "name": "Spirit Sceptre",
+  "rarity": "LEGENDARY",
+  "type": "DUNGEON SWORD",
+  "category": "weapon",
+  "dungeon": true,
+  "stats": {
+   "Gear Score": 395,
+   "Damage": 190,
+   "Intelligence": 330
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Guided Bat",
+    "trigger": "RIGHT CLICK",
+    "description": "Shoots a guided spirit bat, following your aim and exploding for 2,250 damage. Mana Cost: 200"
+   }
+  ],
+  "requirements": [
+   "Requires The Catacombs Floor IV Completion."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Spirit_Sceptre",
+  "excluded": null,
+  "upgraded_from": "BAT_WAND"
+ },
+ {
+  "id": "STARRED_BONE_BOOMERANG",
+  "name": "Bonemerang",
+  "rarity": "LEGENDARY",
+  "type": "DUNGEON BOW",
+  "category": "weapon",
+  "dungeon": true,
+  "stats": {
+   "Gear Score": 510,
+   "Damage": 320,
+   "Strength": 150
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Swing",
+    "trigger": "RIGHT CLICK",
+    "description": "Throw the bone a short distance, dealing the damage an arrow would."
+   }
+  ],
+  "requirements": [
+   "Requires The Catacombs Floor IV Completion."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Bonemerang",
+  "excluded": null,
+  "upgraded_from": "BONE_BOOMERANG"
+ },
+ {
+  "id": "STARRED_BONZO_STAFF",
+  "name": "Bonzo's Staff",
+  "rarity": "RARE",
+  "type": "DUNGEON SWORD",
+  "category": "weapon",
+  "dungeon": true,
+  "stats": {
+   "Gear Score": 310,
+   "Damage": 160,
+   "Intelligence": 300
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Showtime",
+    "trigger": "RIGHT CLICK",
+    "description": "Shoots balloons that create a large explosion on impact, dealing up to 1,100 damage. Mana Cost: 90"
+   }
+  ],
+  "requirements": [
+   "Requires The Catacombs Floor I Completion."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Bonzo%27s_Staff",
+  "excluded": null,
+  "upgraded_from": "BONZO_STAFF"
+ },
+ {
+  "id": "STARRED_DAEDALUS_AXE",
+  "name": "Daedalus Blade",
+  "rarity": "LEGENDARY",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Mythological Bestiary Tiers": 0
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Daedalus_Blade",
+  "excluded": null,
+  "upgraded_from": "DAEDALUS_AXE"
+ },
+ {
+  "id": "STARRED_FELTHORN_REAPER",
+  "name": "Felthorn Reaper",
+  "rarity": "LEGENDARY",
+  "type": "DUNGEON LONGSWORD",
+  "category": "weapon",
+  "dungeon": true,
+  "stats": {
+   "Gear Score": 395,
+   "Damage": 285,
+   "Strength": 10,
+   "Crit Damage": 125,
+   "Swing Range": 1.5
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Reaving Strike",
+    "trigger": "RIGHT CLICK",
+    "description": "Slash in a huge arc, dealing 135% melee damage to all enemies hit!"
+   }
+  ],
+  "requirements": [
+   "Requires The Catacombs Floor VI Completion."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Felthorn_Reaper",
+  "excluded": null,
+  "upgraded_from": "FELTHORN_REAPER"
+ },
+ {
+  "id": "STARRED_GLACIAL_SCYTHE",
+  "name": "Glacial Scythe",
+  "rarity": "EPIC",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 130,
+   "Intelligence": 40
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Ice Bolt",
+    "trigger": "RIGHT CLICK",
+    "description": "Shoots 1 Ice Bolt that deals 1,700 damage and slows enemies hit for 5 seconds! When hitting the ground, also creates an explosion of 3 blocks, dealing the same damage. Mana Cost: 75"
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Glacial_Scythe",
+  "excluded": null,
+  "upgraded_from": "GLACIAL_SCYTHE"
+ },
+ {
+  "id": "STARRED_ICE_SPRAY_WAND",
+  "name": "Ice Spray Wand",
+  "rarity": "LEGENDARY",
+  "type": "DUNGEON SWORD",
+  "category": "weapon",
+  "dungeon": true,
+  "stats": {
+   "Gear Score": 148,
+   "Damage": 60,
+   "Intelligence": 135
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Ice Spray",
+    "trigger": "RIGHT CLICK",
+    "description": "Produces a cone of ice in front of the caster that deals 19,000 damage to mobs and freezes them in place for 5 seconds! Frozen mobs take 10% increased damage! Mana Cost: 50 Cooldown: 5s"
+   }
+  ],
+  "requirements": [
+   "Requires Catacombs Skill 20."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Ice_Spray_Wand",
+  "excluded": null,
+  "upgraded_from": "ICE_SPRAY_WAND"
+ },
+ {
+  "id": "STARRED_ITEM_SPIRIT_BOW",
+  "name": "Spirit Shortbow",
+  "rarity": "LEGENDARY",
+  "type": "DUNGEON BOW",
+  "category": "weapon",
+  "dungeon": true,
+  "stats": {
+   "Gear Score": 370,
+   "Damage": 220,
+   "Strength": 110,
+   "Shot Cooldown": 0.7
+  },
+  "abilities": [
+   {
+    "kind": "Shortbow",
+    "name": "Instantly shoots!",
+    "trigger": null,
+    "description": ""
+   }
+  ],
+  "requirements": [
+   "Requires The Catacombs Floor IV Completion."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Spirit_Shortbow",
+  "excluded": null,
+  "upgraded_from": "ITEM_SPIRIT_BOW"
+ },
+ {
+  "id": "STARRED_LAST_BREATH",
+  "name": "Last Breath",
+  "rarity": "LEGENDARY",
+  "type": "DUNGEON BOW",
+  "category": "weapon",
+  "dungeon": true,
+  "stats": {
+   "Gear Score": 480,
+   "Damage": 210,
+   "Strength": 190,
+   "Crit Damage": 50
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires The Catacombs Floor V Completion."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Last_Breath",
+  "excluded": null,
+  "upgraded_from": "LAST_BREATH"
+ },
+ {
+  "id": "STARRED_MIDAS_STAFF",
+  "name": "Midas Staff",
+  "rarity": "LEGENDARY",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 130,
+   "Strength": 150,
+   "Intelligence": 50
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Molten Wave",
+    "trigger": "RIGHT CLICK",
+    "description": "Cast a wave of molten gold in the direction you are facing! Deals up to 12,096.2 damage. Mana Cost: 500 Cooldown: 1s"
+   },
+   {
+    "kind": "Ability",
+    "name": "Greed",
+    "trigger": null,
+    "description": "The ability damage bonus of this item is dependent on the price paid for it at the Dark Auction! The maximum bonus of this item is 34,000 if the bid was 500,000,000 Coins or higher!"
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Midas_Staff",
+  "excluded": null,
+  "upgraded_from": "MIDAS_STAFF"
+ },
+ {
+  "id": "STARRED_MIDAS_SWORD",
+  "name": "Midas' Sword",
+  "rarity": "LEGENDARY",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 170
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Greed",
+    "trigger": null,
+    "description": "The strength and damage bonus of this item is dependent on the price paid for it at the Dark Auction! The maximum bonus of this item is 225 if the bid was 250,000,000 Coins or higher!"
+   }
+  ],
+  "requirements": [
+   "Requires Combat Skill 20."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Midas%27_Sword",
+  "excluded": null,
+  "upgraded_from": "MIDAS_SWORD"
+ },
+ {
+  "id": "STARRED_SHADOW_FURY",
+  "name": "Shadow Fury",
+  "rarity": "LEGENDARY",
+  "type": "DUNGEON SWORD",
+  "category": "weapon",
+  "dungeon": true,
+  "stats": {
+   "Gear Score": 618,
+   "Damage": 310,
+   "Strength": 160,
+   "Crit Damage": 60,
+   "Speed": 40
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Shadow Fury",
+    "trigger": "RIGHT CLICK",
+    "description": "Rapidly teleports you to up to 5 enemies within 12 blocks, rooting each of them and allowing you to hit them. Cooldown: 15s"
+   }
+  ],
+  "requirements": [
+   "Requires The Catacombs Floor V Completion."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Shadow_Fury",
+  "excluded": null,
+  "upgraded_from": "SHADOW_FURY"
+ },
+ {
+  "id": "STARRED_SPIDER_QUEENS_STINGER",
+  "name": "Spider Queen's Stinger",
+  "rarity": "EPIC",
+  "type": "BOW",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 600
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Spider_Queen%27s_Stinger",
+  "excluded": null,
+  "upgraded_from": "SPIDER_QUEENS_STINGER"
+ },
+ {
+  "id": "STARRED_STONE_BLADE",
+  "name": "Adaptive Blade",
+  "rarity": "EPIC",
+  "type": "DUNGEON SWORD",
+  "category": "weapon",
+  "dungeon": true,
+  "stats": {
+   "Gear Score": 240,
+   "Damage": 190,
+   "Berserk": 10,
+   "Healer": 10,
+   "Mage": 100,
+   "Tank": 100
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires The Catacombs Floor II Completion."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Adaptive_Blade",
+  "excluded": null,
+  "upgraded_from": "STONE_BLADE"
+ },
+ {
+  "id": "STARRED_VENOMS_TOUCH",
+  "name": "Venom's Touch",
+  "rarity": "EPIC",
+  "type": "BOW",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 370,
+   "Strength": 180
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Venom%27s_Touch",
+  "excluded": null,
+  "upgraded_from": "VENOMS_TOUCH"
+ },
+ {
+  "id": "STARRED_YETI_SWORD",
+  "name": "Yeti Sword",
+  "rarity": "LEGENDARY",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 160,
+   "Strength": 185,
+   "Intelligence": 50
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Terrain Toss",
+    "trigger": "RIGHT CLICK",
+    "description": "Throws a chunk of terrain in the direction you are facing! Deals up to 17,000 damage. Mana Cost: 250 Cooldown: 1s"
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Yeti_Sword",
+  "excluded": null,
+  "upgraded_from": "YETI_SWORD"
+ },
+ {
+  "id": "STEAK_STAKE",
+  "name": "Steak Stake",
+  "rarity": "RARE",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {},
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "A bit of Impalement",
+    "trigger": "LEFT CLICK",
+    "description": "Stab a Vampire at 20%❤ to instantly vanquish it. (Does not actually hurt the vampire)"
+   }
+  ],
+  "requirements": [
+   "☠ Requires Vampire Slayer 2."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Steak_Stake",
+  "excluded": null
+ },
+ {
+  "id": "STING",
+  "name": "Sting",
+  "rarity": "LEGENDARY",
+  "type": "SLAYER SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 150,
+   "Strength": 75,
+   "Crit Damage": 40
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Webcutter",
+    "trigger": null,
+    "description": "This weapon can be used to clear webs left by the Tarantula Broodfather!"
+   },
+   {
+    "kind": "Ability",
+    "name": "Stinger",
+    "trigger": null,
+    "description": "Attacks from this sword will always critically strike!"
+   }
+  ],
+  "requirements": [
+   "☠ Requires Spider Slayer 8."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Sting",
+  "excluded": null
+ },
+ {
+  "id": "STONE_BLADE",
+  "name": "Adaptive Blade",
+  "rarity": "EPIC",
+  "type": "DUNGEON SWORD",
+  "category": "weapon",
+  "dungeon": true,
+  "stats": {
+   "Gear Score": 220,
+   "Damage": 170,
+   "Berserk": 10,
+   "Healer": 10,
+   "Mage": 100,
+   "Tank": 100
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires The Catacombs Floor II Completion."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Adaptive_Blade",
+  "excluded": null
+ },
+ {
+  "id": "SULPHUR_BOW",
+  "name": "Sulphur Bow",
+  "rarity": "EPIC",
+  "type": "BOW",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 200,
+   "Strength": 100
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Arrow Infusion ON SHOOT",
+    "trigger": null,
+    "description": "Consumes 1 Sulphur from the Inventory or Quiver to double the damage per shot."
+   }
+  ],
+  "requirements": [
+   "Requires Combat Skill 22."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Sulphur_Bow",
+  "excluded": null
+ },
+ {
+  "id": "SUPER_CLEAVER",
+  "name": "Super Cleaver",
+  "rarity": "RARE",
+  "type": "DUNGEON SWORD",
+  "category": "weapon",
+  "dungeon": true,
+  "stats": {
+   "Gear Score": 141,
+   "Damage": 105,
+   "Strength": 20,
+   "Crit Damage": 20
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Cleave",
+    "trigger": null,
+    "description": "When hitting an entity, monsters in a 3 block range will be hit for a portion of that damage too."
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Super_Cleaver",
+  "excluded": null
+ },
+ {
+  "id": "SUPER_UNDEAD_BOW",
+  "name": "Super Undead Bow",
+  "rarity": "EPIC",
+  "type": "DUNGEON BOW",
+  "category": "weapon",
+  "dungeon": true,
+  "stats": {
+   "Gear Score": 260,
+   "Damage": 220
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires The Catacombs Floor III Completion."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Super_Undead_Bow",
+  "excluded": null
+ },
+ {
+  "id": "SWORD_OF_BAD_HEALTH",
+  "name": "Sword of Bad Health",
+  "rarity": "UNCOMMON",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 200,
+   "Strength": 50,
+   "Crit Damage": 50,
+   "Health Cost": 100
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Bad Health",
+    "trigger": "RIGHT CLICK",
+    "description": "Gain +5 Strength for every 5% of total HP you have for 5s. Capped at +100 Strength. Health Cost: 100 Cooldown: 5s"
+   }
+  ],
+  "requirements": [
+   "Requires Combat Skill 22."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Sword_of_Bad_Health",
+  "excluded": null
+ },
+ {
+  "id": "SWORD_OF_REVELATIONS",
+  "name": "Sword of Revelations",
+  "rarity": "EPIC",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 180,
+   "Strength": 50
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Sword_of_Revelations",
+  "excluded": null
+ },
+ {
+  "id": "TACTICIAN_MURDER_WEAPON",
+  "name": "Tactician's Murder Weapon",
+  "rarity": "RARE",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Rift Damage": 4,
+   "Speed": 2,
+   "Rameros murdered": 1
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Tactician%27s_Murder_Weapon",
+  "excluded": null
+ },
+ {
+  "id": "TACTICIAN_SWORD",
+  "name": "Tactician's Sword",
+  "rarity": "RARE",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 50,
+   "Crit Chance": 20,
+   "Your Collections": 0
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Tactician%27s_Sword",
+  "excluded": null
+ },
+ {
+  "id": "TARANTULA_FANG",
+  "name": "Tarantula Fang",
+  "rarity": "RARE",
+  "type": "SLAYER SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 90,
+   "Strength": 45,
+   "Crit Damage": 20
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Webcutter",
+    "trigger": null,
+    "description": "This weapon can be used to clear webs left by the Tarantula Broodfather!"
+   }
+  ],
+  "requirements": [
+   "☠ Requires Spider Slayer 4."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Tarantula_Fang",
+  "excluded": null
+ },
+ {
+  "id": "TERMINATOR",
+  "name": "Terminator",
+  "rarity": "LEGENDARY",
+  "type": "BOW",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 310,
+   "Strength": 50,
+   "Crit Damage": 250,
+   "Attack Speed": 40,
+   "Shot Cooldown": 0.5
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Salvation",
+    "trigger": "LEFT CLICK",
+    "description": "Can be cast after landing 3 hits. Shoot a beam, penetrating up to 5 enemies. The beam always crits. Soulflow Cost: 1⸎"
+   },
+   {
+    "kind": "Shortbow",
+    "name": "Instantly shoots!",
+    "trigger": null,
+    "description": ""
+   }
+  ],
+  "requirements": [
+   "☠ Requires Enderman Slayer 7."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Terminator",
+  "excluded": null
+ },
+ {
+  "id": "TIME_KNIFE",
+  "name": "Time Shuriken",
+  "rarity": "SPECIAL",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {},
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Time_Shuriken",
+  "excluded": null
+ },
+ {
+  "id": "TORMENTOR",
+  "name": "Tormentor",
+  "rarity": "LEGENDARY",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 525,
+   "Strength": 30,
+   "Crit Damage": 100
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Angered",
+    "trigger": null,
+    "description": "You take +50% damage while holding this weapon."
+   },
+   {
+    "kind": "Ability",
+    "name": "Chain of Agony",
+    "trigger": "RIGHT CLICK",
+    "description": "Toggles On/Off on use Melee hits arc with cursed energy, chaining to up to 5 nearby enemies. Mana Cost: 200 Cooldown: 0.5s"
+   }
+  ],
+  "requirements": [
+   "Requires Combat Skill 42.",
+   "Requires Kuudra Infernal Tier Completion."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Tormentor",
+  "excluded": null
+ },
+ {
+  "id": "TRIBAL_SPEAR",
+  "name": "Tribal Spear",
+  "rarity": "RARE",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Strength": 100
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Thwack",
+    "trigger": "RIGHT CLICK",
+    "description": "Throw the spear like an arrow which will return to you."
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Tribal_Spear",
+  "excluded": null
+ },
+ {
+  "id": "UNDEAD_BOW",
+  "name": "Undead Bow",
+  "rarity": "RARE",
+  "type": "DUNGEON BOW",
+  "category": "weapon",
+  "dungeon": true,
+  "stats": {
+   "Gear Score": 80,
+   "Damage": 80
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Undead_Bow",
+  "excluded": null
+ },
+ {
+  "id": "UNDEAD_SWORD",
+  "name": "Undead Sword",
+  "rarity": "COMMON",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 30
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Undead_Sword",
+  "excluded": null
+ },
+ {
+  "id": "UNRIPE_JERRYSEED",
+  "name": "Unripe Jerryseed",
+  "rarity": "RARE",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {},
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Unripe_Jerryseed",
+  "excluded": null
+ },
+ {
+  "id": "VALKYRIE",
+  "name": "Valkyrie",
+  "rarity": "LEGENDARY",
+  "type": "DUNGEON SWORD",
+  "category": "weapon",
+  "dungeon": true,
+  "stats": {
+   "Gear Score": 505,
+   "Damage": 270,
+   "Strength": 145,
+   "Ferocity": 60,
+   "Intelligence": 60
+  },
+  "abilities": [],
+  "requirements": [
+   "Requires The Catacombs Floor VII Completion."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Valkyrie",
+  "excluded": null,
+  "upgraded_from": "NECRON_BLADE"
+ },
+ {
+  "id": "VENOMS_TOUCH",
+  "name": "Venom's Touch",
+  "rarity": "EPIC",
+  "type": "BOW",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 250,
+   "Strength": 100
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Venom%27s_Touch",
+  "excluded": null
+ },
+ {
+  "id": "VOIDEDGE_KATANA",
+  "name": "Voidedge Katana",
+  "rarity": "RARE",
+  "type": "SLAYER SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 155,
+   "Strength": 60,
+   "Crit Damage": 25,
+   "Intelligence": 50
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Soulcry",
+    "trigger": "RIGHT CLICK",
+    "description": "Gain +200 Ferocity against Endermen for 4s Soulflow Cost: 1 Mana Cost: 200 Cooldown: 4s"
+   }
+  ],
+  "requirements": [
+   "☠ Requires Enderman Slayer 3."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Voidedge_Katana",
+  "excluded": null,
+  "upgraded_from": "VOIDWALKER_KATANA"
+ },
+ {
+  "id": "VOIDWALKER_KATANA",
+  "name": "Voidwalker Katana",
+  "rarity": "UNCOMMON",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 105,
+   "Strength": 40,
+   "Crit Damage": 15
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Voidwalker_Katana",
+  "excluded": null
+ },
+ {
+  "id": "VOID_SWORD",
+  "name": "Void Sword",
+  "rarity": "EPIC",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 125,
+   "Current Bonus": 0
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Void_Sword",
+  "excluded": null
+ },
+ {
+  "id": "VORPAL_KATANA",
+  "name": "Vorpal Katana",
+  "rarity": "EPIC",
+  "type": "SLAYER SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 190,
+   "Strength": 80,
+   "Crit Damage": 30,
+   "Intelligence": 200
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Soulcry",
+    "trigger": "RIGHT CLICK",
+    "description": "Gain +300 Ferocity against Endermen for 4s Soulflow Cost: 1 Mana Cost: 200 Cooldown: 4s"
+   }
+  ],
+  "requirements": [
+   "☠ Requires Enderman Slayer 5."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Vorpal_Katana",
+  "excluded": null,
+  "upgraded_from": "VOIDWALKER_KATANA"
+ },
+ {
+  "id": "WAND_OF_ATONEMENT",
+  "name": "Wand of Atonement",
+  "rarity": "LEGENDARY",
+  "type": "WAND",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Vitality Cost": 25
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Huge Heal",
+    "trigger": "RIGHT CLICK",
+    "description": "Heal 120❤ per second for 6s. Wand heals don't stack. Vitality Cost: 25 Cooldown: 1s"
+   }
+  ],
+  "requirements": [
+   "☠ Requires Zombie Slayer 7."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Wand_of_Atonement",
+  "excluded": null,
+  "upgraded_from": "WAND_OF_HEALING"
+ },
+ {
+  "id": "WAND_OF_HEALING",
+  "name": "Wand of Healing",
+  "rarity": "UNCOMMON",
+  "type": "WAND",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Vitality Cost": 25
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Small Heal",
+    "trigger": "RIGHT CLICK",
+    "description": "Heal 60❤ per second for 5s. Wand heals don't stack. Vitality Cost: 25 Cooldown: 1s"
+   }
+  ],
+  "requirements": [
+   "☠ Requires Zombie Slayer 1."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Wand_of_Healing",
+  "excluded": null
+ },
+ {
+  "id": "WAND_OF_MENDING",
+  "name": "Wand of Mending",
+  "rarity": "RARE",
+  "type": "WAND",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Vitality Cost": 25
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Medium Heal",
+    "trigger": "RIGHT CLICK",
+    "description": "Heal 80❤ per second for 5s. Wand heals don't stack. Vitality Cost: 25 Cooldown: 1s"
+   }
+  ],
+  "requirements": [
+   "☠ Requires Zombie Slayer 3."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Wand_of_Mending",
+  "excluded": null,
+  "upgraded_from": "WAND_OF_HEALING"
+ },
+ {
+  "id": "WAND_OF_RESTORATION",
+  "name": "Wand of Restoration",
+  "rarity": "EPIC",
+  "type": "WAND",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Vitality Cost": 25
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Big Heal",
+    "trigger": "RIGHT CLICK",
+    "description": "Heal 100❤ per second for 6s. Wand heals don't stack. Vitality Cost: 25 Cooldown: 1s"
+   }
+  ],
+  "requirements": [
+   "☠ Requires Zombie Slayer 6."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Wand_of_Restoration",
+  "excluded": null,
+  "upgraded_from": "WAND_OF_HEALING"
+ },
+ {
+  "id": "WAND_OF_STRENGTH",
+  "name": "Wand of Strength",
+  "rarity": "EPIC",
+  "type": "WAND",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 50,
+   "Strength": 20,
+   "Health Cost": 10
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Life Blood",
+    "trigger": "RIGHT CLICK",
+    "description": "Use 10% of your max health to boost your nearby allies by +30 Strength for 10 seconds. Health Cost: 10 Cooldown: 1s"
+   }
+  ],
+  "requirements": [
+   "Requires Combat Skill 22."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Wand_of_Strength",
+  "excluded": null
+ },
+ {
+  "id": "WEATHER_STICK",
+  "name": "Weather Wand",
+  "rarity": "UNCOMMON",
+  "type": "WAND",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {},
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Weather",
+    "trigger": "RIGHT CLICK",
+    "description": "Allows you to change the weather on your island. Cooldown: 5s"
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Weather_Wand",
+  "excluded": null
+ },
+ {
+  "id": "WITHER_BOW",
+  "name": "Wither Bow",
+  "rarity": "UNCOMMON",
+  "type": "BOW",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 30
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Wither_Bow",
+  "excluded": null
+ },
+ {
+  "id": "WITHER_CLOAK",
+  "name": "Wither Cloak Sword",
+  "rarity": "EPIC",
+  "type": "DUNGEON SWORD",
+  "category": "weapon",
+  "dungeon": true,
+  "stats": {
+   "Gear Score": 875,
+   "Defense": 250,
+   "Damage": 190,
+   "Strength": 135,
+   "Vitality Cost": 30
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Creeper Veil",
+    "trigger": "RIGHT CLICK",
+    "description": "Spawns a layered veil that negates damage for 10s, as follows:"
+   }
+  ],
+  "requirements": [
+   "Requires The Catacombs Floor VII Completion."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Wither_Cloak_Sword",
+  "excluded": null
+ },
+ {
+  "id": "WIZARD_WAND",
+  "name": "Wizard Wand",
+  "rarity": "EPIC",
+  "type": "WAND",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Purchased for": 666666666
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Time Warp!",
+    "trigger": "RIGHT CLICK",
+    "description": "Teleport through time (a work in progress)."
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Wizard_Wand",
+  "excluded": null
+ },
+ {
+  "id": "WYLD_SWORD",
+  "name": "Wyld Sword",
+  "rarity": "UNCOMMON",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Rift Damage": 2
+  },
+  "abilities": [],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Wyld_Sword",
+  "excluded": null
+ },
+ {
+  "id": "YETI_SWORD",
+  "name": "Yeti Sword",
+  "rarity": "LEGENDARY",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 150,
+   "Strength": 170,
+   "Intelligence": 50
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Terrain Toss",
+    "trigger": "RIGHT CLICK",
+    "description": "Throws a chunk of terrain in the direction you are facing! Deals up to 15,000 damage. Mana Cost: 250 Cooldown: 1s"
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Yeti_Sword",
+  "excluded": null
+ },
+ {
+  "id": "ZOMBIE_COMMANDER_WHIP",
+  "name": "Zombie Commander Whip",
+  "rarity": "LEGENDARY",
+  "type": "DUNGEON SWORD",
+  "category": "weapon",
+  "dungeon": true,
+  "stats": {
+   "Gear Score": 110,
+   "Damage": 65,
+   "Strength": 5,
+   "Zombies Killed": 0,
+   "Bonus Strength": 0
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Commander Whip",
+    "trigger": null,
+    "description": "Every 1 Zombies killed during a dungeon run by this weapon gives the wielder +1 Strength. Zombies Killed: 0 Bonus Strength: 0"
+   }
+  ],
+  "requirements": [
+   "Requires Catacombs Skill 18."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Zombie_Commander_Whip",
+  "excluded": null
+ },
+ {
+  "id": "ZOMBIE_KNIGHT_SWORD",
+  "name": "Zombie Knight Sword",
+  "rarity": "EPIC",
+  "type": "DUNGEON SWORD",
+  "category": "weapon",
+  "dungeon": true,
+  "stats": {
+   "Gear Score": 123,
+   "Damage": 82,
+   "Strength": 21
+  },
+  "abilities": [
+   {
+    "kind": "Full Set Bonus",
+    "name": "Zombie Knight",
+    "trigger": null,
+    "description": "Gains +30 Strength when used with the Zombie Knight Armor"
+   }
+  ],
+  "requirements": [
+   "Requires Catacombs Skill 14."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Zombie_Knight_Sword",
+  "excluded": null
+ },
+ {
+  "id": "ZOMBIE_SOLDIER_CUTLASS",
+  "name": "Zombie Soldier Cutlass",
+  "rarity": "EPIC",
+  "type": "DUNGEON SWORD",
+  "category": "weapon",
+  "dungeon": true,
+  "stats": {
+   "Gear Score": 283,
+   "Damage": 52,
+   "Strength": 26,
+   "Attack Speed": 100
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Love Tap",
+    "trigger": null,
+    "description": "Heals you for +10 Health when you hit an entity while in Dungeons!"
+   }
+  ],
+  "requirements": [
+   "Requires Catacombs Skill 5."
+  ],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Zombie_Soldier_Cutlass",
+  "excluded": null
+ },
+ {
+  "id": "ZOMBIE_SWORD",
+  "name": "Zombie Sword",
+  "rarity": "RARE",
+  "type": "SWORD",
+  "category": "weapon",
+  "dungeon": false,
+  "stats": {
+   "Damage": 100,
+   "Strength": 50,
+   "Intelligence": 50,
+   "Vitality Cost": 25
+  },
+  "abilities": [
+   {
+    "kind": "Ability",
+    "name": "Instant Heal",
+    "trigger": "RIGHT CLICK",
+    "description": "Heal for 320❤ and heal players within 7 blocks for 64❤. Vitality Cost: 25"
+   }
+  ],
+  "requirements": [],
+  "wiki": "https://hypixelskyblock.minecraft.wiki/w/Zombie_Sword",
+  "excluded": null
+ }
+]
